@@ -648,3 +648,135 @@ button.zoom:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
 @media (max-width:560px){
   .affinity,.people.four,.mx-grid,.four-rules{grid-template-columns:minmax(0,1fr)}
 }
+
+/* ===== research across two schools, and insights with evidence (first used on signease.html) ===== */
+/* how I studied it: counts, the visit line, methods */
+.study{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.study > div{background:var(--stage);border-radius:18px;padding:20px 18px;display:flex;flex-direction:column;gap:4px}
+.study b{font-size:44px;line-height:1;letter-spacing:-.03em;font-weight:800;color:var(--blue);font-variant-numeric:tabular-nums;margin-bottom:10px}
+.study span{font-size:16px;line-height:1.3;font-weight:700;color:var(--ink)}
+.study p{font-size:14px;line-height:1.45;color:var(--ink-2)}
+.study > div.lead{background:var(--blue)}
+.study .lead b,.study .lead span{color:#fff}
+.study .lead p{color:rgba(255,255,255,.9)}
+.visits{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;position:relative;margin-top:12px}
+.visits::before{content:"";position:absolute;left:7px;right:24px;top:6px;height:2px;background:var(--rule)}
+.visits li{position:relative;padding:28px 12px 0 0;font-size:15px;line-height:1.35;font-weight:700;color:var(--ink)}
+.visits li::before{content:"";position:absolute;left:0;top:0;width:14px;height:14px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 4px #fff}
+.visits li.later{color:var(--muted)}
+.visits li.later::before{width:10px;height:10px;background:#fff;border:2px dashed var(--blue)}
+.visits small{display:block;margin-top:4px;font-size:13px;font-weight:600;color:var(--muted)}
+.methods{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.methods .k{margin-right:6px}
+.methods em{font-style:normal;font-size:14px;font-weight:600;padding:6px 12px;border-radius:999px;background:var(--peri-tint);color:var(--peri-ink)}
+
+/* one block per place: photos beside what was said or done there */
+.school{display:flex;flex-direction:column;gap:24px;padding-top:40px;border-top:1px solid var(--rule);scroll-margin-top:90px}
+.school-head{display:flex;flex-direction:column;gap:8px;max-width:880px}
+.school-tag{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--peri-ink)}
+.school-sub{font-size:16px;line-height:1.55;color:var(--ink-2);max-width:70ch}
+.school-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:16px;align-items:start}
+.mosaic{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-auto-rows:clamp(150px,13vw,210px);gap:10px}
+.mosaic button.zoom{height:100%;overflow:hidden;border-radius:14px;background:var(--stage)}
+.mosaic img{width:100%;height:100%;object-fit:cover}
+.mosaic.bd > :nth-child(1),.mosaic.gh > :nth-child(1),.mosaic.gh > :nth-child(4){grid-column:span 7}
+.mosaic.bd > :nth-child(2),.mosaic.gh > :nth-child(2),.mosaic.gh > :nth-child(3){grid-column:span 5}
+.mosaic.bd > :nth-child(n+3){grid-column:span 4}
+.mosaic.gh > :nth-child(5){grid-column:span 12}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+  .mosaic img,.acts img,.shots3 img{transition:transform .5s cubic-bezier(.16,1,.3,1)}
+  .mosaic button.zoom:hover img{transform:scale(1.03)}
+}
+.school-quotes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.school-quotes blockquote{margin:0;background:var(--stage);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:12px}
+.school-quotes p{font-size:16px;line-height:1.45;font-weight:600;color:var(--ink)}
+.school-quotes cite{margin-top:auto;font-style:normal;font-size:13px;font-weight:600;color:var(--muted)}
+.acts{display:flex;flex-direction:column;gap:12px}
+.acts ol{display:flex;flex-direction:column;gap:12px}
+.acts li{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:16px;align-items:start;padding:12px;border:1px solid var(--rule);border-radius:16px;background:#fff}
+.acts button.zoom{border-radius:10px}
+.acts img{width:100%;aspect-ratio:7/5;object-fit:cover;border-radius:10px;border:1px solid var(--rule)}
+.acts li > div{display:flex;flex-direction:column;gap:4px;padding-top:2px}
+.acts .n{font-size:13px;font-weight:800;color:var(--blue);font-variant-numeric:tabular-nums}
+.acts h4{font-size:17px;line-height:1.3}
+.acts p{font-size:14.5px;line-height:1.5;color:var(--ink-2)}
+.acts p.flag{color:#b23b2e;font-weight:700}
+.shots3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.shots3 figure{display:flex;flex-direction:column;gap:12px;min-width:0}
+.shots3 button.zoom{overflow:hidden;border-radius:14px}
+.shots3 img{width:100%;object-fit:cover;border-radius:14px;border:1px solid var(--rule);background:var(--stage)}
+.shots3.paper img{aspect-ratio:4/5;object-position:top}
+.shots3.wall img{aspect-ratio:3/2}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+  .shots3 button.zoom:hover img{transform:scale(1.03)}
+}
+.shots3 figcaption{display:flex;flex-direction:column;gap:4px;font-size:14.5px;line-height:1.45;color:var(--ink-2)}
+.shots3 figcaption b{font-size:15px;color:var(--ink);margin-bottom:2px}
+.pair{display:grid;grid-template-columns:62px minmax(0,1fr);gap:8px;align-items:baseline}
+.pair i{font-style:normal;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.showed{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px;border-top:1px solid var(--rule)}
+.showed li{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--rule)}
+.showed span{flex:none;font-size:14px;font-weight:800;color:var(--blue);font-variant-numeric:tabular-nums;padding-top:2px}
+.showed p{font-size:16px;line-height:1.55;color:var(--ink-2)}
+.pros{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.pro{background:var(--stage);border-radius:18px;padding:24px 26px;display:flex;flex-direction:column;gap:14px}
+.pro .who-line{font-size:14px;font-weight:600;color:var(--muted)}
+.pro .who-line b{color:var(--ink);font-weight:800;margin-right:8px}
+.pro .pq{font-size:21px;line-height:1.35;font-weight:700;letter-spacing:-.01em;color:var(--ink)}
+.pro ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 18px;padding-top:14px;border-top:1px solid var(--stage-2)}
+.pro li{display:flex;gap:10px;font-size:14.5px;line-height:1.45;color:var(--ink-2)}
+.pro li::before{content:"";flex:none;width:6px;height:6px;border-radius:50%;background:var(--blue);margin-top:8px}
+
+/* insights as rows: the insight, what I saw (with where), what it changed */
+.ins-cols{display:grid;grid-template-columns:64px minmax(0,1fr) minmax(0,1.45fr) minmax(0,.75fr);gap:28px;padding-bottom:12px}
+.ins-list{display:flex;flex-direction:column;border-top:2px solid var(--ink)}
+.ins{display:grid;grid-template-columns:64px minmax(0,1fr) minmax(0,1.45fr) minmax(0,.75fr);gap:28px;padding:30px 0;border-bottom:1px solid var(--rule);scroll-margin-top:100px;transition:background-color .4s}
+.ins:target{background:var(--peri-tint);margin:0 -16px;padding-left:16px;padding-right:16px;border-radius:14px}
+.ins-n{font-size:44px;line-height:.9;font-weight:500;letter-spacing:-.03em;color:var(--blue);font-variant-numeric:tabular-nums}
+.ins-what{display:flex;flex-direction:column;gap:8px}
+.ins h4{font-size:20px;line-height:1.3}
+.ins-what p{font-size:15.5px;line-height:1.55;color:var(--ink-2)}
+.ins-proof,.ins-to{display:flex;flex-direction:column;gap:10px}
+.ins-proof > .k,.ins-to > .k{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.ins-proof ul{display:flex;flex-direction:column;gap:14px}
+.ins-proof li{display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+.ins-proof li p{font-size:15px;line-height:1.5;color:var(--ink)}
+.ins-proof cite{font-style:normal;font-size:13px;font-weight:600;color:var(--muted)}
+.src{font-style:normal;font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:3px 8px;border-radius:6px;background:var(--stage);color:var(--muted)}
+.src.bd{background:var(--warm-tint);color:var(--warm-ink)}
+.src.gh{background:var(--peri-tint);color:var(--peri-ink)}
+.src.pro{background:#e3f3ea;color:var(--good)}
+.src.home{background:#fbe8f0;color:#97305d}
+.ins-to .to{display:flex;gap:8px;font-size:16px;line-height:1.45;font-weight:700;color:var(--ink)}
+.ins-to .to::before{content:"";flex:none;width:16px;height:16px;margin-top:3px;background:currentColor;color:var(--blue);
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 8h10M9 4l4 4-4 4'/%3E%3C/svg%3E") center/contain no-repeat;
+          mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 8h10M9 4l4 4-4 4'/%3E%3C/svg%3E") center/contain no-repeat}
+a.solves:hover{text-decoration:underline;text-underline-offset:3px}
+
+@media (max-width:1180px){
+  .study{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .school-grid{grid-template-columns:minmax(0,1fr)}
+  .mosaic{grid-auto-rows:clamp(140px,22vw,230px)}
+}
+@media (max-width:1023px){
+  .visits{grid-template-columns:minmax(0,1fr);gap:14px}
+  .visits::before{left:6px;right:auto;top:8px;bottom:8px;width:2px;height:auto}
+  .visits li{padding:0 0 0 30px}
+  .showed,.pros{grid-template-columns:minmax(0,1fr)}
+  .ins-cols{display:none}
+  .ins{grid-template-columns:44px minmax(0,1fr);gap:16px;padding:26px 0}
+  .ins-n{font-size:32px}
+  .ins-proof,.ins-to{grid-column:2}
+  .ins-proof > .k,.ins-to > .k{position:static;width:auto;height:auto;overflow:visible;clip:auto;white-space:normal}
+}
+@media (max-width:560px){
+  .study{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .study > div.lead{grid-column:span 2}
+  .school-quotes,.shots3,.pro ul{grid-template-columns:minmax(0,1fr)}
+  .mosaic{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:150px}
+  .mosaic.bd > :nth-child(n),.mosaic.gh > :nth-child(n){grid-column:auto}
+  .mosaic.bd > :nth-child(1),.mosaic.gh > :nth-child(1),.mosaic.gh > :nth-child(4),.mosaic.gh > :nth-child(5){grid-column:span 2}
+  .acts li{grid-template-columns:96px minmax(0,1fr);gap:12px}
+  .ins{grid-template-columns:minmax(0,1fr)}
+  .ins-proof,.ins-to{grid-column:auto}
+}
