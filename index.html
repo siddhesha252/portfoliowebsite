@@ -179,39 +179,44 @@
   .all-work span{transition:transform .3s cubic-bezier(.16,1,.3,1)}
   .all-work:hover span{transform:translateX(4px)}
 
-  /* playground: the cards on the left pick what the framed window on the right shows */
-  .more{position:relative;padding-bottom:160px}
-  .play{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;align-items:stretch;margin-top:48px}
-  .cards{display:flex;flex-direction:column;gap:16px}
-  .pcard{display:flex;align-items:center;gap:20px;width:100%;min-height:120px;padding:20px 24px 20px 20px;font:inherit;text-align:left;color:inherit;cursor:pointer;
-    background:var(--card-bg);border:1px solid var(--card-line);border-radius:16px;
-    transition:transform .35s cubic-bezier(.16,1,.3,1),border-color .25s,box-shadow .35s,background-color .25s}
-  .pcard:hover,.pcard:focus-visible{transform:translateX(4px);border-color:color-mix(in srgb,var(--blue) 30%,var(--card-line))}
-  .pcard[aria-pressed="true"]{transform:translateX(8px);background:#fff;border-color:color-mix(in srgb,var(--blue) 45%,var(--card-line));
-    box-shadow:0 14px 28px -18px rgba(42,42,79,.35)}
-  .thumb{flex:none;width:80px;height:80px;border-radius:10px;background:var(--ph);overflow:hidden}
-  .thumb img{width:100%;height:100%;object-fit:cover;display:block}
-  .pcard b{display:block;font-weight:700;font-size:18px;color:var(--body)}
-  .pcard span{display:block;margin-top:6px;font-size:16px;color:#69645e}
-  .peek{position:relative;min-height:392px;border-radius:24px;overflow:hidden;border:1px solid color-mix(in srgb,var(--blue) 16%,transparent);
-    background:radial-gradient(circle,color-mix(in srgb,var(--blue) 22%,transparent) 1px,transparent 1.4px) 0 0/18px 18px,color-mix(in srgb,var(--blue) 5%,#fff)}
-  .peek-stage{position:absolute;left:0;right:0;top:0;bottom:76px}
-  /* the Figma exports include their white frame; the figure adds the rounded corners and shadow */
-  .peek figure{position:absolute;margin:0;border-radius:10px;overflow:hidden;opacity:0;
-    box-shadow:0 18px 30px -16px rgba(30,30,60,.35),0 2px 6px rgba(30,30,60,.08)}
-  .peek figure img{display:block;width:100%;height:auto}
-  .pk1{left:9%;top:12%;width:31%;--r:-5deg}
-  .pk2{left:43%;top:7%;width:25%;--r:4deg}
-  .pk3{left:63%;top:38%;width:28%;--r:-2deg}
-  .peek.two .pk1{left:15%;top:16%;width:34%}
-  .peek.two .pk2{left:55%;top:8%;width:27%}
-  .peek-cap{position:absolute;left:0;right:0;bottom:0;height:76px;padding:0 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;
-    background:rgba(255,255,255,.82);border-top:1px solid color-mix(in srgb,var(--blue) 12%,transparent)}
-  .peek-cap b{display:block;font-weight:700;font-size:17px;color:var(--ink)}
-  .peek-cap span{display:block;margin-top:4px;font-size:14px;color:var(--muted)}
-  .peek-open{flex:none;display:inline-flex;align-items:center;gap:6px;height:40px;padding:0 16px;border-radius:100px;background:var(--blue);color:#fff;font-weight:700;font-size:14px;transition:transform .2s}
-  .peek-open:hover{transform:translateX(3px)}
-  .peek-hint{flex:none;font-family:'Gochi Hand',cursive;font-size:18px;color:var(--blue);white-space:nowrap}
+  /* playground: a wire-bound desk calendar (from the Tithi project), one page per project; pages turn up and over the binding */
+  .more{position:relative;padding-bottom:140px}
+  .cal-how{margin-top:12px;font-size:18px;line-height:1.6;color:var(--muted)}
+  .cal{position:relative;margin-top:52px}
+  .cal-book{position:relative;max-width:860px;margin:0 auto}
+  .cal-pages{position:relative;height:350px;z-index:1;perspective:1500px;perspective-origin:50% 20%}
+  .cal-pages::before,.cal-pages::after{content:"";position:absolute;inset:0 8px -7px;border-radius:0 0 18px 18px;background:#fff;border:1px solid color-mix(in srgb,var(--blue) 14%,transparent)}
+  .cal-pages::before{inset:0 16px -13px;box-shadow:0 26px 40px -22px rgba(42,42,79,.32)}
+  .cal-leaf{position:absolute;inset:0;z-index:1;display:grid;grid-template-columns:52% 1fr;padding:10px;background:#fff;border:1px solid color-mix(in srgb,var(--blue) 14%,transparent);border-radius:18px;
+    transform-origin:50% 0;backface-visibility:hidden;touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:grab}
+  .cal-leaf:active{cursor:grabbing}
+  .cal-leaf img{-webkit-user-drag:none}
+  .cal-art{position:relative;min-height:0;overflow:hidden;border-radius:12px;background:var(--wash)}
+  .cal-art img{position:absolute;filter:drop-shadow(0 14px 14px rgba(21,26,51,.2))}
+  .cal-wari{--wash:linear-gradient(135deg,#fdeee7,#fbdcc9)}
+  .cal-tithi{--wash:linear-gradient(135deg,#eef0fe,#cfd8fb)}
+  .cal-ashta{--wash:linear-gradient(135deg,#f3e9fb,#fbe0d6)}
+  /* Wari and Tithi show their own illustration standing in an arch, like the arches on the Tithi calendar pages */
+  .cal-wari .cal-art::before,.cal-tithi .cal-art::before{content:"";position:absolute;left:14%;right:14%;top:9%;bottom:0;border-radius:999px 999px 0 0;background:var(--arch)}
+  .cal-wari{--arch:#ffc9a6}
+  .cal-tithi{--arch:#f8f9ff}
+  .cal-wari .a1,.cal-tithi .a1{left:0;bottom:4%;width:100%;height:84%;object-fit:contain;filter:none}
+  .cal-ashta .a1{left:7%;top:15%;width:86%}
+  .cal-text{display:flex;flex-direction:column;align-items:flex-start;gap:8px;min-width:0;padding:26px 16px 8px 26px}
+  .cal-kind{font-weight:600;font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#c4441a}
+  .cal-text h3{font-weight:700;font-size:28px;letter-spacing:-.025em;color:var(--title)}
+  .cal-line{font-size:15px;line-height:1.55;color:var(--muted)}
+  .cal-shots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;width:100%;margin-top:auto}
+  .cal-shots img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px}
+  .cal-open{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-weight:700;font-size:15px;color:var(--blue)}
+  .cal-open span{transition:transform .3s cubic-bezier(.16,1,.3,1)}
+  .cal-open:hover span{transform:translateX(4px)}
+  .cal-wire{position:absolute;left:25px;right:25px;top:-9px;height:24px;z-index:2;pointer-events:none;
+    background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='30' height='24'%3E%3Cg fill='%23d5daf5'%3E%3Ccircle cx='11' cy='19' r='3.5'/%3E%3Ccircle cx='19' cy='19' r='3.5'/%3E%3C/g%3E%3Cpath d='M11 19V5a2 2 0 0 1 2-2M19 19V5a2 2 0 0 1 2-2' fill='none' stroke='%233346d3' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E") 50% 0/30px 24px repeat-x}
+  .cal-tabs{position:relative;display:flex;justify-content:center;gap:6px;margin-top:34px}
+  .cal-tabs button{height:44px;padding:0 20px;border:0;border-radius:100px;background:transparent;color:var(--muted);font:inherit;font-weight:700;font-size:15px;cursor:pointer;transition:background-color .2s,color .2s}
+  .cal-tabs button:hover{background:color-mix(in srgb,var(--blue) 9%,transparent);color:var(--blue)}
+  .cal-tabs button[aria-pressed="true"]{background:var(--blue);color:#fff}
 
   /* what I bring: pills wait out of sight until the cursor reaches the middle */
   .bring{padding-bottom:160px}
@@ -333,7 +338,7 @@
     .photo.popped .card-pop,.photo.popped .girl{opacity:1}
     .photo.popped .polaroid{transform:rotate(.66deg)}
     .cursor .tag.pop{animation:none}
-    .pcard,.cover img,.strip figure img{transition:none}
+    .cal-tabs button,.cover img,.strip figure img{transition:none}
     .strip-row{animation:none}
   }
 
@@ -346,14 +351,12 @@
     .statement{width:auto;max-width:800px;font-size:clamp(26px,2.3vw,30px);line-height:1.55}
     .a-hero{gap:40px}
   }
-  @media (max-width:1439px){ .pk1,.pk2,.pk3{border-radius:8px} }
   @media (min-width:1024px) and (max-width:1279px){
     .hero .a-photo{right:12px}
     .a-polaroid{zoom:.8}
     .intro{width:calc(100% - 600px)}
     .cover{width:min(680px,54%);height:auto;aspect-ratio:680/410}
     .cover.tall{aspect-ratio:680/420}
-    .pcard{padding:16px 18px 16px 16px;gap:16px}
     .a-photo{zoom:.8}
     .resume{padding-right:80px}
   }
@@ -402,19 +405,9 @@
     .tags{flex-wrap:wrap;padding-top:6px}
 
     .more{padding-bottom:72px}
-    .cards{gap:12px}
-    .pcard{height:auto;min-height:96px;padding:14px;gap:14px}
-    .thumb{width:64px;height:64px}
-    .pcard b{font-size:16px}
-    .pcard span{font-size:14px;line-height:1.4}
-    .play{grid-template-columns:1fr;gap:20px;margin-top:28px}
-    .pcard[aria-pressed="true"],.pcard:hover{transform:none}
-    .peek{min-height:0;aspect-ratio:1/.92}
-    .peek-stage{bottom:84px}
-    .peek-cap{height:84px;padding:0 16px}
+    .cal-how{font-size:16px}
+    .cal{margin-top:28px}
     .peek-hint{display:none}
-    .pk1{left:5%;top:10%;width:44%}.pk2{left:44%;top:5%;width:34%}.pk3{left:52%;top:42%;width:42%}
-    .peek.two .pk1{left:6%;top:16%;width:48%}.peek.two .pk2{left:52%;top:8%;width:40%}
 
     /* what I bring: the floating board becomes a heading with the pills wrapped underneath */
     .bring{padding-bottom:72px}
@@ -659,6 +652,16 @@
     .end-meta{flex-direction:column;align-items:flex-start;gap:8px;margin-top:36px}
     .end-top{margin-top:8px}
   }
+  @media (max-width:760px){
+    .cal-pages{height:470px}
+    .cal-leaf{grid-template-columns:1fr;grid-template-rows:46% 1fr}
+    .cal-text{padding:14px 8px 4px;gap:6px}
+    .cal-text h3{font-size:24px}
+    .cal-ashta .a1{left:16%;top:7%;width:68%}
+    .cal-wire{left:18px;right:18px}
+    .cal-tabs{gap:2px;margin-top:28px}
+    .cal-tabs button{padding:0 12px;font-size:13px}
+  }
   @media (max-width:640px){
     dialog.qr{inset:auto 0 0 0;width:100vw;height:auto;max-height:92dvh;border-radius:22px 22px 0 0;box-shadow:0 -20px 50px -20px rgba(42,42,79,.35)}
     @keyframes qr-in{from{transform:translateY(60px);opacity:0}}
@@ -837,24 +840,39 @@ analyze()</p>
   </section>
 
   <section class="sec more" id="more">
-    <div class="sec-h"><i></i><h2>Playground <small>(fun projects)</small></h2></div>
-    <div class="play">
-      <div class="cards" role="group" aria-label="Playground projects">
-        <button type="button" class="pcard" aria-pressed="true" aria-controls="peek" data-cursor="peek" data-href="wari.html" data-imgs="img/play/wari-1.png img/play/wari-2.png"><div class="thumb"><img src="img/play/wari-thumb.png" width="80" height="80" alt=""></div><div><b>Wari Pandharichi</b><span>Visual storytelling of the Pandharpur pilgrimage</span></div></button>
-        <button type="button" class="pcard" aria-pressed="false" aria-controls="peek" data-cursor="peek" data-href="tithi.html" data-imgs="img/play/tithi-1.png img/play/tithi-2.png img/play/tithi-3.png"><div class="thumb"><img src="img/play/tithi-thumb.png" width="80" height="80" alt=""></div><div><b>Tithi</b><span>An AR-enabled Marathi panchang desk calendar</span></div></button>
-        <button type="button" class="pcard" aria-pressed="false" aria-controls="peek" data-cursor="peek" data-href="ashtachaal.html" data-imgs="img/play/ashta-1.png img/play/ashta-2.png img/play/ashta-3.png"><div class="thumb"><img src="img/play/ashta-thumb.png" width="80" height="80" alt=""></div><div><b>AshtaChaal</b><span>Chowka Bara revived with Ganjifa strategy cards</span></div></button>
+    <div class="sec-h"><i></i><h2>Playground <small>(visual design projects)</small></h2></div>
+    <p class="cal-how">Drag a page up to turn it, or use the tabs.</p>
+    <div class="cal" id="cal">
+      <div class="cal-book">
+      <div class="cal-wire" aria-hidden="true"></div>
+      <div class="cal-pages">
+        <article class="cal-leaf cal-tithi" data-cursor="turn" style="z-index:4">
+          <div class="cal-art"><img src="img/play/cal/tithi-art.webp" class="a1" alt="" loading="lazy"></div>
+          <div class="cal-text"><p class="cal-kind">Calendar and AR</p><h3>Tithi</h3><p class="cal-line">An AR-enabled Marathi panchang desk calendar</p>
+            <div class="cal-shots"><img src="img/play/cal/tithi-page.webp" alt="" loading="lazy"><img src="img/play/cal/tithi-moon.webp" alt="" loading="lazy"><img src="img/play/cal/tithi-ar.webp" alt="" loading="lazy"></div>
+            <a class="cal-open" href="tithi.html" data-cursor="project" aria-label="View project: Tithi">View project <span aria-hidden="true">→</span></a></div>
+        </article>
+        <article class="cal-leaf cal-wari" data-cursor="turn" style="z-index:3">
+          <div class="cal-art"><img src="img/play/cal/wari-art.webp" class="a1" alt="" loading="lazy"></div>
+          <div class="cal-text"><p class="cal-kind">Infographic</p><h3>Wari Pandharichi</h3><p class="cal-line">Visual storytelling of the Pandharpur pilgrimage</p>
+            <div class="cal-shots"><img src="img/play/cal/wari-vithoba.webp" alt="" loading="lazy"><img src="img/play/cal/wari-ringan.webp" alt="" loading="lazy"><img src="img/play/cal/wari-instruments.webp" alt="" loading="lazy"></div>
+            <a class="cal-open" href="wari.html" data-cursor="project" aria-label="View project: Wari Pandharichi">View project <span aria-hidden="true">→</span></a></div>
+        </article>
+        <article class="cal-leaf cal-ashta" data-cursor="turn" style="z-index:2">
+          <div class="cal-art"><img src="img/play/cal/ashta-1.webp" class="a1" alt="" loading="lazy"></div>
+          <div class="cal-text"><p class="cal-kind">Board game</p><h3>AshtaChaal</h3><p class="cal-line">Chowka Bara revived with Ganjifa strategy cards</p>
+            <div class="cal-shots"><img src="img/play/cal/ashta-board.webp" alt="" loading="lazy"><img src="img/play/cal/ashta-cards.webp" alt="" loading="lazy"><img src="img/play/cal/ashta-rules.webp" alt="" loading="lazy"></div>
+            <a class="cal-open" href="ashtachaal.html" data-cursor="project" aria-label="View project: AshtaChaal">View project <span aria-hidden="true">→</span></a></div>
+        </article>
       </div>
-      <!-- photos from Figma "More Projects hover images" (229:310); the active card fills these slots with its own set -->
-      <div class="peek" id="peek" aria-live="polite">
-        <div class="peek-stage">
-          <figure class="pk1"><img src="img/play/wari-1.png" alt=""></figure>
-          <figure class="pk2"><img src="img/play/wari-2.png" alt=""></figure>
-          <figure class="pk3"><img src="img/play/tithi-3.png" alt=""></figure>
-        </div>
-        <div class="peek-cap"><div><b>Wari Pandharichi</b><span>Visual storytelling of the Pandharpur pilgrimage</span></div><p class="peek-hint">hover a card to switch</p><a class="peek-open" href="wari.html" data-cursor="project">Open project <span aria-hidden="true">→</span></a></div>
+      </div>
+      <div class="cal-tabs" role="group" aria-label="Playground projects">
+        <button type="button" aria-pressed="true">Tithi</button>
+        <button type="button" aria-pressed="false">Wari Pandharichi</button>
+        <button type="button" aria-pressed="false">AshtaChaal</button>
       </div>
     </div>
-    <a class="all-work" href="playground.html">All fun projects <span aria-hidden="true">→</span></a>
+    <a class="all-work" href="playground.html">All visual design projects <span aria-hidden="true">→</span></a>
   </section>
 
   <section class="sec path" aria-labelledby="path-h">
@@ -1044,7 +1062,7 @@ analyze()</p>
   (function(){
     if(!fine) return;
     var el=document.querySelector('.cursor'), tag=el.querySelector('.tag');
-    var labels={me:"It's me",project:'View project',flip:'Click',back:'Click',peek:'Peek inside'};
+    var labels={me:"It's me",project:'View project',flip:'Click',back:'Click',turn:'Drag up'};
     var x=-100,y=-100,cx=x,cy=y,state='',raf=0;
     document.documentElement.classList.add('has-cursor');
     function set(next){
@@ -1127,41 +1145,38 @@ analyze()</p>
     onShow.push(function(id){ if(id!=='about') hide(); }); // the polaroid sits on About; tuck it away when leaving
   })();
 
-  // playground: the active card's photos settle into the framed window; hover (or tap) another card to swap them
-  [].forEach.call(document.querySelectorAll('.pcard[data-imgs]'),function(c){ c.dataset.imgs.split(' ').forEach(function(s){ new Image().src=s; }); });
+  // playground calendar: drag a page up (or tap it) and it turns over the wire; tabs jump to a project
   (function(){
-    var sec=document.getElementById('more'), peek=document.getElementById('peek'), figs=[].slice.call(peek.querySelectorAll('figure'));
-    var cards=[].slice.call(sec.querySelectorAll('.pcard')), cap=peek.querySelector('.peek-cap > div'), active=null, swapT=0;
-    var IN='cubic-bezier(.34,1.56,.64,1)';
-    peek.querySelector('.peek-hint').textContent=fine?'hover a card to switch':'tap a card to switch';
-    function rot(f){ return getComputedStyle(f).getPropertyValue('--r').trim()||'0deg'; }
-    function select(card,animate){
-      if(card===active) return; active=card;
-      cards.forEach(function(c){ c.setAttribute('aria-pressed',c===card); });
-      var srcs=card.dataset.imgs.split(' ').filter(Boolean), n=srcs.length;
-      cap.innerHTML=card.querySelector('b').outerHTML+card.querySelector('span').outerHTML;
-      var op=peek.querySelector('.peek-open'); if(op&&card.dataset.href) op.href=card.dataset.href;
-      peek.classList.toggle('two',n===2);
-      figs.forEach(function(f,i){
-        f.getAnimations().forEach(function(a){a.cancel()});
-        if(i>=n){ f.style.opacity=0; return; }
-        f.firstElementChild.src=srcs[i]; f.style.opacity=1;
-        var r=rot(f);
-        if(!animate||still){ f.style.transform='rotate('+r+')'; return; }
-        f.animate([
-          {opacity:0,transform:'translateY(26px) rotate(0deg) scale(.82)'},
-          {opacity:1,transform:'translateY(0) rotate('+r+') scale(1)'}
-        ],{duration:540,delay:i*70,easing:IN,fill:'both'});
-      });
+    var cal=document.getElementById('cal'), box=cal.querySelector('.cal-pages'), leaf=[].slice.call(box.querySelectorAll('.cal-leaf')), tabs=[].slice.call(cal.querySelectorAll('.cal-tabs button'));
+    var last=leaf.length-1, at=0, ang=leaf.map(function(){return 0}), run=ang.slice(), on=-1, y0, t0, base, touch=false;
+    if(!fine) cal.previousElementSibling.textContent='Tap the page to turn it, or use the tabs.';
+    function turn(i,a){ ang[i]=a; var s=leaf[i].style; s.transform=a?'rotateX('+a+'deg)':''; s.visibility=a>=90?'hidden':''; s.filter=a?'brightness('+(1-a/650)+')':''; }
+    function ease(i,to,wait){
+      var from=ang[i], me=++run[i]; if(still){ turn(i,to); return; }
+      var start=performance.now()+wait, dur=Math.max(220,Math.abs(to-from)*6.2);
+      requestAnimationFrame(function f(t){ if(me!==run[i]) return; var k=Math.min(Math.max((t-start)/dur,0),1), e=to>from?k*k*(3-2*k):1-Math.pow(1-k,3);
+        turn(i,from+(to-from)*e); if(k<1) requestAnimationFrame(f); });
     }
-    cards.forEach(function(c){
-      // a short wait so sweeping the pointer across the list doesn't flicker through every card
-      c.addEventListener('pointerenter',function(e){ if(e.pointerType!=='mouse') return; clearTimeout(swapT); swapT=setTimeout(function(){ select(c,true); },90); });
-      c.addEventListener('pointerleave',function(){ clearTimeout(swapT); });
-      c.addEventListener('click',function(){ clearTimeout(swapT); select(c,true); });
-      c.addEventListener('focus',function(){ select(c,true); });
+    function go(n){
+      at=Math.max(0,Math.min(last,n)); var wait=0;
+      leaf.forEach(function(l,i){ var to=i<at?90:0; l.inert=i!==at; if(ang[i]!==to){ ease(i,to,wait); wait+=110; } else run[i]++; });
+      tabs.forEach(function(b,i){ b.setAttribute('aria-pressed',i===at); });
+    }
+    tabs.forEach(function(b,i){ b.addEventListener('click',function(){ go(i); }); });
+    // on: -1 idle, -2 pressed but not moved yet, -3 nothing to turn that way, otherwise the page being dragged
+    box.addEventListener('pointerdown',function(e){ touch=e.pointerType==='touch'; if(touch||e.button||e.target.closest('a')) return; y0=e.clientY; t0=e.timeStamp; on=-2; box.setPointerCapture(e.pointerId); });
+    box.addEventListener('pointermove',function(e){
+      if(on===-1) return; var dy=e.clientY-y0;
+      if(on===-2){ if(Math.abs(dy)<5) return; on=dy<0?at:at-1; if(on<0||(dy<0&&at===last)){ on=-3; return; } base=ang[on]; run[on]++; }
+      if(on>=0) turn(on,Math.max(0,Math.min(90,base-dy/box.offsetHeight*115)));
     });
-    select(cards[0],false);
+    function end(e){ if(on>=0){ var v=(e.clientY-y0)/Math.max(e.timeStamp-t0,1); go(v<-.45||(v<.45&&ang[on]>32)?on+1:on); } on=-1; }
+    box.addEventListener('pointerup',end); box.addEventListener('pointercancel',end);
+    // touch keeps scrolling the page, so there a tap turns the page instead
+    box.addEventListener('click',function(e){ if(touch&&!e.target.closest('a')) go(at===last?0:at+1); });
+    // fetch every page's pictures shortly before the calendar scrolls in, so a quick turn never lands on an empty page
+    new IntersectionObserver(function(es,io){ if(!es[0].isIntersecting) return; io.disconnect(); [].forEach.call(box.querySelectorAll('img'),function(m){ m.loading='eager'; }); },{rootMargin:'1200px 0px'}).observe(cal);
+    go(0);
   })();
 
   // what I bring: pills curve out of the middle once the cursor nears it, then stay
