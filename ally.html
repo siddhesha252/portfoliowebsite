@@ -8,461 +8,214 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sacramento&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="site.css">
-<link rel="stylesheet" href="case.css">
+<link rel="stylesheet" href="bento.css">
 </head>
 <body>
 <div class="site">
-<div class="cs" data-name="Ally project">
-<div class="dot-fade" data-name="Dot fade" aria-hidden="true"></div>
+<div class="xc" data-name="Project">
 
 <header class="head">
   <a class="brand" href="./" aria-label="Sidd, home"><span class="name">Sidd</span></a>
   <nav><a href="./">Home</a><a class="on" href="work.html">Work</a><a href="./#about">About</a><a href="playground.html">Playground</a><a href="resume_siddhesha.pdf" download>Resume</a></nav>
 </header>
 
-<section class="cs-hero" data-name="Hero">
-  <p class="crumb"><a href="work.html">Work</a><span aria-hidden="true">/</span><span>Ally</span></p>
-  <h1>An AI copilot for a home bakery. <b>Your business. Your decisions. Always.</b></h1>
-  <p class="lede">Ally is an AI copilot for Lakshmi, who runs a home bakery from her kitchen in Bengaluru and sells entirely through WhatsApp. It answers the questions that have a verified answer, and stops at everything that would commit her to a price, a date or an order.</p>
-  <dl class="meta">
-    <div><dt>Role</dt><dd>Solo product designer</dd></div>
-    <div><dt>Timeline</dt><dd>48-hour design task</dd></div>
-    <div><dt>Platform</dt><dd>Responsive web dashboard for the owner; customers stay on WhatsApp</dd></div>
-    <div><dt>Status</dt><dd>Designed and prototyped, not yet tested with owners</dd></div>
-    <div><dt>Tools</dt><dd>Figma, Claude, Claude Code, GPT</dd></div>
-    <div><dt>I did</dt><dd>Research, principles, IA, user flows, UI and edge cases</dd></div>
-  </dl>
-  <figure class="stage cover bleed-bottom">
-    <button class="zoom" data-full="img/ally/home.png" aria-label="Open the Home screen full size">
-      <img class="shot" src="img/ally/home.png" width="1440" height="900" alt="Home: Good morning, Lakshmi. Today at a glance with 6 new enquiries, 3 awaiting approval, 4 confirmed orders and kitchen capacity 3 of 5, then the three requests that need her">
-    </button>
-  </figure>
+<section class="hero">
+  <div class="wrap bento">
+    <div class="t b-title">
+      <p class="crumb"><a href="work.html">Work</a> / Ally</p>
+      <h1>Ally. <span>An AI copilot for a home bakery that never commits on the owner's behalf.</span></h1>
+      <p>Ally helps Lakshmi, who runs a home bakery from her kitchen in Bengaluru and sells entirely through WhatsApp. It answers questions that have a verified answer, and stops at anything that would commit her to a price, a date or an order.</p>
+      <a class="b-link" href="https://behance.net/siddhesha_pawade" target="_blank" rel="noopener">Full case study on Behance ↗</a>
+    </div>
+    <div class="t b-cover"><div class="in"><button class="zoom" data-full="img/ally/home.png"><img src="img/ally/home.png" alt="Home: Good morning, Lakshmi. Today at a glance with 6 new enquiries, 3 awaiting approval, 4 confirmed orders and kitchen capacity 3 of 5, then the three requests that need her"></button></div></div>
+    <div class="t b-stat o"><b>4</b><p>steps between a reply and a confirmed order</p></div>
+    <div class="t b-stat"><b>27</b><p>frames, desktop and phone</p></div>
+    <div class="t b-meta">
+      <div><span>Made by</span><b>Me, solo</b></div>
+      <div><span>Time</span><b>48 hours</b></div>
+      <div><span>Format</span><b>Web dashboard; customers on WhatsApp</b></div>
+      <div><span>Scope</span><b>Research, principles, IA, flows, UI</b></div>
+    </div>
+  </div>
 </section>
 
-<div class="cs-body" data-name="Case study">
-  <aside class="cs-side" data-name="Sidebar">
-    <div class="go-back" data-name="Go back"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M12.7 8H3.3M7.3 4l-4 4 4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Go back</div>
-    <nav class="cs-index" data-name="Section index" aria-label="Sections">
-      <div data-name="OVERVIEW"><p>00</p><p>Overview</p><span data-name="Active marker"></span></div>
-      <div data-name="CONTEXT"><p>01</p><p>Context and problem</p></div>
-      <div data-name="RESEARCH"><p>02</p><p>Research</p></div>
-      <div data-name="USERS"><p>03</p><p>Who it's for</p></div>
-      <div data-name="DECISIONS"><p>04</p><p>Key decisions</p></div>
-      <div data-name="STRUCTURE"><p>05</p><p>Structure</p></div>
-      <div data-name="PRODUCT"><p>06</p><p>The product</p></div>
-      <div data-name="ITERATION"><p>07</p><p>Iteration</p></div>
-      <div data-name="OUTCOME"><p>08</p><p>Outcome</p></div>
-    </nav>
-  </aside>
+<nav class="tabs" aria-label="Sections">
+  <div class="wrap">
+    <a href="#flow">Saturday</a><a href="#decisions">Decisions</a><a href="#problem">Problem</a><a href="#research">Research</a><a href="#people">People</a><a href="#structure">Structure</a><a href="#iteration">Drafts</a><a href="#final">Final solution</a><a href="#outcome">Next</a>
+  </div>
+  <div class="bar"><i></i></div>
+</nav>
 
-  <main class="cs-main" data-name="Sections">
+<main class="wrap">
 
-    <!-- 00 overview -->
-    <section class="sec" data-name="OVERVIEW" id="overview" style="padding-top:56px">
-      <div class="short">
-        <div class="short-top">
-          <h2 class="glance">At a glance</h2>
-          <a href="#product">Skip to the screens</a>
-        </div>
-        <div class="trio">
-          <div><span class="k">Problem</span><p>Lakshmi has to answer customers <b>while her hands are in dough</b>. She either <b>replies late and loses the sale</b>, or replies fast and <b>risks a commitment she can't keep</b>.</p></div>
-          <div><span class="k">What I found</span><p>Owners answer messages <b>in between kitchen work</b>, enquiries <b>get missed</b>, and every business has <b>its own prices and its own favours</b>, like a waived delivery fee for a regular.</p></div>
-          <div class="made"><span class="k">What I made</span><p>A <b>dashboard for the owner</b>. Ally answers <b>only what has a verified answer</b>. Anything that <b>commits her to a price, a date or an order waits for her</b>.</p></div>
-        </div>
-      </div>
-    </section>
+  <section class="sec" id="flow">
+    <div class="sh"><h2>What does one Saturday at the bakery look like with Ally?</h2><p>The same day and customers throughout: Rhea's photo cake, Karan's cricket-bat cake, Meera's eggless vanilla and Amit's delivery fee. Pick a moment.</p></div>
+    <div class="stepper n6" role="tablist" aria-label="Saturday">
+      <button role="tab" aria-selected="true" id="st0" aria-controls="s0"><i>Morning</i><span>Home</span></button>
+      <button role="tab" aria-selected="false" id="st1" aria-controls="s1" tabindex="-1"><i>Messages</i><span>Inbox and drafts</span></button>
+      <button role="tab" aria-selected="false" id="st2" aria-controls="s2" tabindex="-1"><i>Rhea</i><span>A custom order</span></button>
+      <button role="tab" aria-selected="false" id="st3" aria-controls="s3" tabindex="-1"><i>Kitchen</i><span>Orders and rules</span></button>
+      <button role="tab" aria-selected="false" id="st4" aria-controls="s4" tabindex="-1"><i>Meera</i><span>A wrong price</span></button>
+      <button role="tab" aria-selected="false" id="st5" aria-controls="s5" tabindex="-1"><i>Amit</i><span>A fee dispute</span></button>
+    </div>
+    <div class="spanel" role="tabpanel" id="s0" aria-labelledby="st0"><div class="sview"><div class="t txt"><h3>Home</h3><p>Ally's status, four numbers and only what needs her today. No incident, no noise.</p><ul><li>Each request says what is missing and has one button</li><li>The kitchen calendar shows confirmed orders only</li></ul><div class="meta"><span>Lakshmi</span><span>1 of 6</span></div></div><div class="t pic"><button class="zoom" data-full="img/ally/home.png"><img class="shot" src="img/ally/home.png" loading="lazy" alt="Home with today at a glance, three requests that need her and the kitchen calendar"></button></div></div></div>
+    <div class="spanel" role="tabpanel" id="s1" aria-labelledby="st1" hidden><div class="sview"><div class="t txt"><h3>Inbox and reply review</h3><p>One customer at a time with the full history, and every message labelled by who wrote it: the customer, Ally or Lakshmi.</p><ul><li>A draft shows the facts it used before she sends it</li><li>The step strip shows that sending is not confirming</li></ul><div class="meta"><span>Lakshmi</span><span>2 of 6</span></div></div><div class="t pic two"><button class="zoom" data-full="img/ally/inbox.png"><img class="shot" src="img/ally/inbox.png" loading="lazy" alt="Unified inbox with one selected customer"></button><button class="zoom" data-full="img/ally/reply-review.png"><img class="shot" src="img/ally/reply-review.png" loading="lazy" alt="AI reply review with the facts behind the draft"></button></div></div></div>
+    <div class="spanel" role="tabpanel" id="s2" aria-labelledby="st2" hidden><div class="sview"><div class="t txt"><h3>A custom order</h3><p>Rhea wants a 2 kg photo cake for tomorrow morning. Three of the four checks fail, so Ally asks Lakshmi for a quote instead of promising a date.</p><ul><li>Lead time, capacity, ingredients and price each pass or fail on their own</li><li>The order stays an enquiry until she confirms it</li></ul><div class="meta"><span>Rhea and Lakshmi</span><span>3 of 6</span></div></div><div class="t pic two"><button class="zoom" data-full="img/ally/custom-order.png"><img class="shot" src="img/ally/custom-order.png" loading="lazy" alt="Custom order review with four checks"></button><button class="zoom" data-full="img/ally/order-confirmed.png"><img class="shot" src="img/ally/order-confirmed.png" loading="lazy" alt="Order confirmed as a separate step"></button></div></div></div>
+    <div class="spanel" role="tabpanel" id="s3" aria-labelledby="st3" hidden><div class="sview"><div class="t txt"><h3>Orders, knowledge and rules</h3><p>Order state, payment and a fee dispute sit in separate columns. Every price carries a source and a date.</p><ul><li>The schedule is built from confirmed orders only</li><li>AI rules per topic, each saying what it changes, plus a list of things Ally must never say</li></ul><div class="meta"><span>Lakshmi</span><span>4 of 6</span></div></div><div class="t pic two"><button class="zoom" data-full="img/ally/orders-kitchen.png"><img class="shot" src="img/ally/orders-kitchen.png" loading="lazy" alt="Orders and kitchen with order state, payment and dispute columns"></button><button class="zoom" data-full="img/ally/ai-rules.png"><img class="shot" src="img/ally/ai-rules.png" loading="lazy" alt="AI rules with per-topic controls and the never-say list"></button></div></div></div>
+    <div class="spanel" role="tabpanel" id="s4" aria-labelledby="st4" hidden><div class="sview"><div class="t txt"><h3>When Ally gets it wrong</h3><p>Ally quoted ₹850 for a cake that costs ₹950 on the current menu, and the message is already delivered. This flow opens from a notification, never on Home.</p><ul><li>She chooses: honour ₹850, apply ₹950, or something else</li><li>Ally suggests a rule change but never applies one by itself</li></ul><div class="meta"><span>Meera and Lakshmi</span><span>5 of 6</span></div></div><div class="t pic two"><button class="zoom" data-full="img/ally/lakshmi-decides.png"><img class="shot" src="img/ally/lakshmi-decides.png" loading="lazy" alt="Wrong price detected: Lakshmi decides how to correct it"></button><button class="zoom" data-full="img/ally/rule-approved.png"><img class="shot" src="img/ally/rule-approved.png" loading="lazy" alt="Rule change approved by Lakshmi, with the customer tracked until settled"></button></div></div></div>
+    <div class="spanel" role="tabpanel" id="s5" aria-labelledby="st5" hidden><div class="sview"><div class="t txt"><h3>Keeping control</h3><p>Amit disputes a ₹150 delivery fee. Ally stops replying in that chat only, keeps the whole history and hands Lakshmi the keyboard.</p><ul><li>The alert says what happened, why Ally stopped and where it leads</li><li>Pausing everything spells out what does and doesn't change</li></ul><div class="meta"><span>Amit and Lakshmi</span><span>6 of 6</span></div></div><div class="t pic two"><button class="zoom" data-full="img/ally/dispute.png"><img class="shot" src="img/ally/dispute.png" loading="lazy" alt="Dispute detected alert"></button><button class="zoom" data-full="img/ally/pause-all.png"><img class="shot" src="img/ally/pause-all.png" loading="lazy" alt="Pausing everything dialog"></button></div></div></div>
+  </section>
 
-    <!-- 01 context -->
-    <section class="sec" data-name="CONTEXT" id="context">
-      <div class="sec-head">
-        <p class="sec-label"><span>01</span>Context and problem</p>
-        <h2>Her orders arrive on WhatsApp. <b>Her name is on every reply.</b></h2>
+  <section class="sec" id="decisions">
+    <div class="sh"><h2>Where does Ally stop and hand over to Lakshmi?</h2><p>Four calls decide it. Pick one to see what it fixes.</p></div>
+    <div class="dec">
+      <div class="dlist" role="tablist" aria-label="Decisions">
+        <button role="tab" aria-selected="true" aria-controls="d1" id="dt1"><b>A</b><span>Sending a reply doesn't confirm an order</span></button>
+        <button role="tab" aria-selected="false" aria-controls="d2" id="dt2" tabindex="-1"><b>B</b><span>Facts on every draft, never a score</span></button>
+        <button role="tab" aria-selected="false" aria-controls="d3" id="dt3" tabindex="-1"><b>C</b><span>Pause one chat, not the whole assistant</span></button>
+        <button role="tab" aria-selected="false" aria-controls="d4" id="dt4" tabindex="-1"><b>D</b><span>A dashboard for her, WhatsApp for customers</span></button>
       </div>
-      <div class="scene">
-        <p class="scene-lines">
-          <span>Lakshmi runs a home bakery from her kitchen in Bengaluru.</span>
-          <span>Messages come in late at night, during school pickup and in the middle of baking.</span>
-          <span class="bad">Some go unanswered, others get late replies, and orders are lost.</span>
-        </p>
-        <p class="body" style="font-size:17px">An AI assistant can now reply to customers for her: answer questions, take orders, quote prices and send reminders. Lakshmi sees the value, but she is hesitant to let it speak for her business. Most AI tools are designed for the customer's side of the chat. Very few are designed for the owner.</p>
-      </div>
-      <div class="block">
-        <h3>The kind of messages she gets</h3>
-        <div class="quotes">
-          <blockquote><p>&ldquo;Hi aunty, do you have the eggless chocolate cake today?&rdquo;</p><cite><b>A routine question</b></cite></blockquote>
-          <blockquote><p>&ldquo;Can you make a 2 kg photo cake by tomorrow morning? Urgent please.&rdquo;</p><cite><b>A custom order</b></cite></blockquote>
-          <blockquote><p>&ldquo;My order was supposed to come at 5. It's 6:30. Very disappointed.&rdquo;</p><cite><b>A complaint</b></cite></blockquote>
+      <div>
+        <div class="t dview" role="tabpanel" id="d1" aria-labelledby="dt1">
+          <button class="zoom" data-full="img/ally/custom-order.png"><img class="shot" src="img/ally/custom-order.png" loading="lazy" alt="Custom order review: lead time, capacity, ingredients and pricing each pass or fail on their own"></button>
+          <dl><div><dt>Fixes</dt><dd><span class="when">Orders</span>Approving a reply quietly put the order into the kitchen schedule</dd></div><div><dt>The design</dt><dd class="c">Four steps: review the reply, send it, collect missing details, confirm the order. Confirm stays locked until the details exist.</dd></div><div><dt>Why</dt><dd>The quickest action was also making a commitment nobody had agreed to. This one rule changed five screens.</dd></div></dl>
         </div>
-        <p class="caption">Example messages from the design brief.</p>
-      </div>
-      <div class="block">
-        <h3>What is at risk when the AI replies for her</h3>
-        <div class="issues">
-          <div><span class="k">Risk 01</span><h4>A wrong price</h4><p>A quote she cannot honour, already delivered and impossible to unsend.</p></div>
-          <div><span class="k">Risk 02</span><h4>A mishandled complaint</h4><p>An upset customer argued with by a machine.</p></div>
-          <div><span class="k">Risk 03</span><h4>An impossible deadline</h4><p>A cake promised for tomorrow when the kitchen is already full.</p></div>
-          <div><span class="k">Risk 04</span><h4>A silent commitment</h4><p>An order treated as confirmed because a message was sent.</p></div>
+        <div class="t dview" role="tabpanel" id="d2" aria-labelledby="dt2" hidden>
+          <button class="zoom" data-full="img/ally/reply-review.png"><img class="shot" src="img/ally/reply-review.png" loading="lazy" alt="AI reply review: the draft, the facts behind it and the step strip"></button>
+          <dl><div><dt>Fixes</dt><dd><span class="when">Drafts</span>A confidence percentage she has no way to check</dd></div><div><dt>The design</dt><dd class="c">Each draft shows the figure it used, where it came from and how old it is. Stale facts can't be used for commitments.</dd></div><div><dt>Why</dt><dd>Lakshmi can check a price against her menu. She can't check a percentage.</dd></div></dl>
+        </div>
+        <div class="t dview" role="tabpanel" id="d3" aria-labelledby="dt3" hidden>
+          <button class="zoom" data-full="img/ally/chat-paused.png"><img class="shot" src="img/ally/chat-paused.png" loading="lazy" alt="Amit's chat paused: full history, states kept separate and an owner-only note explaining the pause"></button>
+          <dl><div><dt>Fixes</dt><dd><span class="when">Complaints</span>One on/off switch for the whole assistant</dd></div><div><dt>The design</dt><dd class="c">Ally steps back in that chat only. A manual reply doesn't restart Ally; resuming is its own confirmed action.</dd></div><div><dt>Why</dt><dd>An upset customer needs Lakshmi, while routine questions in every other chat still need answers.</dd></div></dl>
+        </div>
+        <div class="t dview" role="tabpanel" id="d4" aria-labelledby="dt4" hidden>
+          <div class="duo phones" style="grid-template-columns:repeat(3,minmax(0,1fr));max-width:620px;margin:0 auto;width:100%"><figure><span class="k">Urgent approval</span><img class="shot phone" src="img/ally/m-urgent.png" loading="lazy" alt="Urgent approval on the phone"></figure><figure><span class="k">Customer side</span><img class="shot phone" src="img/ally/m-customer.png" loading="lazy" alt="The customer side on WhatsApp"></figure><figure><span class="k">Wrong price</span><img class="shot phone" src="img/ally/m-wrong-price.png" loading="lazy" alt="Wrong-price recovery on the phone"></figure></div>
+          <dl><div><dt>Fixes</dt><dd><span class="when">Surfaces</span>A new app customers would have to install</dd></div><div><dt>The design</dt><dd class="c">Customers stay on WhatsApp. Lakshmi gets one responsive web dashboard, desktop first, that also works on her phone.</dd></div><div><dt>Why</dt><dd>Her customers already talk to her there. On the phone: one task per screen, large targets, and the decision where her thumb already is.</dd></div></dl>
         </div>
       </div>
-      <div class="problem">
-        <span class="k">How might we</span>
-        <p>How might we let Lakshmi delegate routine customer conversations to AI without losing control of business commitments or customer trust?</p>
-      </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- 02 research -->
-    <section class="sec" data-name="RESEARCH" id="research">
-      <div class="sec-head">
-        <p class="sec-label"><span>02</span>Research</p>
-        <h2>What does a small business owner <b>refuse to let software decide?</b></h2>
-        <p class="body">One question had to be answered before anything was designed. Desk research gave the pattern; the conversations gave the texture.</p>
+  <section class="sec" id="problem">
+    <div class="sh"><h2>Why would a baker hesitate to let AI reply for her?</h2><p>Messages arrive late at night, during school pickup and mid-bake. Some go unanswered and orders are lost. An AI could reply, but most AI tools are built for the customer's side of the chat, not the owner's.</p></div>
+    <div class="say" style="grid-template-columns:repeat(3,minmax(0,1fr));margin-top:0">
+      <blockquote><p>"Hi aunty, do you have the eggless chocolate cake today?"</p><cite>A routine question</cite></blockquote>
+      <blockquote><p>"Can you make a 2 kg photo cake by tomorrow morning? Urgent please."</p><cite>A custom order</cite></blockquote>
+      <blockquote><p>"My order was supposed to come at 5. It's 6:30. Very disappointed."</p><cite>A complaint</cite></blockquote>
+    </div>
+    <ol class="hours four" style="margin-top:14px">
+      <li class="t"><span class="tag">Price</span><h3>A quote she can't honour</h3><p>Already delivered, and impossible to unsend.</p></li>
+      <li class="t"><span class="tag">Complaint</span><h3>A machine arguing</h3><p>An upset customer answered by software instead of her.</p></li>
+      <li class="t"><span class="tag">Deadline</span><h3>An impossible promise</h3><p>A cake promised for tomorrow when the kitchen is full.</p></li>
+      <li class="t"><span class="tag">Order</span><h3>A silent commitment</h3><p>An order treated as confirmed because a message went out.</p></li>
+    </ol>
+    <div class="approach">
+      <div class="t"><p class="lab">The question I worked on</p><p style="margin-top:10px">How might Lakshmi hand routine customer chats to AI without losing control of business commitments or customer trust?</p></div>
+      <div class="t"><p class="lab">How I answered it</p><p class="big" style="margin-top:10px">Ally handles the routine work. Lakshmi controls every business commitment.</p></div>
+    </div>
+  </section>
+
+  <section class="sec" id="research">
+    <div class="sh"><h2>What does a small business owner refuse to let software decide?</h2><p>That question came first. Desk research gave the pattern, and conversations with two owners gave the detail.</p></div>
+    <div class="minis" style="margin-top:0">
+      <div class="t"><h3>Small sellers on WhatsApp</h3><p>How orders, prices and complaints work when the shop is a chat thread and the records are a notebook.</p></div>
+      <div class="t"><h3>Existing AI assistants</h3><p>How Intercom Fin, Gorgias and Shopify Inbox handle handoff, approval and tone, and where they stop.</p></div>
+      <div class="t"><h3>Owner dashboards</h3><p>How they usually show attention, status and approval.</p></div>
+      <div class="t"><h3>Two owners</h3><p>My cousin, who runs a home bakery, and a woman on my campus who started a Maharashtrian food business. Both take orders on WhatsApp and phone.</p></div>
+    </div>
+    <div class="flips" style="grid-template-columns:repeat(4,minmax(0,1fr));margin-top:14px">
+      <button class="flip" aria-pressed="false"><span class="n">FINDING 1</span><p class="from">Enquiries get missed when the person on WhatsApp is busy, or isn't the one who runs the business.</p><p class="to">One list of what needs her today, and an alert on her phone.</p><span class="hint">Show the design change</span></button>
+      <button class="flip" aria-pressed="false"><span class="n">FINDING 2</span><p class="from">Regulars, friends and family often get the delivery fee waived.</p><p class="to">Fees, discounts and refunds are never decided by Ally.</p><span class="hint">Show the design change</span></button>
+      <button class="flip" aria-pressed="false"><span class="n">FINDING 3</span><p class="from">Owners answer customers in between kitchen work.</p><p class="to">Drafts arrive ready, with the facts attached, on desktop or phone.</p><span class="hint">Show the design change</span></button>
+      <button class="flip" aria-pressed="false"><span class="n">FINDING 4</span><p class="from">Every business has its own products, prices and ways of taking orders.</p><p class="to">Her own menu, prices and rules, each with a source and a date.</p><span class="hint">Show the design change</span></button>
+    </div>
+    <h3 class="sub">Five rules every screen had to follow</h3>
+    <div class="strip five">
+      <div class="t"><h3>Automate only the routine</h3><p class="rule">Opening hours and standard prices, and only when the data behind them is verified and fresh.</p></div>
+      <div class="t"><h3>A person owns consequences</h3><p class="rule">Anything priced, promised, confirmed or invoiced waits for Lakshmi.</p></div>
+      <div class="t"><h3>Facts, not a score</h3><p class="rule">Every draft shows its figure, source and age. No confidence percentages.</p></div>
+      <div class="t"><h3>Mistakes can be undone</h3><p class="rule">If something wrong was sent, the product helps fix it and tracks whether the customer is settled.</p></div>
+      <div class="t"><h3>Pausing is real control</h3><p class="rule">Stop per chat or everywhere. Nothing restarts until she says so.</p></div>
+    </div>
+  </section>
+
+  <section class="sec" id="people">
+    <div class="sh"><h2>Who is on each side of the chat?</h2><p>The customer never leaves WhatsApp and installs nothing. Lakshmi gets a web dashboard. Ally sits between them and only speaks alone when the data behind the answer is verified.</p></div>
+    <div class="pgrid">
+      <div class="t person main"><span class="at">Owner</span><h3>Lakshmi<small>Home baker, Bengaluru</small></h3><p><b>Wants</b>Nothing promised in her name that she can't deliver.</p><p class="w"><b>Today</b>She is the baker, the sales desk and the accountant. Replies happen between trays, often one-handed. Prices and lead times live in her head and a notebook.</p></div>
+      <div class="t person"><span class="at">Customer</span><h3>Rhea<small>Wants a 2 kg photo cake by tomorrow</small></h3><p><b>Wants</b>A clear answer on WhatsApp.</p><p class="w"><b>Risk</b>A promise the kitchen can't keep.</p></div>
+      <div class="t person"><span class="at">Customer</span><h3>Amit<small>Disputes a ₹150 delivery fee</small></h3><p><b>Wants</b>An answer from Lakshmi herself.</p><p class="w"><b>Risk</b>Being argued with by a machine.</p></div>
+    </div>
+  </section>
+
+  <section class="sec" id="structure">
+    <div class="sh"><h2>How is Ally organised?</h2><p>Overview, Inbox, Orders and Kitchen, Knowledge and Rules, Activity Log and Settings. On a phone, the side panel becomes a bottom bar.</p></div>
+    <div class="figs">
+      <figure class="t"><button class="zoom" data-full="img/ally/ia.png"><img class="shot" src="img/ally/ia.png" loading="lazy" alt="Information architecture: Lakshmi's web dashboard and the customer's WhatsApp, with what sits under each"></button><figcaption><b>Information architecture</b>The dashboard and WhatsApp, and what sits under each.</figcaption></figure>
+      <figure class="t"><button class="zoom" data-full="img/ally/flows.png"><img class="shot" src="img/ally/flows.png" loading="lazy" alt="User flows: a routine question, a custom order, when Ally gets it wrong, and handing a chat back"></button><figcaption><b>User flows</b>Every point where Ally stops to ask, and every way back when the answer is no.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="sec" id="iteration">
+    <div class="sh"><h2>What changed after the wireframes?</h2><p>I made quick grey wireframes with Claude Code before Figma. Twenty-three screens became eight core screens plus states. Drag to compare Home.</p></div>
+    <div class="ba">
+      <div class="frame">
+        <img src="img/ally/wf-home.png" loading="lazy" alt="Wireframe Home leading with a delivery fee complaint and a wrong-price incident">
+        <img class="after" src="img/ally/home.png" loading="lazy" alt="Final Home with today at a glance and only the requests that need her">
+        <span class="handle"></span>
+        <input type="range" min="0" max="100" value="50" aria-label="Compare the wireframe Home with the final Home">
       </div>
-      <table class="tbl stack">
-        <thead><tr><th>What I did</th><th>What I looked for</th></tr></thead>
+      <span class="l a">Wireframe</span><span class="l b">Final</span>
+    </div>
+    <div class="vgrid" style="grid-template-columns:repeat(3,minmax(0,1fr))">
+      <div class="t"><span>Home</span><h3>Calm first</h3><p>The first Home led with a wrong-price incident, so Ally looked unreliable before doing anything useful. Now it shows status, four numbers and what needs her.</p></div>
+      <div class="t"><span>Recovery</span><h3>Its own flow</h3><p>Fixing mistakes moved off Home into a full flow, opened from an alert or the activity log.</p></div>
+      <div class="t last"><span>Orders</span><h3>Send and confirm split</h3><p>Approving a reply used to schedule the order. Now confirm is a separate step, locked until the details exist.</p></div>
+    </div>
+  </section>
+
+  <section class="sec" id="final">
+    <div class="sh"><h2>Final solution</h2><p>Every screen in the final design, grouped by where it sits in the product. Click any screen to see it full size.</p></div>
+    <div class="t gallery">
+      <div class="gal-group"><h3 class="gal-h">Owner dashboard</h3><div class="gal desk"><figure><button class="zoom" data-full="img/ally/home.png"><img class="shot" src="img/ally/home.png" loading="lazy" alt="Home"></button><figcaption>Home</figcaption></figure><figure><button class="zoom" data-full="img/ally/inbox.png"><img class="shot" src="img/ally/inbox.png" loading="lazy" alt="Unified inbox"></button><figcaption>Unified inbox</figcaption></figure><figure><button class="zoom" data-full="img/ally/reply-review.png"><img class="shot" src="img/ally/reply-review.png" loading="lazy" alt="AI reply review"></button><figcaption>AI reply review</figcaption></figure><figure><button class="zoom" data-full="img/ally/custom-order.png"><img class="shot" src="img/ally/custom-order.png" loading="lazy" alt="Custom order review"></button><figcaption>Custom order review</figcaption></figure><figure><button class="zoom" data-full="img/ally/order-confirmed.png"><img class="shot" src="img/ally/order-confirmed.png" loading="lazy" alt="Order confirmed"></button><figcaption>Order confirmed</figcaption></figure><figure><button class="zoom" data-full="img/ally/orders-kitchen.png"><img class="shot" src="img/ally/orders-kitchen.png" loading="lazy" alt="Orders and kitchen"></button><figcaption>Orders and kitchen</figcaption></figure><figure><button class="zoom" data-full="img/ally/ai-rules.png"><img class="shot" src="img/ally/ai-rules.png" loading="lazy" alt="AI rules"></button><figcaption>AI rules</figcaption></figure></div></div>
+      <div class="gal-group"><h3 class="gal-h">When something goes wrong</h3><div class="gal desk"><figure><button class="zoom" data-full="img/ally/lakshmi-decides.png"><img class="shot" src="img/ally/lakshmi-decides.png" loading="lazy" alt="Wrong price: Lakshmi decides"></button><figcaption>Wrong price: Lakshmi decides</figcaption></figure><figure><button class="zoom" data-full="img/ally/rule-approved.png"><img class="shot" src="img/ally/rule-approved.png" loading="lazy" alt="Rule change approved"></button><figcaption>Rule change approved</figcaption></figure><figure><button class="zoom" data-full="img/ally/dispute.png"><img class="shot" src="img/ally/dispute.png" loading="lazy" alt="Dispute detected"></button><figcaption>Dispute detected</figcaption></figure><figure><button class="zoom" data-full="img/ally/chat-paused.png"><img class="shot" src="img/ally/chat-paused.png" loading="lazy" alt="Chat paused"></button><figcaption>Chat paused</figcaption></figure><figure><button class="zoom" data-full="img/ally/pause-all.png"><img class="shot" src="img/ally/pause-all.png" loading="lazy" alt="Pausing everything"></button><figcaption>Pausing everything</figcaption></figure></div></div>
+      <div class="gal-group"><h3 class="gal-h">On the phone</h3><div class="gal phone"><figure><button class="zoom" data-full="img/ally/m-urgent.png"><img class="shot phone" src="img/ally/m-urgent.png" loading="lazy" alt="Urgent approval"></button><figcaption>Urgent approval</figcaption></figure><figure><button class="zoom" data-full="img/ally/m-customer.png"><img class="shot phone" src="img/ally/m-customer.png" loading="lazy" alt="Customer on WhatsApp"></button><figcaption>Customer on WhatsApp</figcaption></figure><figure><button class="zoom" data-full="img/ally/m-wrong-price.png"><img class="shot phone" src="img/ally/m-wrong-price.png" loading="lazy" alt="Wrong-price recovery"></button><figcaption>Wrong-price recovery</figcaption></figure></div></div>
+    </div>
+  </section>
+
+  <section class="sec" id="outcome">
+    <div class="sh"><h2>Which trust claims need testing first?</h2><p>The design makes a lot of claims about trust, and most are untested. This came from a 48-hour task: 27 frames, 4 user flows and 2 edge-case flows, on desktop and phone.</p></div>
+    <div class="t measure">
+      <table>
+        <thead><tr><th>Question</th><th>Test</th><th></th></tr></thead>
         <tbody>
-          <tr><td>How small sellers work on WhatsApp</td><td data-k="Looked for">How orders, prices and complaints are handled when the shopfront is a chat thread and the records are a notebook</td></tr>
-          <tr><td>Existing AI assistants</td><td data-k="Looked for">How Intercom Fin, Gorgias and Shopify Inbox handle handoff, approval and tone, and where they stop short</td></tr>
-          <tr><td>Dashboard patterns</td><td data-k="Looked for">How owner dashboards usually show attention, status and approval</td></tr>
-          <tr><td>Conversations with two owners</td><td data-k="Looked for">How they manage incoming orders, keep track of requests and handle customer expectations while also preparing the food</td></tr>
+          <tr><td>Does the owner know when an order is actually confirmed?</td><td class="plain">Give her a custom order and watch whether she stops at the reply or looks for the confirm step. If she thinks it's booked, the step strip failed.</td><td></td></tr>
+          <tr><td>Does Ally help when something goes wrong?</td><td class="plain">Show the wrong-price case. Can she understand it, decide the fix and feel in control of the outcome?</td><td></td></tr>
+          <tr><td>Would she leave Ally with routine messages?</td><td class="plain">Ask her to pause Ally, review open chats and resume. Does she understand what happens next?</td><td></td></tr>
         </tbody>
       </table>
-      <div class="block">
-        <h3>Who I spoke to</h3>
-        <div class="scope">
-          <div><h4>My cousin, who runs a home bakery</h4><p>Orders come in on WhatsApp and phone calls. Her husband handles her WhatsApp orders.</p></div>
-          <div><h4>A woman from my campus</h4><p>She recently started a Maharashtrian food business, also taking orders on WhatsApp and phone calls.</p></div>
-        </div>
+    </div>
+    <div class="minis" style="margin-top:0;margin-bottom:14px">
+      <div class="t"><h3>Not done: customer side</h3><p>The customer views are first drafts. A full dispute from their side still needs designing.</p></div>
+      <div class="t"><h3>Not done: scale</h3><p>Four items needing attention is calm. Forty would need sorting, not a list.</p></div>
+      <div class="t"><h3>Not done: onboarding</h3><p>It assumes a verified menu exists. Getting a baker to enter one is its own problem.</p></div>
+      <div class="t"><h3>Not done: accessibility</h3><p>Contrast is checked. Keyboard order, screen readers and dynamic type are not.</p></div>
+    </div>
+    <div class="ogrid">
+      <div class="t notes">
+        <p class="lab">Notes for next time</p>
+        <ul>
+          <li><b>Make the gap visible.</b> Answering a customer and committing the kitchen are different moments.</li>
+          <li><b>Show the source.</b> The figure, where it came from and its date work better than any percentage.</li>
+          <li><b>Close the loop with the customer.</b> A correction isn't done until the customer is settled.</li>
+          <li><b>Treat pausing as a main control.</b> Nothing restarts until she says so.</li>
+          <li><b>AI tools helped me move fast.</b> Claude and GPT to list every screen in the brief, Claude Code for grey wireframes before Figma.</li>
+        </ul>
       </div>
-      <div class="block">
-        <h3>4 insights from these conversations</h3>
-        <div class="insights">
-          <div class="insight"><span class="k">Insight 01</span><h4>Missed orders</h4><p>Enquiries get overlooked when the person managing WhatsApp is busy, or is not the one who runs the business.</p><p class="to">One list of what needs her today, and an alert on her phone</p></div>
-          <div class="insight"><span class="k">Insight 02</span><h4>Flexible delivery fees</h4><p>Regular customers, friends and family may get the delivery fee waived.</p><p class="to">Fees, discounts and refunds are never decided by Ally</p></div>
-          <div class="insight"><span class="k">Insight 03</span><h4>Orders during food preparation</h4><p>Owners manage customer messages alongside kitchen work.</p><p class="to">Drafts arrive ready, with the facts attached, on desktop or phone</p></div>
-          <div class="insight"><span class="k">Insight 04</span><h4>Different business needs</h4><p>Each business has its own products, pricing and order practices.</p><p class="to">Her own menu, prices and rules, each with a source and a date</p></div>
-        </div>
-      </div>
-      <div class="block">
-        <h3>5 principles every screen had to follow</h3>
-        <div class="issues">
-          <div><span class="k">Principle 01</span><h4>Automate only the routine</h4><p>Ally answers opening hours and standard menu prices, and only when the data behind the answer is verified and fresh.</p></div>
-          <div><span class="k">Principle 02</span><h4>Consequences need a human</h4><p>Anything priced, promised, confirmed or invoiced stops and waits for Lakshmi.</p></div>
-          <div><span class="k">Principle 03</span><h4>Show the facts, not a score</h4><p>Every draft carries the figure it used, where it came from and how old it is. No confidence percentages.</p></div>
-          <div><span class="k">Principle 04</span><h4>Mistakes must be recoverable</h4><p>When something wrong is already sent, the product helps correct it and tracks whether the customer is actually satisfied.</p></div>
-          <div><span class="k">Principle 05</span><h4>Pausing is real control</h4><p>Automation can be stopped per chat or everywhere, and nothing resumes until she says so.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 03 users -->
-    <section class="sec" data-name="USERS" id="users">
-      <div class="sec-head">
-        <p class="sec-label"><span>03</span>Who it's for</p>
-        <h2>One owner who decides, <b>and the customers who never see the dashboard.</b></h2>
-      </div>
-      <div class="people">
-        <div class="person main">
-          <div class="who"><span class="ava" aria-hidden="true">L</span><div><p>Lakshmi</p><p>Home baker, Bengaluru</p></div></div>
-          <p class="q">"If it promises something I can't deliver, that's my name on it."</p>
-          <p class="needs"><b>Her day</b>She is the baker, the sales desk and the accountant. Replies happen in the gaps between trays, often with one hand. Prices and lead times live in her head and a notebook.</p>
-        </div>
-        <div class="person">
-          <div class="who"><span class="ava" aria-hidden="true">R</span><div><p>Rhea</p><p>Customer</p></div></div>
-          <p class="q">"A 2 kg photo cake by tomorrow morning."</p>
-          <p class="needs"><b>Needs</b>A clear answer on WhatsApp, not a promise the kitchen can't keep.</p>
-        </div>
-        <div class="person">
-          <div class="who"><span class="ava" aria-hidden="true">A</span><div><p>Amit</p><p>Customer</p></div></div>
-          <p class="q">Disputes a &#8377;150 delivery fee.</p>
-          <p class="needs"><b>Needs</b>To be answered by Lakshmi herself, not argued with by a machine.</p>
-        </div>
-      </div>
-      <p class="pattern"><span class="k">Two surfaces, one rule</span>The customer never leaves WhatsApp and installs nothing. Lakshmi gets a responsive web dashboard. Ally sits between them and is only allowed to speak on its own when the data behind the answer is verified.</p>
-    </section>
-
-    <!-- 04 decisions -->
-    <section class="sec" data-name="DECISIONS" id="decisions">
-      <div class="sec-head">
-        <p class="sec-label"><span>04</span>Key decisions</p>
-        <h2>Ally handles routine work. <b>Lakshmi controls business commitments.</b></h2>
-      </div>
-
-      <article class="decision wide">
-        <div class="d-text">
-          <span class="k">Decision 01</span>
-          <h3>Sending a reply is not confirming an order</h3>
-          <dl>
-            <div><dt>Instead of</dt><dd>Approving a reply that quietly moves the order into the kitchen schedule</dd></div>
-            <div><dt>I chose</dt><dd class="chose">Four separate steps: review the reply, send it, collect missing details, confirm the order. Confirm stays locked until the details exist</dd></div>
-            <div><dt>Because</dt><dd>The fastest, most natural action was also making a commitment nobody had agreed to.</dd></div>
-          </dl>
-        </div>
-        <div class="d-visual">
-          <div class="ba">
-            <div class="ba-col"><span class="tag">The steps</span>
-              <div class="mini"><div class="stepper"><span class="done"><i>&#10003;</i>Review reply</span><span class="done"><i>&#10003;</i>Send reply</span><span class="now"><i>3</i>Collect missing details</span><span><i>4</i>Confirm order</span></div></div>
-            </div>
-            <div class="arrow" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 20 20" fill="none"><path d="M4 10h12M11 5l5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-            <div class="ba-col"><span class="tag after">On the screen</span><button class="zoom" data-full="img/ally/custom-order.png" aria-label="Open the Custom order review screen"><img class="shot" src="img/ally/custom-order.png" width="1440" height="900" loading="lazy" alt="Custom order review: lead time, capacity, ingredients and pricing each pass or fail on their own"></button></div>
-          </div>
-          <p class="caption">Only confirmed orders reach the kitchen schedule. This one rule changed five screens: the inbox, reply review, custom order review, orders and the schedule.</p>
-        </div>
-      </article>
-
-      <article class="decision wide">
-        <div class="d-text">
-          <span class="k">Decision 02</span>
-          <h3>Show the facts, not a confidence score</h3>
-          <dl>
-            <div><dt>Instead of</dt><dd>A confidence percentage on each AI draft</dd></div>
-            <div><dt>I chose</dt><dd class="chose">The figure the draft used, where it came from and how old it is. Stale items are blocked from commitments</dd></div>
-            <div><dt>Because</dt><dd>Lakshmi can check a price against her menu. She can't check a percentage.</dd></div>
-          </dl>
-        </div>
-        <div class="d-visual">
-          <div class="stage">
-            <button class="zoom" data-full="img/ally/reply-review.png" aria-label="Open the AI reply review screen"><img class="shot" src="img/ally/reply-review.png" width="1440" height="900" loading="lazy" alt="AI reply review: the draft, the facts behind it and the step strip"></button>
-          </div>
-          <p class="caption">AI reply review: the draft, the facts behind it, and the step strip that separates sending from confirming.</p>
-        </div>
-      </article>
-
-      <article class="decision wide">
-        <div class="d-text">
-          <span class="k">Decision 03</span>
-          <h3>Pause one chat, not the whole assistant</h3>
-          <dl>
-            <div><dt>Instead of</dt><dd>One on/off switch for the AI</dd></div>
-            <div><dt>I chose</dt><dd class="chose">Ally steps back in that chat only. A manual reply does not resume Ally; resuming is its own confirmed action</dd></div>
-            <div><dt>Because</dt><dd>An upset customer needs Lakshmi, while the routine questions in every other chat still need answering.</dd></div>
-          </dl>
-        </div>
-        <div class="d-visual">
-          <div class="stage">
-            <button class="zoom" data-full="img/ally/chat-paused.png" aria-label="Open the This chat paused screen"><img class="shot" src="img/ally/chat-paused.png" width="1440" height="900" loading="lazy" alt="Amit's chat paused: full history, states kept separate and an owner-only note explaining the pause"></button>
-          </div>
-          <p class="caption">Full history, states kept separate, and an owner-only note explaining the pause.</p>
-        </div>
-      </article>
-
-      <article class="decision wide">
-        <div class="d-text">
-          <span class="k">Decision 04</span>
-          <h3>A dashboard for her, WhatsApp for them</h3>
-          <dl>
-            <div><dt>Instead of</dt><dd>A new app that customers would have to install</dd></div>
-            <div><dt>I chose</dt><dd class="chose">Customers stay on WhatsApp. Lakshmi gets one responsive web dashboard, desktop first, that works on her phone</dd></div>
-            <div><dt>Because</dt><dd>Her customers already talk to her there. On the phone, it is not a separate app: one main task per screen, large targets, and the decision at the bottom where her thumb already is.</dd></div>
-          </dl>
-        </div>
-        <div class="d-visual">
-          <div class="stage phone-stage">
-            <div class="phones">
-              <figure><button class="zoom" data-full="img/ally/m-urgent.png" aria-label="Open Urgent approval on the phone"><img class="shot" src="img/ally/m-urgent.png" width="390" height="844" loading="lazy" alt="Urgent approval on the phone"></button><figcaption><b>Urgent approval</b></figcaption></figure>
-              <figure><button class="zoom" data-full="img/ally/m-customer.png" aria-label="Open the customer side on WhatsApp"><img class="shot" src="img/ally/m-customer.png" width="390" height="844" loading="lazy" alt="The customer side on WhatsApp"></button><figcaption><b>The customer side</b></figcaption></figure>
-              <figure><button class="zoom" data-full="img/ally/m-wrong-price.png" aria-label="Open Wrong-price recovery on the phone"><img class="shot" src="img/ally/m-wrong-price.png" width="390" height="844" loading="lazy" alt="Wrong-price recovery on the phone"></button><figcaption><b>Wrong-price recovery</b></figcaption></figure>
-            </div>
-          </div>
-        </div>
-      </article>
-    </section>
-
-    <!-- 05 structure -->
-    <section class="sec" data-name="STRUCTURE" id="structure">
-      <div class="sec-head">
-        <p class="sec-label"><span>05</span>Structure</p>
-        <h2>One product, two surfaces. <b>The same navigation on desktop and phone.</b></h2>
-        <p class="body">Overview, Inbox, Orders and Kitchen, Knowledge and Rules, Activity Log and Settings. On a phone the side panel becomes a bottom bar.</p>
-      </div>
-      <figure class="block">
-        <div class="stage tight rise"><button class="zoom" data-full="img/ally/ia.png" aria-label="Open the information architecture full size"><img class="shot flat" src="img/ally/ia.png" width="1440" height="680" loading="lazy" alt="Information architecture: Lakshmi's web dashboard and the customer's WhatsApp, with what sits under each"></button></div>
-        <figcaption class="caption">Information architecture. Click to open it full size.</figcaption>
-      </figure>
-      <figure class="block">
-        <div class="stage tight rise"><button class="zoom" data-full="img/ally/flows.png" aria-label="Open the user flows full size"><img class="shot flat" src="img/ally/flows.png" width="1440" height="1433" loading="lazy" alt="User flows: a routine question, a custom order, when Ally gets it wrong, and handing a chat back"></button></div>
-        <figcaption class="caption">User flows. Each one includes every point where Ally has to stop and ask, and every way back when the answer is no.</figcaption>
-      </figure>
-    </section>
-
-    <!-- 06 product -->
-    <section class="sec" data-name="PRODUCT" id="product">
-      <div class="sec-head">
-        <p class="sec-label"><span>06</span>The product</p>
-        <h2>One Saturday at Lakshmi's bakery, <b>from a routine question to a wrong price.</b></h2>
-        <p class="body">Every screen uses the same day and the same customers: Rhea's photo cake, Karan's cricket-bat cake, Meera's eggless vanilla and Amit's delivery fee.</p>
-      </div>
-      <div class="moments">
-        <div class="moment">
-          <div class="m-text">
-            <span class="m-no">01</span>
-            <h3>Home</h3>
-            <p class="body" style="font-size:16px">Ally's status, four numbers, and only the things that need her today. No incident, no noise.</p>
-            <ul><li>Each request says what is missing and has one button</li><li>The kitchen calendar shows confirmed orders only</li></ul>
-            <span class="solves">Solves insight 01</span>
-          </div>
-          <div class="stage rise"><button class="zoom" data-full="img/ally/home.png" aria-label="Open the Home screen"><img class="shot" src="img/ally/home.png" width="1440" height="900" loading="lazy" alt="Home with today at a glance, three requests that need her and the kitchen calendar"></button></div>
-        </div>
-
-        <div class="moment-wide">
-          <div class="m-text">
-            <span class="m-no">02</span>
-            <div><h3>Inbox and reply review</h3><p class="body" style="font-size:16px">One selected customer, the full history, and every message labelled by who wrote it: the customer, Ally or Lakshmi.</p></div>
-            <div><ul><li>A draft shows the facts it used before she sends it</li><li>The step strip shows that sending is not confirming</li></ul><span class="solves" style="margin-top:14px;display:inline-block">Solves insight 03</span></div>
-          </div>
-          <div class="stage rise">
-            <div class="pair even">
-              <figure><button class="zoom" data-full="img/ally/inbox.png" aria-label="Open the Unified inbox screen"><img class="shot" src="img/ally/inbox.png" width="1440" height="900" loading="lazy" alt="Unified inbox with one selected customer"></button><figcaption class="caption">Unified inbox</figcaption></figure>
-              <figure><button class="zoom" data-full="img/ally/reply-review.png" aria-label="Open the AI reply review screen"><img class="shot" src="img/ally/reply-review.png" width="1440" height="900" loading="lazy" alt="AI reply review with the facts behind the draft"></button><figcaption class="caption">AI reply review</figcaption></figure>
-            </div>
-          </div>
-        </div>
-
-        <div class="moment-wide">
-          <div class="m-text">
-            <span class="m-no">03</span>
-            <div><h3>A custom order</h3><p class="body" style="font-size:16px">Rhea wants a 2 kg photo cake for tomorrow morning. Three of the four checks fail, so Ally asks Lakshmi for a quote instead of promising a date.</p></div>
-            <div><ul><li>Lead time, capacity, ingredients and price each pass or fail on their own</li><li>The order stays at Enquiry until she confirms it</li></ul><span class="solves" style="margin-top:14px;display:inline-block">Solves insight 04</span></div>
-          </div>
-          <div class="stage rise">
-            <div class="pair even">
-              <figure><button class="zoom" data-full="img/ally/custom-order.png" aria-label="Open the Custom order review screen"><img class="shot" src="img/ally/custom-order.png" width="1440" height="900" loading="lazy" alt="Custom order review with four checks"></button><figcaption class="caption">Custom order review</figcaption></figure>
-              <figure><button class="zoom" data-full="img/ally/order-confirmed.png" aria-label="Open the Order confirmed screen"><img class="shot" src="img/ally/order-confirmed.png" width="1440" height="900" loading="lazy" alt="Order confirmed as a separate step"></button><figcaption class="caption">Confirming the order</figcaption></figure>
-            </div>
-          </div>
-        </div>
-
-        <div class="moment-wide">
-          <div class="m-text">
-            <span class="m-no">04</span>
-            <div><h3>Orders, knowledge and rules</h3><p class="body" style="font-size:16px">Order state, payment and a fee dispute are separate columns. Every price carries a source and a date.</p></div>
-            <div><ul><li>The schedule is built from confirmed orders only</li><li>Per-topic AI rules, each stating what it changes, plus a never-say list</li></ul><span class="solves" style="margin-top:14px;display:inline-block">Solves insights 02 and 04</span></div>
-          </div>
-          <div class="stage rise">
-            <div class="pair even">
-              <figure><button class="zoom" data-full="img/ally/orders-kitchen.png" aria-label="Open the Orders and kitchen screen"><img class="shot" src="img/ally/orders-kitchen.png" width="1440" height="900" loading="lazy" alt="Orders and kitchen with order state, payment and dispute columns"></button><figcaption class="caption">Orders and kitchen</figcaption></figure>
-              <figure><button class="zoom" data-full="img/ally/ai-rules.png" aria-label="Open the AI rules screen"><img class="shot" src="img/ally/ai-rules.png" width="1440" height="900" loading="lazy" alt="AI rules with per-topic controls and the never-say list"></button><figcaption class="caption">AI rules</figcaption></figure>
-            </div>
-          </div>
-        </div>
-
-        <div class="moment-wide">
-          <div class="m-text">
-            <span class="m-no">05</span>
-            <div><h3>When Ally gets it wrong</h3><p class="body" style="font-size:16px">Ally quoted &#8377;850 for a cake that is &#8377;950 on the current menu. The message is already delivered. This flow lives behind a notification, never on the home screen.</p></div>
-            <div><ul><li>She chooses: honour &#8377;850, apply &#8377;950, or something else</li><li>Ally proposes a rule change; it never applies one on its own</li></ul><span class="solves" style="margin-top:14px;display:inline-block">Principle 04</span></div>
-          </div>
-          <div class="stage rise">
-            <div class="pair even">
-              <figure><button class="zoom" data-full="img/ally/lakshmi-decides.png" aria-label="Open the Lakshmi decides screen"><img class="shot" src="img/ally/lakshmi-decides.png" width="1440" height="900" loading="lazy" alt="Wrong price detected: Lakshmi decides how to correct it"></button><figcaption class="caption">Lakshmi decides</figcaption></figure>
-              <figure><button class="zoom" data-full="img/ally/rule-approved.png" aria-label="Open the Rule approved screen"><img class="shot" src="img/ally/rule-approved.png" width="1440" height="900" loading="lazy" alt="Rule change approved by Lakshmi, with the customer tracked until settled"></button><figcaption class="caption">Rule approved</figcaption></figure>
-            </div>
-          </div>
-        </div>
-
-        <div class="moment-wide">
-          <div class="m-text">
-            <span class="m-no">06</span>
-            <div><h3>Keeping control</h3><p class="body" style="font-size:16px">Amit disputes a &#8377;150 delivery fee. Ally stops replying in that chat only, keeps the whole history and hands Lakshmi the keyboard.</p></div>
-            <div><ul><li>The alert says what happened, why Ally stopped and where it leads</li><li>Pausing everything spells out what does and does not change</li></ul><span class="solves" style="margin-top:14px;display:inline-block">Solves insight 02</span></div>
-          </div>
-          <div class="stage rise">
-            <div class="pair even">
-              <figure><button class="zoom" data-full="img/ally/dispute.png" aria-label="Open the Dispute detected screen"><img class="shot" src="img/ally/dispute.png" width="1440" height="900" loading="lazy" alt="Dispute detected alert"></button><figcaption class="caption">Dispute detected</figcaption></figure>
-              <figure><button class="zoom" data-full="img/ally/pause-all.png" aria-label="Open the Pausing everything dialog"><img class="shot" src="img/ally/pause-all.png" width="1440" height="900" loading="lazy" alt="Pausing everything dialog"></button><figcaption class="caption">Pausing everything</figcaption></figure>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 07 iteration -->
-    <section class="sec" data-name="ITERATION" id="iteration">
-      <div class="sec-head">
-        <p class="sec-label"><span>07</span>Iteration</p>
-        <h2>Grey-box wireframes first, <b>so the argument stayed about hierarchy and order.</b></h2>
-        <p class="body">I built quick grayscale wireframes with Claude Code before moving to Figma. Twenty-three screens became eight core screens plus states.</p>
-      </div>
-      <div class="block">
-        <div class="ba">
-          <div class="ba-col"><span class="tag">Wireframe</span><button class="zoom" data-full="img/ally/wf-home.png" aria-label="Open the wireframe Home"><img class="shot" src="img/ally/wf-home.png" width="1668" height="1052" loading="lazy" alt="Wireframe Home leading with a delivery fee complaint and a wrong-price incident"></button></div>
-          <div class="arrow" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 20 20" fill="none"><path d="M4 10h12M11 5l5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-          <div class="ba-col"><span class="tag after">Final</span><button class="zoom" data-full="img/ally/home.png" aria-label="Open the final Home"><img class="shot" src="img/ally/home.png" width="1440" height="900" loading="lazy" alt="Final Home with today at a glance and only the requests that need her"></button></div>
-        </div>
-        <p class="caption">The first Home led with a wrong-price incident. Ally looked unreliable before it had done anything useful.</p>
-      </div>
-      <div class="block">
-        <h3>What changed</h3>
-        <table class="tbl stack changed">
-          <thead><tr><th>Before</th><th>Now</th><th>Why</th></tr></thead>
-          <tbody>
-            <tr><td>Home led with a wrong-price incident</td><td data-k="Now">Home shows Ally's status, four numbers and what needs her today</td><td data-k="Why">Ally looked unreliable before it had done anything useful</td></tr>
-            <tr><td>Error recovery on the home screen</td><td data-k="Now">Recovery is its own flow, reached from an alert or the activity log</td><td data-k="Why">Mistakes need a full flow, not a card</td></tr>
-            <tr><td>Approving a reply moved the order into the schedule</td><td data-k="Now">Send and confirm are separate steps; confirm is locked until details exist</td><td data-k="Why">A sent message is not an order confirmation</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-
-    <!-- 08 outcome -->
-    <section class="sec" data-name="OUTCOME" id="outcome">
-      <div class="sec-head">
-        <p class="sec-label"><span>08</span>Outcome and reflection</p>
-        <h2>The design makes a lot of claims about trust. <b>Most of them are still untested.</b></h2>
-      </div>
-      <div class="block">
-        <h3>What I delivered</h3>
-        <div class="checks">
-          <div><b>27</b><h4>Frames</h4><p>Core screens plus their states, on desktop and phone.</p></div>
-          <div><b>4</b><h4>User flows</h4><p>A routine question, a custom order, a wrong price and handing a chat back.</p></div>
-          <div><b>2</b><h4>Edge-case flows</h4><p>Wrong-price recovery and a customer dispute, each fully designed.</p></div>
-          <div><b>2</b><h4>Sizes</h4><p>1440 desktop and 390 mobile, from one dashboard.</p></div>
-        </div>
-        <div class="honest"><span class="k">What this does not claim</span><p>These are designed and prototyped flows from a 48-hour design task. They have not been tested with owners yet, so there are no usability results.</p></div>
-      </div>
-      <div class="block">
-        <h3>What I would test first</h3>
-        <table class="tbl stack">
-          <thead><tr><th>Question</th><th>How I'd test it</th></tr></thead>
-          <tbody>
-            <tr><td>Does the owner know when an order is actually confirmed?</td><td data-k="How">Give her a custom order and watch whether she stops at the reply or goes looking for the confirm step. If she thinks the order is booked, the step strip has failed.</td></tr>
-            <tr><td>Does Ally help when something goes wrong?</td><td data-k="How">Show the wrong-price scenario. Can she understand what happened, decide how to fix it, and feel in control of the outcome?</td></tr>
-            <tr><td>Would she feel safe leaving Ally with routine messages?</td><td data-k="How">Ask her to pause Ally, review unresolved conversations and resume it. Does she understand what happens next?</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <div class="block">
-        <h3>What is not done yet</h3>
-        <div class="scope">
-          <div><h4>The customer side</h4><p>The customer views are first drafts. What the customer sees across a full dispute still needs designing.</p></div>
-          <div><h4>Scale</h4><p>Four items needing attention is calm. Forty would need triage, not a list.</p></div>
-          <div><h4>Onboarding</h4><p>The product assumes a verified menu already exists. Getting a baker to enter one is its own design problem.</p></div>
-          <div><h4>Accessibility testing</h4><p>Contrast is checked. Keyboard order, screen reader labels and dynamic type are not.</p></div>
-        </div>
-      </div>
-      <div class="block">
-        <h3>How I used AI tools</h3>
-        <table class="tbl stack">
-          <thead><tr><th>Step</th><th>What I used it for</th></tr></thead>
-          <tbody>
-            <tr><td>Reading the brief</td><td data-k="Used for">Claude and GPT to pull out every required screen and rule, so nothing was missed</td></tr>
-            <tr><td>Desk research</td><td data-k="Used for">Existing dashboards and apps, and how AI assistants work in a WhatsApp flow</td></tr>
-            <tr><td>Wireframes</td><td data-k="Used for">Claude Code for quick grayscale wireframes, to argue about structure before designing in Figma</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <div class="block">
-        <h3>What I learned</h3>
-        <ol class="lessons">
-          <li><span class="n" aria-hidden="true">01</span><h4>A sent message is not an order</h4><p>The gap between answering a customer and committing the kitchen has to be visible.</p></li>
-          <li><span class="n" aria-hidden="true">02</span><h4>Facts, not confidence</h4><p>The figure, the source and the date, never a percentage.</p></li>
-          <li><span class="n" aria-hidden="true">03</span><h4>Fixing the data is not fixing the relationship</h4><p>A correction is only done when the customer is actually settled.</p></li>
-          <li><span class="n" aria-hidden="true">04</span><h4>Pausing is a first-class control</h4><p>Nothing resumes until she says so.</p></li>
-        </ol>
-      </div>
-      <blockquote class="closing"><p>&ldquo;Ally handles routine work. Lakshmi controls business commitments.&rdquo;</p><cite>Siddhesha Pawade</cite></blockquote>
-    </section>
-  </main>
-</div>
+      <div class="t cta"><p class="end">Ally handles the routine. Lakshmi keeps every commitment.</p><p>The Behance version has every frame and both edge-case flows.</p><a href="https://behance.net/siddhesha_pawade" target="_blank" rel="noopener">View on Behance ↗</a></div>
+    </div>
+  </section>
+</main>
 
 <a class="next-link" data-cursor="project" href="siama.html">
   <div class="next" data-name="Next project">
@@ -487,28 +240,9 @@
 </div>
 </div>
 
-<dialog class="viewer" aria-label="Screen, full size">
-  <button type="button" aria-label="Close">&times;</button>
-  <p></p>
-</dialog>
+<dialog class="viewer" aria-label="Screen, full size"><button type="button" aria-label="Close">&times;</button><p></p></dialog>
 <div class="cursor" aria-hidden="true"><svg viewBox="0 0 22 24"><path d="M2 1.5l17.5 9.2-7.6 1.9-3.6 7.4z" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg><span class="tag">You</span></div>
 <script src="site.js"></script>
-<script>
-(function(){
-  document.documentElement.classList.add('js');
-  var rise=[].slice.call(document.querySelectorAll('.rise'));
-  if('IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); },{rootMargin:'0px 0px -8% 0px'});
-    rise.forEach(function(el){ io.observe(el); });
-  } else rise.forEach(function(el){ el.classList.add('in'); });
-  var dlg=document.querySelector('.viewer'), cap=dlg.querySelector('p'), big=document.createElement('img');
-  dlg.insertBefore(big,cap);
-  document.addEventListener('click',function(e){
-    var b=e.target.closest('button.zoom'); if(!b||!dlg.showModal) return;
-    var img=b.querySelector('img'); big.src=b.dataset.full; big.alt=img.alt; cap.textContent=img.alt; dlg.showModal();
-  });
-  dlg.addEventListener('click',function(e){ if(e.target!==big) dlg.close(); });
-})();
-</script>
+<script src="bento.js"></script>
 </body>
 </html>

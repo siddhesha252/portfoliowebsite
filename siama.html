@@ -4,451 +4,234 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SIAMA, Siddhesha Pawade</title>
-<meta name="description" content="SIAMA case study: making a craft-training planning toolkit save work, show progress and explain its results.">
+<meta name="description" content="SIAMA case study: a guided planning workspace for craft trainers, designed and built end to end.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sacramento&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="site.css">
-<link rel="stylesheet" href="case.css">
+<link rel="stylesheet" href="bento.css">
 </head>
 <body>
 <div class="site">
-<div class="cs" data-name="SIAMA project">
-<div class="dot-fade" data-name="Dot fade" aria-hidden="true"></div>
+<div class="xc" data-name="Project">
 
 <header class="head">
   <a class="brand" href="./" aria-label="Sidd, home"><span class="name">Sidd</span></a>
   <nav><a href="./">Home</a><a class="on" href="work.html">Work</a><a href="./#about">About</a><a href="playground.html">Playground</a><a href="resume_siddhesha.pdf" download>Resume</a></nav>
 </header>
 
-<section class="cs-hero" data-name="Hero">
-  <p class="crumb"><a href="work.html">Work</a><span aria-hidden="true">/</span><span>SIAMA</span></p>
-  <h1>A guided planning workspace <b>for craft training programmes.</b></h1>
-  <p class="lede">SIAMA helps craft trainers plan a programme around the people, market and craft they work with. I redesigned it to guide trainers step by step and explain results in plain words, then built it myself, from the interface to the database and backend code.</p>
-  <dl class="meta">
-    <div><dt>Role</dt><dd>Solo, with research guidance from Dr. Sharmistha Banerjee</dd></div>
-    <div><dt>Timeline</dt><dd>6 months, semester thesis</dd></div>
-    <div><dt>Type</dt><dd>Full-stack project, from design to backend code</dd></div>
-    <div><dt>Status</dt><dd>A working platform, deployed on Streamlit Cloud</dd></div>
-    <div><dt>Built with</dt><dd>Python, Streamlit, Supabase, Figma</dd></div>
-    <div><dt>I did</dt><dd>UX, UI, data visualisation, database and backend code</dd></div>
-  </dl>
-  <a class="be-link" href="https://www.behance.net/gallery/255111227/Enhancing-SIAMA-toolkit" target="_blank" rel="noopener">Read the full case study on Behance
-    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.7 11.3l6.6-6.6M11.3 10.7V4.7H5.3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-  <figure class="stage cover bleed-bottom">
-    <button class="zoom" data-full="img/siama/overview.png" aria-label="Open the project overview screen full size">
-      <img class="shot" src="img/siama/overview.png" width="2160" height="1448" alt="SIAMA project overview for Ajrakh block printing in Bhuj: 13 of 19 steps saved, progress for each toolkit and recent activity">
-    </button>
-  </figure>
+<section class="hero">
+  <div class="wrap bento">
+    <div class="t b-title">
+      <p class="crumb"><a href="work.html">Work</a> / SIAMA</p>
+      <h1>SIAMA. <span>A guided planning workspace for craft training.</span></h1>
+      <p>SIAMA helps craft trainers plan a programme around the people, market and craft they work with. I redesigned it to guide trainers step by step and explain results in plain words, then built it myself, from the interface to the database and backend code.</p>
+      <a class="b-link" href="https://www.behance.net/gallery/255111227/Enhancing-SIAMA-toolkit" target="_blank" rel="noopener">Full case study on Behance ↗</a>
+    </div>
+    <div class="t b-cover"><div class="in"><button class="zoom" data-full="img/siama/overview.png"><img src="img/siama/overview.png" width="2160" height="1448" alt="SIAMA project overview for Ajrakh block printing in Bhuj: 13 of 19 steps saved, progress for each toolkit and recent activity"></button></div></div>
+    <div class="t b-stat o"><b>19</b><p>steps across four toolkits</p></div>
+    <div class="t b-stat"><b>18</b><p>database tables I built</p></div>
+    <div class="t b-meta">
+      <div><span>Made by</span><b>Me, guided by Dr. Sharmistha Banerjee</b></div>
+      <div><span>Time</span><b>6 months, semester thesis</b></div>
+      <div><span>Format</span><b>Web app, live on Streamlit Cloud</b></div>
+      <div><span>Scope</span><b>UX, UI, data viz, database, backend</b></div>
+    </div>
+  </div>
 </section>
 
-<div class="cs-body" data-name="Case study">
-  <aside class="cs-side" data-name="Sidebar">
-    <div class="go-back" data-name="Go back"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M12.7 8H3.3M7.3 4l-4 4 4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Go back</div>
-    <nav class="cs-index" data-name="Section index" aria-label="Sections">
-      <div data-name="OVERVIEW"><p>00</p><p>Overview</p><span data-name="Active marker"></span></div>
-      <div data-name="CONTEXT"><p>01</p><p>Context and problem</p></div>
-      <div data-name="RESEARCH"><p>02</p><p>Research</p></div>
-      <div data-name="USERS"><p>03</p><p>Who it's for</p></div>
-      <div data-name="DECISIONS"><p>04</p><p>Key decisions</p></div>
-      <div data-name="STRUCTURE"><p>05</p><p>Structure</p></div>
-      <div data-name="PRODUCT"><p>06</p><p>The product</p></div>
-      <div data-name="ITERATION"><p>07</p><p>Iteration</p></div>
-      <div data-name="OUTCOME"><p>08</p><p>Outcome</p></div>
-    </nav>
-  </aside>
+<nav class="tabs" aria-label="Sections">
+  <div class="wrap">
+    <a href="#flow">The product</a><a href="#decisions">Decisions</a><a href="#problem">Problem</a><a href="#research">Research</a><a href="#people">Users</a><a href="#structure">Structure</a><a href="#iteration">Drafts</a><a href="#final">Final solution</a><a href="#outcome">Next</a>
+  </div>
+  <div class="bar"><i></i></div>
+</nav>
 
-  <main class="cs-main" data-name="Sections">
+<main class="wrap">
 
-    <!-- 00 overview -->
-    <section class="sec" data-name="OVERVIEW" id="overview" style="padding-top:56px">
-      <div class="short">
-        <div class="short-top">
-          <h2 class="glance">At a glance</h2>
-          <a href="#product">Skip to the screens</a>
+  <section class="sec" id="flow">
+    <div class="sh"><h2>What does a trainer see, from opening a project to sharing a report?</h2><p>One sample project throughout: Ajrakh block printing in Bhuj, with 13 actors and 13 of 19 steps done. These are the Figma screens for the next version; the live build runs on Streamlit.</p></div>
+    <div class="stepper n5" role="tablist" aria-label="The product">
+      <button role="tab" aria-selected="true" id="st0" aria-controls="s0"><i>Screen 1</i><span>Home</span></button>
+      <button role="tab" aria-selected="false" id="st1" aria-controls="s1" tabindex="-1"><i>Screen 2</i><span>Market analysis</span></button>
+      <button role="tab" aria-selected="false" id="st2" aria-controls="s2" tabindex="-1"><i>Screen 3</i><span>Management tool</span></button>
+      <button role="tab" aria-selected="false" id="st3" aria-controls="s3" tabindex="-1"><i>Screen 4</i><span>Nature of craft</span></button>
+      <button role="tab" aria-selected="false" id="st4" aria-controls="s4" tabindex="-1"><i>Screen 5</i><span>Dashboard and export</span></button>
+    </div>
+    <div class="spanel" role="tabpanel" id="s0" aria-labelledby="st0"><div class="sview"><div class="t txt"><h3>Home</h3><p>Opens on the last project, how far it has got and the next step.</p><ul><li>"Up next" links straight to the next unsaved step</li><li>Each toolkit shows how many steps it has</li></ul><div class="meta"><span>Craft trainer</span><span>1 of 5</span></div></div><div class="t pic"><button class="zoom" data-full="img/siama/home.png"><img class="shot" src="img/siama/home.png" width="2160" height="1440" loading="lazy" alt="Home screen with the Ajrakh project, 13 of 19 steps, an Up next card and the list of toolkits"></button></div></div></div>
+    <div class="spanel" role="tabpanel" id="s1" aria-labelledby="st1" hidden><div class="sview"><div class="t txt"><h3>Market analysis</h3><p>Eight market tools in one hub. They have no fixed order, so each one shows whether it is saved or not started.</p><ul><li>4 of 8 tools saved, shown as one bar</li><li>Saved tools reopen with the work inside</li></ul><div class="meta"><span>Craft trainer</span><span>2 of 5</span></div></div><div class="t pic"><button class="zoom" data-full="img/siama/market.png"><img class="shot" src="img/siama/market.png" width="2160" height="1440" loading="lazy" alt="Market analysis hub listing eight tools, each marked saved or not started"></button></div></div></div>
+    <div class="spanel" role="tabpanel" id="s2" aria-labelledby="st2" hidden><div class="sview"><div class="t txt"><h3>Management tool</h3><p>Each rated stakeholder lands in one of four groups, and each group says what to do with them.</p><ul><li>Manage closely, keep satisfied, keep informed or monitor</li><li>People shown as initials in their role colour</li></ul><div class="meta"><span>Craft trainer</span><span>3 of 5</span></div></div><div class="t pic"><button class="zoom" data-full="img/siama/management.png"><img class="shot" src="img/siama/management.png" width="2160" height="2049" loading="lazy" alt="Management tool with a power and interest map, engagement groups and training subgroups"></button></div></div></div>
+    <div class="spanel" role="tabpanel" id="s3" aria-labelledby="st3" hidden><div class="sview"><div class="t txt"><h3>Nature of craft</h3><p>The gap view puts the craft today next to where it should go, across the 5P framework.</p><ul><li>Product, production, process, purpose and portrayal</li><li>Each gap is marked maintain, develop or reduce</li></ul><div class="meta"><span>Craft trainer</span><span>4 of 5</span></div></div><div class="t pic"><button class="zoom" data-full="img/siama/gap-view.png"><img class="shot" src="img/siama/gap-view.png" width="2160" height="1529" loading="lazy" alt="Nature of craft gap view comparing current and desired status for each of the five Ps"></button></div></div></div>
+    <div class="spanel" role="tabpanel" id="s4" aria-labelledby="st4" hidden><div class="sview"><div class="t txt"><h3>Dashboard and export</h3><p>The visualisation dashboard turns every toolkit's analysis into charts. Export picks which toolkits to include and the format.</p><ul><li>Who to engage and how, top stakeholders, actors by role</li><li>PDF, Excel or JSON, and empty tools are left out with a note</li></ul><div class="meta"><span>Trainer and partners</span><span>5 of 5</span></div></div><div class="t pic two"><button class="zoom" data-full="img/siama/dashboard.png"><img class="shot" src="img/siama/dashboard.png" width="2160" height="2357" loading="lazy" alt="Dashboard with stakeholder map, engagement groups, top stakeholders and actors by role"></button><button class="zoom" data-full="img/siama/export.png"><img class="shot" src="img/siama/export.png" width="2160" height="1440" loading="lazy" alt="Export screen with toolkit checkboxes and a choice of PDF, Excel or JSON"></button></div></div></div>
+  </section>
+
+  <section class="sec" id="decisions">
+    <div class="sh"><h2>Which design calls changed SIAMA most?</h2><p>The 19 steps come from published research, so they stayed. Everything around them changed. Pick a call to see what it fixes.</p></div>
+    <div class="dec">
+      <div class="dlist" role="tablist" aria-label="Decisions">
+        <button role="tab" aria-selected="true" aria-controls="d1" id="dt1"><b>A</b><span>Show trainers where they are</span></button>
+        <button role="tab" aria-selected="false" aria-controls="d2" id="dt2" tabindex="-1"><b>B</b><span>Put a plain label on every score</span></button>
+        <button role="tab" aria-selected="false" aria-controls="d3" id="dt3" tabindex="-1"><b>C</b><span>Map people, not counts</span></button>
+        <button role="tab" aria-selected="false" aria-controls="d4" id="dt4" tabindex="-1"><b>D</b><span>Give every project a home</span></button>
+      </div>
+      <div>
+        <div class="t dview" role="tabpanel" id="d1" aria-labelledby="dt1">
+          <button class="zoom" data-full="img/siama/market.png"><img class="shot" src="img/siama/market.png" width="2160" height="1440" loading="lazy" alt="Market analysis hub with saved and not started states"></button>
+          <dl><div><dt>Fixes</dt><dd><span class="when">Steps</span>19 steps in one flat list, with no sign of what was done</dd></div><div><dt>The design</dt><dd class="c">Step bars, progress for each toolkit and an honest count of saved steps, such as 13 of 19.</dd></div><div><dt>Why</dt><dd>The count only includes saved steps, not visited ones, so trainers can trust it.</dd></div></dl>
         </div>
-        <div class="trio">
-          <div><span class="k">Problem</span><p>Trainers moved through <b>19 steps with no sense of where they were</b>, got <b>scores with no meaning</b>, and ended with <b>a raw spreadsheet</b>.</p></div>
-          <div><span class="k">What I found</span><p>The SIAMA method was sound. <b>The experience around it was not</b>: no signposts, no plain words, and no project to come back to.</p></div>
-          <div class="made"><span class="k">What I made</span><p>A <b>working platform</b>, designed and coded end to end: <b>progress on every step</b>, <b>a clear next step for every stakeholder</b>, and a <b>visualisation dashboard</b> that turns the analysis into who to engage and how.</p></div>
+        <div class="t dview" role="tabpanel" id="d2" aria-labelledby="dt2" hidden>
+          <button class="zoom" data-full="img/siama/management.png"><img class="shot" src="img/siama/management.png" width="2160" height="2049" loading="lazy" alt="Management tool showing engagement groups"></button>
+          <dl><div><dt>Fixes</dt><dd><span class="when">Scores</span>Power 5, interest 8, and nothing saying what to do</dd></div><div><dt>The design</dt><dd class="c">Every rated stakeholder gets a label such as Keep informed, and a line on what to do next.</dd></div><div><dt>Why</dt><dd>Trainers act on these scores with no training in stakeholder analysis.</dd></div></dl>
+        </div>
+        <div class="t dview" role="tabpanel" id="d3" aria-labelledby="dt3" hidden>
+          <div class="duo"><figure><span class="k">Original</span><button class="zoom" data-full="img/siama/rm-1-original.png"><img class="shot" src="img/siama/rm-1-original.png" width="1128" height="752" loading="lazy" alt="Original role map: five unlabelled dots"></button></figure><figure><span class="k">Redesign</span><button class="zoom" data-full="img/siama/role-map.png"><img class="shot" src="img/siama/role-map.png" width="2160" height="1440" loading="lazy" alt="New role map: 13 actors grouped into supplier, producer, refiner, marketer and buyer bubbles, with flows between them"></button></figure></div>
+          <dl><div><dt>Fixes</dt><dd><span class="when">Role map</span>A chart of five unlabelled dots</dd></div><div><dt>The design</dt><dd class="c">Actors sit inside their role bubbles, with what flows between them.</dd></div><div><dt>Why</dt><dd>A count can't show who works with whom.</dd></div></dl>
+        </div>
+        <div class="t dview" role="tabpanel" id="d4" aria-labelledby="dt4" hidden>
+          <div class="duo"><figure><span class="k">Original</span><button class="zoom" data-full="img/cs/f8bfc9230300.png"><img class="shot" src="img/cs/f8bfc9230300.png" loading="lazy" alt="Original home page explaining the SIAMA method"></button></figure><figure><span class="k">Redesign</span><button class="zoom" data-full="img/siama/home.png"><img class="shot" src="img/siama/home.png" width="2160" height="1440" loading="lazy" alt="New Home opening on the Ajrakh project with an Up next card"></button></figure></div>
+          <dl><div><dt>Fixes</dt><dd><span class="when">Returning</span>A home page that only explained the method</dd></div><div><dt>The design</dt><dd class="c">Home opens on the last project and its next step, and every entry can be edited.</dd></div><div><dt>Why</dt><dd>A project takes weeks of interviews. Behind it, I built a Supabase database with 18 tables and one module for every save, load and delete.</dd></div></dl>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- 01 context -->
-    <section class="sec" data-name="CONTEXT" id="context">
-      <div class="sec-head">
-        <p class="sec-label"><span>01</span>Context and problem</p>
-        <h2>Trainers got lost in 19 steps. <b>The results never said what to do next.</b></h2>
+  <section class="sec" id="problem">
+    <div class="sh"><h2>Where did trainers get stuck?</h2><p>SIAMA (Stakeholder Identification, Analysis and Market Assessment) is a planning toolbox for craft trainers, with a method from published research.</p></div>
+    <ol class="hours four">
+      <li class="t"><span class="tag">Steps</span><h3>No sense of place</h3><p>19 steps in a flat list, with no progress and no next step.</p></li>
+      <li class="t"><span class="tag">Scores</span><h3>Numbers without meaning</h3><p>Power 5, interest 8, and nothing saying what to do with that person.</p></li>
+      <li class="t"><span class="tag">Output</span><h3>A spreadsheet, not an answer</h3><p>The result was a raw Excel file that trainers had to read on their own.</p></li>
+      <li class="t"><span class="tag">Returning</span><h3>Nothing to come back to</h3><p>No clear way to edit an entry, and no project home. Closing the tab meant starting over.</p></li>
+    </ol>
+    <div class="strip">
+      <figure class="t"><button class="zoom" data-full="img/cs/f8bfc9230300.png"><img class="shot" src="img/cs/f8bfc9230300.png" loading="lazy" alt="Original SIAMA home page explaining the method"></button><figcaption><b>Original home</b>Explained the method. No project to come back to.</figcaption></figure>
+      <figure class="t"><button class="zoom" data-full="img/cs/9890e33b1258.png"><img class="shot" src="img/cs/9890e33b1258.png" loading="lazy" alt="Original summary page with counts and an Excel export button"></button><figcaption><b>Original summary</b>Counts and an Excel button.</figcaption></figure>
+      <figure class="t"><button class="zoom" data-full="img/cs/70bce626ef65.png"><img class="shot" src="img/cs/70bce626ef65.png" loading="lazy" alt="Original role map with five unlabelled dots"></button><figcaption><b>Original role map</b>Five dots with no labels.</figcaption></figure>
+    </div>
+    <div class="minis">
+      <div class="t"><span class="n">4</span><h3>Identification</h3><p>Who takes part in this craft, and in which role?</p></div>
+      <div class="t"><span class="n">5</span><h3>Analysis</h3><p>Who matters most, and how do they relate?</p></div>
+      <div class="t"><span class="n">8</span><h3>Market analysis</h3><p>What do buyers want, and where are the gaps?</p></div>
+      <div class="t"><span class="n">2</span><h3>Nature of craft</h3><p>What is the craft today, and what should it become?</p></div>
+    </div>
+    <div class="approach">
+      <div class="t"><p class="lab">The gap</p><p style="margin-top:10px">Trainers couldn't see where they were in 19 steps, couldn't easily fix entries, and had to turn raw scores into training decisions alone.</p></div>
+      <div class="t"><p class="lab">How I answered it</p><p class="big" style="margin-top:10px">Guide trainers step by step, put plain words next to every result, give each project a home, and build all of it myself so it actually runs.</p></div>
+    </div>
+  </section>
+
+  <section class="sec" id="research">
+    <div class="sh"><h2>How did I learn how SIAMA worked?</h2><p>There was no spec. I read the old app's code line by line, mapped every page and saved value, checked the later versions, and compared SIAMA with similar tools.</p></div>
+    <div class="minis" style="grid-template-columns:repeat(3,minmax(0,1fr));margin-top:0">
+      <div class="t"><h3>Flow</h3><p>7 pages and 19 steps in one flat list, with no progress. Trainers had no idea what was done or next.</p></div>
+      <div class="t"><h3>Results</h3><p>Scores, counts and a raw Excel export, with no summary. Trainers had to read the data alone.</p></div>
+      <div class="t"><h3>Later versions</h3><p>Saving was added, but the flow and outputs stayed the same. The work was kept, but still hard to follow.</p></div>
+    </div>
+    <div class="rgrid" style="margin-top:14px">
+      <div class="flips" style="grid-column:span 12;grid-template-columns:repeat(4,minmax(0,1fr))">
+        <button class="flip" aria-pressed="false"><span class="n">FINDING 1</span><p class="from">Without signposts, 19 steps feel endless.</p><p class="to">Step bars and an honest count: 13 of 19.</p><span class="hint">Show the design change</span></button>
+        <button class="flip" aria-pressed="false"><span class="n">FINDING 2</span><p class="from">A score of 5 means nothing until it says what to do, like "keep informed".</p><p class="to">A plain next step on every chart.</p><span class="hint">Show the design change</span></button>
+        <button class="flip" aria-pressed="false"><span class="n">FINDING 3</span><p class="from">Trainers plan workshops, not reports. They are not analysts.</p><p class="to">Initials, role colours and one accent colour.</p><span class="hint">Show the design change</span></button>
+        <button class="flip" aria-pressed="false"><span class="n">FINDING 4</span><p class="from">One project takes weeks of interviews, so work has to carry over.</p><p class="to">A project home with saved, editable records.</p><span class="hint">Show the design change</span></button>
       </div>
-      <div class="scene">
-        <p class="scene-lines">
-          <span>A trainer opens SIAMA to plan Ajrakh block printing training in Bhuj.</span>
-          <span>19 steps in one long list, and no sign of what is done.</span>
-          <span class="bad">At the end: a spreadsheet of scores, and no answer to who to train.</span>
-        </p>
-        <p class="body" style="font-size:17px">SIAMA (Stakeholder Identification, Analysis and Market Assessment) is a planning toolbox for craft trainers. It has four toolkits and 19 steps, and its method comes from published research.</p>
-      </div>
-      <table class="tbl stack">
-        <thead><tr><th>Toolkit</th><th>The question it answers</th><th>Steps</th></tr></thead>
+    </div>
+    <div class="t measure" style="margin-top:14px">
+      <table>
+        <thead><tr><th>Tool</th><th>Saves work</th><th>Guided flow</th><th>Visual dashboard</th><th>Craft context</th></tr></thead>
         <tbody>
-          <tr><td>Identification (SIT)</td><td data-k="Question">Who takes part in this craft, and in which role?</td><td class="num" data-k="Steps">4</td></tr>
-          <tr><td>Analysis (SAT)</td><td data-k="Question">Who matters most, and how do they relate?</td><td class="num" data-k="Steps">5</td></tr>
-          <tr><td>Market analysis (MAT)</td><td data-k="Question">What do buyers want, and where are the gaps?</td><td class="num" data-k="Steps">8 tools</td></tr>
-          <tr><td>Nature of craft (5P)</td><td data-k="Question">What is the craft today, and what should it become?</td><td class="num" data-k="Steps">2</td></tr>
+          <tr><td>Simply Stakeholders</td><td class="plain ok">Yes</td><td class="ok">Yes</td><td class="ok">Yes</td><td class="no">No</td></tr>
+          <tr><td>Kumu</td><td class="plain ok">Yes</td><td>Partly</td><td>Network map only</td><td class="no">No</td></tr>
+          <tr><td>DemandFarm</td><td class="plain ok">Yes</td><td class="ok">Yes</td><td class="ok">Yes</td><td class="no">No</td></tr>
+          <tr><td>Borealis and Irth</td><td class="plain ok">Yes</td><td class="ok">Yes</td><td class="ok">Yes</td><td class="no">No</td></tr>
+          <tr class="us"><td>SIAMA (original)</td><td class="plain no">No</td><td class="no">No</td><td class="no">No</td><td class="ok">Yes</td></tr>
         </tbody>
       </table>
-      <div class="block">
-        <h3>Before: the original app</h3>
-        <div class="before-row">
-          <figure><button class="zoom" data-full="img/cs/f8bfc9230300.png" aria-label="Open the original home page"><img class="shot flat" src="img/cs/f8bfc9230300.png" width="1333" height="703" loading="lazy" alt="Original SIAMA home page explaining the method"></button><figcaption class="caption">Home explained the method. There was no project to come back to.</figcaption></figure>
-          <figure><button class="zoom" data-full="img/cs/9890e33b1258.png" aria-label="Open the original summary page"><img class="shot flat" src="img/cs/9890e33b1258.png" width="769" height="469" loading="lazy" alt="Original summary page with counts and an Excel export button"></button><figcaption class="caption">The summary showed counts and an Excel button.</figcaption></figure>
-          <figure><button class="zoom" data-full="img/cs/70bce626ef65.png" aria-label="Open the original role map"><img class="shot flat" src="img/cs/70bce626ef65.png" width="713" height="465" loading="lazy" alt="Original role map with five unlabelled dots"></button><figcaption class="caption">The role map was five dots with no labels.</figcaption></figure>
-        </div>
-      </div>
-      <div class="block">
-        <h3>What went wrong for trainers</h3>
-        <div class="issues">
-          <div><span class="k">Problem 01</span><h4>No sense of place</h4><p>19 steps in a flat list, with no progress and no next step.</p></div>
-          <div><span class="k">Problem 02</span><h4>Scores without meaning</h4><p>Power 5, interest 8, and nothing saying what to do with that person.</p></div>
-          <div><span class="k">Problem 03</span><h4>A spreadsheet, not an answer</h4><p>The output was a raw Excel file. Trainers had to read the data on their own.</p></div>
-          <div><span class="k">Problem 04</span><h4>Hard to fix, nothing to return to</h4><p>No clear way to edit an entry, and no project home. Closing the tab meant starting over.</p></div>
-        </div>
-      </div>
-      <div class="problem">
-        <span class="k">Problem statement</span>
-        <p>Craft trainers could not see where they were in 19 steps, could not easily fix what they had entered, and were left to turn raw scores into training decisions on their own.</p>
-      </div>
-    </section>
+    </div>
+    <p class="t oppo" style="margin-top:14px">So the redesign keeps what only SIAMA had, the craft knowledge, and adds what the others already do: saved work, a guided flow and a dashboard people can read.</p>
+  </section>
 
-    <!-- 02 research -->
-    <section class="sec" data-name="RESEARCH" id="research">
-      <div class="sec-head">
-        <p class="sec-label"><span>02</span>Research</p>
-        <h2>I read the old app's code line by line. <b>It was the only full record of how SIAMA worked.</b></h2>
-        <p class="body">There was no spec. I mapped every page and saved value in the original app, checked the later versions, and compared SIAMA with tools that do part of the same job.</p>
+  <section class="sec" id="people">
+    <div class="sh"><h2>Who uses SIAMA?</h2><p>One main user, a trainer who plans workshops, and two people who feed in or read out.</p></div>
+    <div class="pgrid">
+      <div class="t person main"><span class="at">Main user</span><h3>Craft trainer<small>Plans the programme</small></h3><p><b>Comes in to</b>Continue a project, see progress and read the results.</p><p class="w"><b>Uses</b>Home, the four toolkits and the dashboard</p></div>
+      <div class="t person"><span class="at">Feeds in</span><h3>Field researcher<small>Interviews artisans, buyers, suppliers</small></h3><p><b>Comes in to</b>Add interview answers and actors fast.</p><p class="w"><b>Uses</b>The entry forms inside each toolkit</p></div>
+      <div class="t person"><span class="at">Reads out</span><h3>Partner or funder<small>Supports the programme</small></h3><p><b>Comes in to</b>Read what the study found, without opening every step.</p><p class="w"><b>Uses</b>The exported report with the key charts</p></div>
+    </div>
+  </section>
+
+  <section class="sec" id="structure">
+    <div class="sh"><h2>How is SIAMA organised?</h2><p>The flat page list became one project with four toolkits and two ways to see results: a dashboard to read and an export to share.</p></div>
+    <div class="figs">
+      <figure class="t"><button class="zoom" data-full="img/siama/ia.png"><img class="shot" src="img/siama/ia.png" width="2160" height="2155" loading="lazy" alt="Information architecture: Home and the sidebar lead to Projects, the four toolkits, Dashboard and Export, with new parts marked"></button><figcaption><b>Information architecture</b>Parts marked New were added in my redesign.</figcaption></figure>
+      <figure class="t"><button class="zoom" data-full="img/siama/user-flow.png"><img class="shot" src="img/siama/user-flow.png" width="2160" height="1854" loading="lazy" alt="User flow from opening SIAMA to exporting a report"></button><figcaption><b>User flow</b>From opening SIAMA to sharing a report.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="sec" id="iteration">
+    <div class="sh"><h2>How did the role map change across drafts?</h2><p>Drag the handle to compare my first Figma redesign with the final one.</p></div>
+    <div class="ba">
+      <div class="frame">
+        <img src="img/siama/rm-3-round-one.png" width="1128" height="752" loading="lazy" alt="Draft 3: role boxes with actor lists">
+        <img class="after" src="img/siama/rm-4-final.png" width="1128" height="752" loading="lazy" alt="Final: actors inside role bubbles with flows">
+        <span class="handle"></span>
+        <input type="range" min="0" max="100" value="50" aria-label="Compare draft 3 with the final role map">
       </div>
-      <table class="tbl stack">
-        <thead><tr><th>What I checked</th><th>What I found</th><th>What it meant for trainers</th></tr></thead>
+      <span class="l a">Draft 3: first redesign</span><span class="l b">Final redesign</span>
+    </div>
+    <div class="vgrid">
+      <div class="t"><span>Draft 1</span><h3>The prototype I started with</h3><p>The SIAMA method, but nothing was saved and there was no flow.</p></div>
+      <div class="t"><span>Draft 2</span><h3>My working build</h3><p>A database and guided steps in Streamlit. It worked, but looked generic and missed steps.</p></div>
+      <div class="t"><span>Draft 3</span><h3>First redesign</h3><p>All 27 screens redesigned in Figma. It still looked like a template.</p></div>
+      <div class="t last"><span>Final</span><h3>Final redesign</h3><p>Three visual directions on five key screens. I kept the calmest: white cards and one orange accent.</p></div>
+    </div>
+  </section>
+
+  <section class="sec" id="final">
+    <div class="sh"><h2>Final solution</h2><p>Every screen in the final design, grouped by where it sits in the product. Click any screen to see it full size.</p></div>
+    <div class="t gallery">
+      <div class="gal-group"><h3 class="gal-h">Projects</h3><div class="gal desk"><figure><button class="zoom" data-full="img/siama/home.png"><img class="shot" src="img/siama/home.png" loading="lazy" alt="Home"></button><figcaption>Home</figcaption></figure><figure><button class="zoom" data-full="img/siama/projects.png"><img class="shot" src="img/siama/projects.png" loading="lazy" alt="Projects"></button><figcaption>Projects</figcaption></figure><figure><button class="zoom" data-full="img/siama/overview.png"><img class="shot" src="img/siama/overview.png" loading="lazy" alt="Project overview"></button><figcaption>Project overview</figcaption></figure></div></div>
+      <div class="gal-group"><h3 class="gal-h">Toolkits</h3><div class="gal desk"><figure><button class="zoom" data-full="img/siama/role-cards.png"><img class="shot" src="img/siama/role-cards.png" loading="lazy" alt="Actors by role"></button><figcaption>Actors by role</figcaption></figure><figure><button class="zoom" data-full="img/siama/role-map.png"><img class="shot" src="img/siama/role-map.png" loading="lazy" alt="Role map"></button><figcaption>Role map</figcaption></figure><figure><button class="zoom" data-full="img/siama/matrix.png"><img class="shot" src="img/siama/matrix.png" loading="lazy" alt="Relationship matrix"></button><figcaption>Relationship matrix</figcaption></figure><figure><button class="zoom" data-full="img/siama/management.png"><img class="shot" src="img/siama/management.png" loading="lazy" alt="Management tool"></button><figcaption>Management tool</figcaption></figure><figure><button class="zoom" data-full="img/siama/market.png"><img class="shot" src="img/siama/market.png" loading="lazy" alt="Market analysis"></button><figcaption>Market analysis</figcaption></figure><figure><button class="zoom" data-full="img/siama/gap-view.png"><img class="shot" src="img/siama/gap-view.png" loading="lazy" alt="Nature of craft: gap view"></button><figcaption>Nature of craft: gap view</figcaption></figure></div></div>
+      <div class="gal-group"><h3 class="gal-h">Results</h3><div class="gal desk"><figure><button class="zoom" data-full="img/siama/dashboard.png"><img class="shot" src="img/siama/dashboard.png" loading="lazy" alt="Dashboard"></button><figcaption>Dashboard</figcaption></figure><figure><button class="zoom" data-full="img/siama/export.png"><img class="shot" src="img/siama/export.png" loading="lazy" alt="Export"></button><figcaption>Export</figcaption></figure></div></div>
+    </div>
+  </section>
+
+  <section class="sec" id="outcome">
+    <div class="sh"><h2>Does it work, and what would prove it helps?</h2><p>The software works and I checked it technically. Better training outcomes are not measured yet, and no usability study has been run.</p></div>
+    <div class="t measure">
+      <table>
+        <thead><tr><th>Checked in the build</th><th>Count</th><th>Result</th></tr></thead>
         <tbody>
-          <tr><td>Flow</td><td data-k="Found">7 pages and 19 steps in one flat list, with no progress</td><td data-k="Meant">No idea what was done or what came next</td></tr>
-          <tr><td>Results</td><td data-k="Found">Scores, counts and a raw Excel export, with no summary</td><td data-k="Meant">They had to read the data on their own</td></tr>
-          <tr><td>Later versions</td><td data-k="Found">Saving was added. The flow and outputs stayed the same</td><td data-k="Meant">The work was kept, but still hard to follow</td></tr>
+          <tr><td>Database tables</td><td>18</td><td>Data entered in the app appeared in the matching Supabase tables</td></tr>
+          <tr><td>Tables cleared on delete</td><td>17</td><td>Deleting a project removed its records from every dependent table</td></tr>
+          <tr><td>Devices</td><td>2</td><td>A project saved on one device opened on another</td></tr>
+          <tr><td>Test projects</td><td>3</td><td>Used to check switching, progress, the role map and the dashboard</td></tr>
         </tbody>
       </table>
-      <div class="block">
-        <h3>Similar tools</h3>
-        <div class="scroll-x">
-        <table class="tbl compare">
-          <thead><tr><th>Tool</th><th>Saves work</th><th>Guided flow</th><th>Visual dashboard</th><th>Craft context</th></tr></thead>
-          <tbody>
-            <tr><td>Simply Stakeholders</td><td><i class="mark yes" aria-label="Yes"><svg viewBox="0 0 14 14" fill="none"><path d="M3 7.5l2.5 2.5L11 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></i></td><td><i class="mark yes" aria-label="Yes"><svg viewBox="0 0 14 14" fill="none"><path d="M3 7.5l2.5 2.5L11 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></i></td><td><i class="mark yes" aria-label="Yes"><svg viewBox="0 0 14 14" fill="none"><path d="M3 7.5l2.5 2.5L11 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></i></td><td><i class="mark no" aria-label="No"><svg viewBox="0 0 14 14" fill="none"><path d="M4 4l6 6M10 4l-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></i></td></tr>
-            <tr><td>Kumu</td><td><i class="mark yes" aria-label="Yes"><svg viewBox="0 0 14 14" fill="none"><path d="M3 7.5l2.5 2.5L11 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></i></td><td><span class="partial">Partial</span></td><td><span class="partial">Network map only</span></td><td><i class="mark no" aria-label="No"><svg viewBox="0 0 14 14" fill="none"><path d="M4 4l6 6M10 4l-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></i></td></tr>
-            <tr><td>DemandFarm</td><td><i class="mark yes" aria-label="Yes"><svg viewBox="0 0 14 14" fill="none"><path d="M3 7.5l2.5 2.5L11 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></i></td><td><i class="mark yes" aria-label="Yes"><svg viewBox="0 0 14 14" fill="none"><path d="M3 7.5l2.5 2.5L11 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></i></td><td><i class="mark yes" aria-label="Yes"><svg viewBox="0 0 14 14" fill="none"><path d="M3 7.5l2.5 2.5L11 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></i></td><td><i class="mark no" aria-label="No"><svg viewBox="0 0 14 14" fill="none"><path d="M4 4l6 6M10 4l-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></i></td></tr>
-            <tr><td>Borealis and Irth</td><td><i class="mark yes" aria-label="Yes"><svg viewBox="0 0 14 14" fill="none"><path d="M3 7.5l2.5 2.5L11 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></i></td><td><i class="mark yes" aria-label="Yes"><svg viewBox="0 0 14 14" fill="none"><path d="M3 7.5l2.5 2.5L11 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></i></td><td><i class="mark yes" aria-label="Yes"><svg viewBox="0 0 14 14" fill="none"><path d="M3 7.5l2.5 2.5L11 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></i></td><td><i class="mark no" aria-label="No"><svg viewBox="0 0 14 14" fill="none"><path d="M4 4l6 6M10 4l-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></i></td></tr>
-            <tr class="us"><td>SIAMA (original)</td><td><i class="mark no" aria-label="No"><svg viewBox="0 0 14 14" fill="none"><path d="M4 4l6 6M10 4l-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></i></td><td><i class="mark no" aria-label="No"><svg viewBox="0 0 14 14" fill="none"><path d="M4 4l6 6M10 4l-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></i></td><td><i class="mark no" aria-label="No"><svg viewBox="0 0 14 14" fill="none"><path d="M4 4l6 6M10 4l-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></i></td><td><i class="mark yes" aria-label="Yes"><svg viewBox="0 0 14 14" fill="none"><path d="M3 7.5l2.5 2.5L11 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></i></td></tr>
-          </tbody>
-        </table>
-        </div>
-        <p class="pattern"><span class="k">The pattern</span>Every tool I reviewed saved work and guided the user, but none knew craft. The original SIAMA knew craft and did nothing else.</p>
+    </div>
+    <div class="t measure">
+      <table>
+        <thead><tr><th>Next: a test with 3 to 5 trainers</th><th>Pass mark</th><th></th></tr></thead>
+        <tbody>
+          <tr><td>Create a project and add 5 actors</td><td class="plain">Under 10 minutes, no help</td><td></td></tr>
+          <tr><td>Rate 3 stakeholders</td><td class="plain">They can say from the screen who to manage closely</td><td></td></tr>
+          <tr><td>Find which market tools are left</td><td class="plain">Within 10 seconds</td><td></td></tr>
+          <tr><td>Read the gap view</td><td class="plain">They name two traits to develop</td><td></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="ogrid">
+      <div class="t notes">
+        <p class="lab">Notes for next time</p>
+        <ul>
+          <li><b>Read the system first.</b> With no spec, the code showed where trainers got lost before I drew anything.</li>
+          <li><b>Pair scores with words.</b> A score only helped once it said what to do next.</li>
+          <li><b>Building it shaped the design.</b> Writing the backend showed what the data could honestly support, like progress that counts saved steps only.</li>
+          <li><b>Design errors and offline states with the database.</b> Field teams often work on weak connections.</li>
+        </ul>
       </div>
-      <div class="block">
-        <h3>4 insights that shaped the redesign</h3>
-        <div class="insights">
-          <div class="insight"><span class="k">Insight 01</span><h4>Trainers need to know where they are.</h4><p>19 steps without signposts feel endless.</p><p class="to">Step bars and an honest count: 13 of 19</p></div>
-          <div class="insight"><span class="k">Insight 02</span><h4>Numbers need words.</h4><p>A score of 5 means nothing until it says "keep informed".</p><p class="to">A plain next step on every chart</p></div>
-          <div class="insight"><span class="k">Insight 03</span><h4>Trainers are not analysts.</h4><p>They plan workshops, not reports.</p><p class="to">Initials, role colours, one accent colour</p></div>
-          <div class="insight"><span class="k">Insight 04</span><h4>Work has to carry over.</h4><p>A project takes weeks of interviews.</p><p class="to">A project home with saved, editable records</p></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 03 users -->
-    <section class="sec" data-name="USERS" id="users">
-      <div class="sec-head">
-        <p class="sec-label"><span>03</span>Who it's for</p>
-        <h2>One main user: <b>a trainer who plans workshops, not reports.</b></h2>
-      </div>
-      <div class="people">
-        <div class="person main">
-          <div class="who"><span class="ava" aria-hidden="true">CT</span><div><p>Craft trainer</p><p>Main user</p></div></div>
-          <p class="q">"Where was I, and what is left?"</p>
-          <p class="needs"><b>Needs</b>To continue a project, see progress and read the results.</p>
-        </div>
-        <div class="person">
-          <div class="who"><span class="ava" aria-hidden="true">FR</span><div><p>Field researcher</p><p>Interviews artisans, buyers, suppliers</p></div></div>
-          <p class="q">"Can I enter this interview quickly?"</p>
-          <p class="needs"><b>Needs</b>To add answers and actors fast.</p>
-        </div>
-        <div class="person">
-          <div class="who"><span class="ava" aria-hidden="true">PF</span><div><p>Partner or funder</p><p>Supports the programme</p></div></div>
-          <p class="q">"What did the study find?"</p>
-          <p class="needs"><b>Needs</b>A short report with the key charts.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- 04 decisions -->
-    <section class="sec" data-name="DECISIONS" id="decisions">
-      <div class="sec-head">
-        <p class="sec-label"><span>04</span>Key decisions</p>
-        <h2>What I changed, <b>and what I left alone.</b></h2>
-      </div>
-      <div class="scope">
-        <div><h3 class="sm">The method stayed fixed</h3><p>SIAMA's 19 steps and questions come from published research. So I redesigned everything around them: saving, order, signposts and outputs.</p></div>
-        <div><h3 class="sm">Readers are not analysts</h3><p>Trainers act on four scores with no training in stakeholder analysis. So every chart had to say what a score means.</p></div>
-      </div>
-
-      <article class="decision">
-        <div class="d-text">
-          <span class="k">Decision 01</span>
-          <h3>Show the trainer where they are</h3>
-          <dl>
-            <div><dt>Instead of</dt><dd>A flat list of 19 steps</dd></div>
-            <div><dt>I chose</dt><dd class="chose">Step bars, progress for each toolkit and an honest count of saved steps</dd></div>
-            <div><dt>Because</dt><dd>19 steps without signposts feel endless.</dd></div>
-          </dl>
-        </div>
-        <div class="d-visual">
-          <div class="ba">
-            <div class="ba-col"><span class="tag">Before</span>
-              <div class="mini"><div class="steps-old"><span>Relationship matrix</span><span>Management tool</span><span>Conflict resolution</span><span>Knowledge and responsibility</span><span>Value exchange map</span></div></div>
-            </div>
-            <div class="arrow" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 20 20" fill="none"><path d="M4 10h12M11 5l5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-            <div class="ba-col"><span class="tag after">After</span>
-              <div class="mini">
-                <div class="stepper"><span class="done"><i>&#10003;</i>Relationship matrix</span><span class="done"><i>&#10003;</i>Management tool</span><span class="done"><i>&#10003;</i>Conflict resolution</span><span class="now"><i>4</i>Knowledge and responsibility</span><span><i>5</i>Value exchange map</span></div>
-                <div class="count">13 of 19 saved<span class="bar"></span></div>
-              </div>
-            </div>
-          </div>
-          <p class="caption">Green ticks for done, orange for now, numbers for what is next. Progress counts saved steps only, not visited ones.</p>
-        </div>
-      </article>
-
-      <article class="decision">
-        <div class="d-text">
-          <span class="k">Decision 02</span>
-          <h3>Put words next to every score</h3>
-          <dl>
-            <div><dt>Instead of</dt><dd>Four numbers: power, interest, legitimacy and urgency</dd></div>
-            <div><dt>I chose</dt><dd class="chose">A plain label, like "Keep informed", with what to do next</dd></div>
-            <div><dt>Because</dt><dd>Trainers have to act on these scores without training in stakeholder analysis.</dd></div>
-          </dl>
-        </div>
-        <div class="d-visual">
-          <div class="ba">
-            <div class="ba-col"><span class="tag">A score alone</span>
-              <div class="mini"><div class="scores"><div><b>5</b><span>Power</span></div><div><b>8</b><span>Interest</span></div><div><b>7</b><span>Legitimacy</span></div><div><b>6</b><span>Urgency</span></div></div></div>
-            </div>
-            <div class="arrow" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 20 20" fill="none"><path d="M4 10h12M11 5l5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-            <div class="ba-col"><span class="tag after">What a trainer sees now</span>
-              <div class="mini"><div class="place"><span class="pill">Keep informed</span><p>High interest, moderate power. Keep them updated and involve them in training design.</p>
-                <div class="ppl" aria-label="Four stakeholders in this group"><i style="background:#c42a5c">SK</i><i style="background:#a8740f">IL</i><i style="background:#0e8484">KS</i><i style="background:#3f58d4">PB</i></div></div></div>
-            </div>
-          </div>
-          <p class="caption">Same rating, before and after. The label tells a trainer what to do.</p>
-        </div>
-      </article>
-
-      <article class="decision wide">
-        <div class="d-text">
-          <span class="k">Decision 03</span>
-          <h3>Show people, not counts</h3>
-          <dl>
-            <div><dt>Instead of</dt><dd>A role-count chart: five dots with no labels</dd></div>
-            <div><dt>I chose</dt><dd class="chose">A network of actors inside their role bubbles, with what flows between them</dd></div>
-            <div><dt>Because</dt><dd>A count does not show how actors relate to each other.</dd></div>
-          </dl>
-        </div>
-        <div class="d-visual">
-          <div class="ba">
-            <div class="ba-col"><span class="tag">Before</span><button class="zoom" data-full="img/siama/rm-1-original.png" aria-label="Open the original role map"><img class="shot" src="img/siama/rm-1-original.png" width="1128" height="752" loading="lazy" alt="Original role map: five unlabelled dots"></button></div>
-            <div class="arrow" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 20 20" fill="none"><path d="M4 10h12M11 5l5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-            <div class="ba-col"><span class="tag after">After</span><button class="zoom" data-full="img/siama/role-map.png" aria-label="Open the new role map"><img class="shot" src="img/siama/role-map.png" width="2160" height="1440" loading="lazy" alt="New role map: 13 actors grouped into supplier, producer, refiner, marketer and buyer bubbles, with flows between them"></button></div>
-          </div>
-        </div>
-      </article>
-
-      <article class="decision wide">
-        <div class="d-text">
-          <span class="k">Decision 04</span>
-          <h3>Give every project a home</h3>
-          <dl>
-            <div><dt>Instead of</dt><dd>A home page that explained the method, with nothing to come back to</dd></div>
-            <div><dt>I chose</dt><dd class="chose">A home that opens on the last project and its next step, with entries a trainer can edit</dd></div>
-            <div><dt>Because</dt><dd>A project takes weeks of interviews, so a trainer has to return and continue.</dd></div>
-          </dl>
-        </div>
-        <div class="d-visual">
-          <div class="ba">
-            <div class="ba-col"><span class="tag">Before</span><button class="zoom" data-full="img/cs/f8bfc9230300.png" aria-label="Open the original home page"><img class="shot" src="img/cs/f8bfc9230300.png" width="1333" height="703" loading="lazy" alt="Original home page explaining the SIAMA method"></button></div>
-            <div class="arrow" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 20 20" fill="none"><path d="M4 10h12M11 5l5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-            <div class="ba-col"><span class="tag after">After</span><button class="zoom" data-full="img/siama/home.png" aria-label="Open the new Home screen"><img class="shot" src="img/siama/home.png" width="2160" height="1440" loading="lazy" alt="New Home screen opening on the Ajrakh project with 13 of 19 steps and an Up next card"></button></div>
-          </div>
-          <p class="caption">Behind it, I built a Supabase database with 18 tables and one module for every save, load and delete.</p>
-        </div>
-      </article>
-    </section>
-
-    <!-- 05 structure -->
-    <section class="sec" data-name="STRUCTURE" id="structure">
-      <div class="sec-head">
-        <p class="sec-label"><span>05</span>Structure</p>
-        <h2>Everything hangs off a project. <b>Nothing a trainer enters is left on its own.</b></h2>
-        <p class="body">The flat page list became one project with four toolkits and two results views: a dashboard to read and an export to share.</p>
-      </div>
-      <figure class="block">
-        <div class="stage tight rise"><button class="zoom" data-full="img/siama/ia.png" aria-label="Open the information architecture full size"><img class="shot flat" src="img/siama/ia.png" width="2160" height="2155" loading="lazy" alt="Information architecture: Home and the sidebar lead to Projects, the four toolkits, Dashboard and Export, with new parts marked"></button></div>
-        <figcaption class="caption">Information architecture. Parts marked "New" were added in the redesign. Click to open it full size.</figcaption>
-      </figure>
-      <figure class="block">
-        <div class="stage tight rise"><button class="zoom" data-full="img/siama/user-flow.png" aria-label="Open the user flow full size"><img class="shot flat" src="img/siama/user-flow.png" width="2160" height="1854" loading="lazy" alt="User flow from opening SIAMA to exporting a report"></button></div>
-        <figcaption class="caption">User flow, from opening SIAMA to sharing a report.</figcaption>
-      </figure>
-    </section>
-
-    <!-- 06 product -->
-    <section class="sec" data-name="PRODUCT" id="product">
-      <div class="sec-head">
-        <p class="sec-label"><span>06</span>The product</p>
-        <h2>One sample project, <b>from the first actor to a report.</b></h2>
-        <p class="body">Every screen uses the same project: Ajrakh block printing in Bhuj, with 13 actors and 13 of 19 steps done. These are the Figma screens for the next version of the app. The deployed build runs on Streamlit.</p>
-      </div>
-      <div class="moments">
-        <div class="moment">
-          <div class="m-text">
-            <span class="m-no">01</span>
-            <h3>Home</h3>
-            <p class="body" style="font-size:16px">Opens on the last project, how far it has got and the next step.</p>
-            <ul><li>"Up next" links straight to the next unsaved step</li><li>Each toolkit shows how many steps it has</li></ul>
-            <span class="solves">Solves insight 04</span>
-          </div>
-          <div class="stage rise"><button class="zoom" data-full="img/siama/home.png" aria-label="Open the Home screen"><img class="shot" src="img/siama/home.png" width="2160" height="1440" loading="lazy" alt="Home screen with the Ajrakh project, 13 of 19 steps, an Up next card and the list of toolkits"></button></div>
-        </div>
-
-        <div class="moment flip">
-          <div class="m-text">
-            <span class="m-no">02</span>
-            <h3>Market analysis</h3>
-            <p class="body" style="font-size:16px">Eight market tools in one hub. They have no fixed order, so each shows saved or not started.</p>
-            <ul><li>4 of 8 tools saved, shown as one bar</li><li>Saved tools reopen with the work inside</li></ul>
-            <span class="solves">Solves insight 01</span>
-          </div>
-          <div class="stage rise"><button class="zoom" data-full="img/siama/market.png" aria-label="Open the Market analysis screen"><img class="shot" src="img/siama/market.png" width="2160" height="1440" loading="lazy" alt="Market analysis hub listing eight tools, each marked saved or not started"></button></div>
-        </div>
-
-        <div class="moment">
-          <div class="m-text">
-            <span class="m-no">03</span>
-            <h3>Management tool</h3>
-            <p class="body" style="font-size:16px">Each rated stakeholder lands in one of four groups, and each group says what to do with them.</p>
-            <ul><li>Manage closely, keep satisfied, keep informed or monitor</li><li>People shown as initials in their role colour</li></ul>
-            <span class="solves">Solves insight 02</span>
-          </div>
-          <div class="stage rise"><button class="zoom" data-full="img/siama/management.png" aria-label="Open the Management tool screen"><img class="shot" src="img/siama/management.png" width="2160" height="2049" loading="lazy" alt="Management tool with a power and interest map, engagement groups and training subgroups"></button></div>
-        </div>
-
-        <div class="moment flip">
-          <div class="m-text">
-            <span class="m-no">04</span>
-            <h3>Nature of craft</h3>
-            <p class="body" style="font-size:16px">The gap view puts the craft today next to where it should go, across the 5P framework.</p>
-            <ul><li>Product, production, process, purpose and portrayal</li><li>Each gap is marked maintain, develop or reduce</li></ul>
-            <span class="solves">Solves insight 03</span>
-          </div>
-          <div class="stage rise"><button class="zoom" data-full="img/siama/gap-view.png" aria-label="Open the Nature of craft gap view"><img class="shot" src="img/siama/gap-view.png" width="2160" height="1529" loading="lazy" alt="Nature of craft gap view comparing current and desired status for each of the five Ps"></button></div>
-        </div>
-
-        <div class="moment-wide">
-          <div class="m-text">
-            <span class="m-no">05</span>
-            <div><h3>Dashboard and export</h3><p class="body" style="font-size:16px">The visualisation dashboard turns the analysis from every toolkit into charts. Export picks which toolkits to include and the format.</p></div>
-            <div><ul><li>Who to engage and how, top stakeholders, actors by role</li><li>PDF, Excel or JSON, and empty tools are left out with a note</li></ul><span class="solves" style="margin-top:14px;display:inline-block">Solves insight 02</span></div>
-          </div>
-          <div class="stage rise">
-            <div class="pair">
-              <figure><button class="zoom" data-full="img/siama/dashboard.png" aria-label="Open the Dashboard screen"><img class="shot" src="img/siama/dashboard.png" width="2160" height="2357" loading="lazy" alt="Dashboard with stakeholder map, engagement groups, top stakeholders and actors by role"></button><figcaption class="caption">Dashboard</figcaption></figure>
-              <figure><button class="zoom" data-full="img/siama/export.png" aria-label="Open the Export screen"><img class="shot" src="img/siama/export.png" width="2160" height="1440" loading="lazy" alt="Export screen with toolkit checkboxes and a choice of PDF, Excel or JSON"></button><figcaption class="caption">Export</figcaption></figure>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 07 iteration -->
-    <section class="sec" data-name="ITERATION" id="iteration">
-      <div class="sec-head">
-        <p class="sec-label"><span>07</span>Iteration</p>
-        <h2>SIAMA went through four versions. <b>Each one fixed what the last got wrong.</b></h2>
-        <p class="body">The role map, version by version.</p>
-      </div>
-      <div class="versions">
-        <figure><div class="thumb"><img src="img/siama/rm-1-original.png" width="1128" height="752" loading="lazy" alt="Version 1 role map: five dots"></div><span class="v">Version 1</span><h3 class="sm">The prototype I started with</h3><p>The SIAMA method, but nothing was saved and there was no flow.</p></figure>
-        <figure><div class="thumb"><img src="img/siama/rm-2-first-build.png" width="1128" height="879" loading="lazy" alt="Version 2 role map: a flow chart of roles"></div><span class="v">Version 2</span><h3 class="sm">My working build</h3><p>I added a database and guided steps in Streamlit. It worked, but looked generic and missed steps.</p></figure>
-        <figure><div class="thumb"><img src="img/siama/rm-3-round-one.png" width="1128" height="752" loading="lazy" alt="Version 3 role map: role boxes with actor lists"></div><span class="v">Version 3</span><h3 class="sm">First redesign</h3><p>All 27 screens redesigned in Figma. It still looked like a template.</p></figure>
-        <figure><div class="thumb last"><img src="img/siama/rm-4-final.png" width="1128" height="752" loading="lazy" alt="Version 4 role map: actors inside role bubbles with flows"></div><span class="v">Version 4</span><h3 class="sm">Final redesign</h3><p>I tried three visual directions on five key screens and kept the calmest: white cards and one orange accent.</p></figure>
-      </div>
-      <div class="block">
-        <h3>What changed</h3>
-        <table class="tbl stack changed">
-          <thead><tr><th>Before</th><th>Now</th><th>Why</th></tr></thead>
-          <tbody>
-            <tr><td>A flat list of 19 steps</td><td data-k="Now">Step bars and 13 of 19 saved</td><td data-k="Why">Trainers need to see what is left</td></tr>
-            <tr><td>Four scores per stakeholder</td><td data-k="Now">A label that says what to do</td><td data-k="Why">Trainers are not analysts</td></tr>
-            <tr><td>Role counts as dots</td><td data-k="Now">Actors in role bubbles, with flows</td><td data-k="Why">A count hides who works with whom</td></tr>
-            <tr><td>A raw Excel export</td><td data-k="Now">A dashboard, plus PDF, Excel or JSON</td><td data-k="Why">Partners need a report they can read</td></tr>
-            <tr><td>Nothing to come back to</td><td data-k="Now">A project home with saved, editable records</td><td data-k="Why">A project takes weeks</td></tr>
-            <tr><td>A long relationship table</td><td data-k="Now">Five rows, so the rating form and map lead</td><td data-k="Why">Rating is the task, not scrolling</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-
-    <!-- 08 outcome -->
-    <section class="sec" data-name="OUTCOME" id="outcome">
-      <div class="sec-head">
-        <p class="sec-label"><span>08</span>Outcome and reflection</p>
-        <h2>SIAMA now guides trainers, explains results and keeps their work. <b>Impact is not measured yet.</b></h2>
-      </div>
-      <div class="block">
-        <h3>What I checked in the build</h3>
-        <div class="checks">
-          <div><b>18</b><h4>Database tables</h4><p>Data entered in the app appeared in the matching Supabase tables.</p></div>
-          <div><b>17</b><h4>Tables cleared on delete</h4><p>Deleting a project removed its records from every dependent table.</p></div>
-          <div><b>2</b><h4>Devices</h4><p>A project saved on one device opened on another.</p></div>
-          <div><b>3</b><h4>Test projects</h4><p>Used to check switching, progress, the role map and the dashboard.</p></div>
-        </div>
-        <div class="honest"><span class="k">What this does not claim</span><p>This shows working software and technical checks. It does not show better training outcomes or results from a usability study.</p></div>
-      </div>
-      <div class="block">
-        <h3>Next: a test with 3 to 5 trainers</h3>
-        <table class="tbl stack">
-          <thead><tr><th>Task</th><th>It works if</th></tr></thead>
-          <tbody>
-            <tr><td>Create a project and add 5 actors</td><td data-k="It works if">Done in under 10 minutes without help</td></tr>
-            <tr><td>Rate 3 stakeholders</td><td data-k="It works if">They can say, from the screen, who to manage closely</td></tr>
-            <tr><td>Find which market tools are left</td><td data-k="It works if">Found within 10 seconds</td></tr>
-            <tr><td>Read the gap view</td><td data-k="It works if">They name two traits to develop</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <div class="block">
-        <h3>What I learned</h3>
-        <ol class="lessons">
-          <li><span class="n" aria-hidden="true">01</span><h4>Read the system before the screens</h4><p>With no spec, the code was the only record. Mapping every page and saved value showed where trainers got lost before I drew anything.</p></li>
-          <li><span class="n" aria-hidden="true">02</span><h4>Numbers need words</h4><p>A score only helped once it said what to do next. Now every chart pairs the score with a plain label.</p></li>
-          <li><span class="n" aria-hidden="true">03</span><h4>Building it changed the design</h4><p>Writing the database and backend myself showed what the data could honestly support, like progress that counts saved steps only.</p></li>
-          <li><span class="n" aria-hidden="true">04</span><h4>Design the failure states early</h4><p>Next time I would design error and offline states with the database, not after the screens. Field teams often work on weak connections.</p></li>
-        </ol>
-      </div>
-      <blockquote class="closing"><p>&ldquo;Collecting structured information is only one part of the experience. The system also needs to keep the work, show people where they are and make the information useful for the next decision.&rdquo;</p><cite>Siddhesha Pawade</cite></blockquote>
-      <div class="short-version">
-        <p><b>That was the short version.</b>The full case study has the research, all four versions, the design rationale and every screen.</p>
-        <a class="btn" href="https://www.behance.net/gallery/255111227/Enhancing-SIAMA-toolkit" target="_blank" rel="noopener">View on Behance <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.7 11.3l6.6-6.6M11.3 10.7V4.7H5.3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      </div>
-    </section>
-  </main>
-</div>
+      <div class="t cta"><p class="end">The system has to keep the work, show people where they are and make the data useful for the next decision.</p><p>The Behance version has the research, all four versions and every screen.</p><a href="https://www.behance.net/gallery/255111227/Enhancing-SIAMA-toolkit" target="_blank" rel="noopener">View on Behance ↗</a></div>
+    </div>
+  </section>
+</main>
 
 <a class="next-link" data-cursor="project" href="trackit-household.html">
   <div class="next" data-name="Next project">
@@ -473,31 +256,9 @@
 </div>
 </div>
 
-<dialog class="viewer" aria-label="Screen, full size">
-  <button type="button" aria-label="Close">&times;</button>
-  <p></p>
-</dialog>
+<dialog class="viewer" aria-label="Screen, full size"><button type="button" aria-label="Close">&times;</button><p></p></dialog>
 <div class="cursor" aria-hidden="true"><svg viewBox="0 0 22 24"><path d="M2 1.5l17.5 9.2-7.6 1.9-3.6 7.4z" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg><span class="tag">You</span></div>
 <script src="site.js"></script>
-<script>
-(function(){
-  document.documentElement.classList.add('js');
-  // screens rise into place once, the first time they scroll in
-  var rise=[].slice.call(document.querySelectorAll('.rise'));
-  if('IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); },{rootMargin:'0px 0px -8% 0px'});
-    rise.forEach(function(el){ io.observe(el); });
-  } else rise.forEach(function(el){ el.classList.add('in'); });
-
-  // click any screen to see it full size
-  var dlg=document.querySelector('.viewer'), cap=dlg.querySelector('p'), big=document.createElement('img');
-  dlg.insertBefore(big,cap);
-  document.addEventListener('click',function(e){
-    var b=e.target.closest('button.zoom'); if(!b||!dlg.showModal) return;
-    var img=b.querySelector('img'); big.src=b.dataset.full; big.alt=img.alt; cap.textContent=img.alt; dlg.showModal();
-  });
-  dlg.addEventListener('click',function(e){ if(e.target!==big) dlg.close(); });
-})();
-</script>
+<script src="bento.js"></script>
 </body>
 </html>
