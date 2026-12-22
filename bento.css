@@ -364,3 +364,83 @@ button.zoom:focus-visible,.xc button:focus-visible,.xc input:focus-visible{outli
 @media (max-width:1100px){ .gal.desk{grid-template-columns:repeat(2,minmax(0,1fr))} .gal.phone{grid-template-columns:repeat(4,minmax(0,1fr))} .gallery{padding:20px} }
 @media (max-width:560px){ .gal.desk{grid-template-columns:minmax(0,1fr)} .gal.phone{grid-template-columns:repeat(2,minmax(0,1fr))} }
 .b-link{align-self:flex-start;padding:10px 16px;border-radius:100px;background:rgba(255,255,255,.12);color:#fff;font-weight:700;font-size:14px;transition:background-color .2s}.b-link:hover{background:rgba(255,255,255,.22)}
+/* decisions: the Fixes / The design / Why text sits above the screen, next to the list you click */
+.dview dl{order:-1}
+.dview dd{font-size:14.5px}
+.dview dl div{padding:14px 16px}
+
+/* fit each block into one screen on laptops and desktops */
+@media (min-width:1101px){
+  .b-title{gap:20px;padding:30px 32px}
+  .b-title h1{font-size:clamp(32px,3.1vw,50px);line-height:1.04}
+  .b-title p{font-size:16px}
+  .b-stat b{font-size:38px}
+  .sec{padding-top:72px}
+  .sh{margin-bottom:22px}
+  .sh h2{font-size:clamp(28px,2.5vw,40px)}
+  .stepper{margin-bottom:12px}
+  .stepper button{padding:11px 12px}
+  /* walkthrough: screens sized to the window, phones in one row */
+  .sview .pic .shot:not(.phone){max-height:calc(100vh - 380px);object-fit:cover;object-position:top}
+  .sview .pic.two{align-items:start}
+  .sview .pic.phones{display:flex;gap:14px;overflow-x:auto;justify-content:safe center;align-items:flex-start;max-width:none;margin:0;padding:22px}
+  .sview .pic.phones > img,.sview .pic.phones figure{flex:0 0 auto}
+  .sview .pic.phones figure{width:min-content}
+  .sview .pic.phones .shot{height:calc(100vh - 430px);min-height:300px;max-height:560px;width:auto}
+  .sview .txt{gap:12px}
+  /* decisions: text plus screen within one window */
+  .dview{gap:14px;padding:20px}
+  .dview > button.zoom .shot,.dview > .shot{max-height:calc(100vh - 480px);object-fit:cover;object-position:top}
+  .duo .shot{max-height:calc(100vh - 500px);object-fit:cover;object-position:top}
+  .duo.ph .shot{width:auto;margin:0 auto;object-fit:contain}
+  .duo.ph{max-width:none}
+  .duo.ph figure{display:flex;flex-direction:column;align-items:center}
+  .dlist button{padding:15px 18px}
+}
+@media (min-width:1101px){
+  .sview .txt{padding:24px}
+  .sview .txt h3{font-size:20px}
+  .sview .txt p{font-size:15px;line-height:1.55}
+  .sview .txt ul li{font-size:14.5px;line-height:1.5;padding:8px 0 8px 18px}
+  .sview .txt ul li::before{top:15px}
+  .sview .pic.phones figure .shot{height:calc(100vh - 500px);min-height:280px}
+  .sview .pic.phones figcaption{font-size:12px}
+}
+@media (min-width:1101px){
+  .sview .pic.phones figure{width:calc((100vh - 500px) * .462);min-width:130px}
+  .sview .pic.phones figure .shot{width:100%;height:auto;min-height:0}
+}
+@media (min-width:1101px){
+  .sview .pic.phones figure{flex:1 1 0;min-width:0;width:auto;max-width:calc((100vh - 500px) * .462)}
+}
+
+/* section openings: label, one bold statement, plain paragraphs */
+.xc .sh{display:block;max-width:860px;margin-bottom:28px}
+.xc .sh .lab{color:#b4441c;margin-bottom:12px}
+.xc .sh h2{font-family:var(--disp);font-size:clamp(26px,2.4vw,36px);line-height:1.2;letter-spacing:-.02em;font-weight:700;max-width:none}
+.xc .sh p:not(.lab){max-width:780px;margin-top:14px;font-size:17px;line-height:1.65;color:var(--muted)}
+.xc .sh p:not(.lab) + p{margin-top:10px}
+.approach.one{grid-template-columns:minmax(0,1fr)}
+.sol .t{padding:24px}
+.sol h3{font-size:17px;margin-top:8px}
+@media (max-width:1100px){ .sol{grid-template-columns:minmax(0,1fr) !important} }
+@media (min-width:1101px){ .ba.ph .frame{max-width:calc((100vh - 380px) * .462)} .ba:not(.ph) .frame{max-width:calc((100vh - 380px) * 1.6);margin:0 auto} }
+@media (min-width:1101px){ .ba.ph .frame{max-width:calc((100vh - 470px) * .462)} .ba{padding-top:52px} }
+
+/* iterations: before -> after with labels */
+.iter{display:grid;grid-template-columns:minmax(0,1fr) 48px minmax(0,1fr);gap:14px;align-items:center}
+.iter figure{margin:0;display:flex;flex-direction:column;gap:14px}
+.iter .k{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.iter figure:last-child .k{color:var(--blue)}
+.iter figure:last-child{border:2px solid var(--blue)}
+.iter ul{display:flex;flex-direction:column;gap:8px}
+.iter li{font-size:14.5px;line-height:1.5;padding-left:22px;position:relative}
+.iter figure:first-child li::before{content:"–";position:absolute;left:4px;color:#b4441c;font-weight:800}
+.iter figure:last-child li::before{content:"✓";position:absolute;left:2px;color:#1f8a52;font-weight:800}
+.iter-arrow{display:grid;place-items:center;color:var(--ink)}
+.iter.ph .shot{max-height:calc(100vh - 420px);width:auto;margin:0 auto}
+.ogrid .cta{grid-column:1/-1;flex-direction:row;align-items:center;justify-content:space-between}
+.ogrid .cta p:not(.end){flex:1;margin:0 24px}
+@media (min-width:1101px){ .iter:not(.ph) .shot{max-height:calc(100vh - 460px);object-fit:cover;object-position:top} }
+@media (max-width:1100px){ .iter{grid-template-columns:minmax(0,1fr)} .iter-arrow{transform:rotate(90deg)} .ogrid .cta{flex-direction:column;align-items:flex-start} .ogrid .cta p:not(.end){margin:0} }
+@media (min-width:1101px){ .iter.ph .shot{max-height:calc(100vh - 540px);min-height:240px} .iter:not(.ph) .shot{max-height:calc(100vh - 560px)} .iter figure{gap:10px;padding:20px} .iter li{font-size:14px} }

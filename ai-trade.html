@@ -41,66 +41,15 @@
 
 <nav class="tabs" aria-label="Sections">
   <div class="wrap">
-    <a href="#flow">The day</a><a href="#decisions">Decisions</a><a href="#problem">Problem</a><a href="#research">Research</a><a href="#people">Roles</a><a href="#structure">Structure</a><a href="#iteration">Drafts</a><a href="#final">Final solution</a><a href="#outcome">Next</a>
+    <a href="#problem">Problem</a><a href="#solution">Solution</a><a href="#research">Research</a><a href="#people">Roles</a><a href="#structure">Structure</a><a href="#decisions">Decisions</a><a href="#flow">The day</a><a href="#iteration">Iterations</a><a href="#final">Final solution</a><a href="#outcome">Next</a>
   </div>
   <div class="bar"><i></i></div>
 </nav>
 
 <main class="wrap">
 
-  <section class="sec" id="flow">
-    <div class="sh"><h2>What happens to one trade idea between 06:55 and 17:00?</h2><p>Shell plc, a buy suggested by the model at 07:02. Pick a time to see the screen used at that point.</p></div>
-    <div class="stepper" role="tablist" aria-label="The day">
-      <button role="tab" aria-selected="true" data-s="0" id="st0" aria-controls="s0"><i>06:55</i><span>First login</span></button>
-      <button role="tab" aria-selected="false" data-s="1" id="st1" aria-controls="s1" tabindex="-1"><i>07:00</i><span>Morning</span></button>
-      <button role="tab" aria-selected="false" data-s="2" id="st2" aria-controls="s2" tabindex="-1"><i>09:30</i><span>The case</span></button>
-      <button role="tab" aria-selected="false" data-s="3" id="st3" aria-controls="s3" tabindex="-1"><i>11:00</i><span>Tests</span></button>
-      <button role="tab" aria-selected="false" data-s="4" id="st4" aria-controls="s4" tabindex="-1"><i>14:00</i><span>Sign-off</span></button>
-      <button role="tab" aria-selected="false" data-s="5" id="st5" aria-controls="s5" tabindex="-1"><i>15:30</i><span>Live</span></button>
-      <button role="tab" aria-selected="false" data-s="6" id="st6" aria-controls="s6" tabindex="-1"><i>17:00</i><span>Scorecard</span></button>
-    </div>
-    <div class="spanel" role="tabpanel" id="s0" aria-labelledby="st0"><div class="sview"><div class="t txt"><time>06:55</time><h3>First login</h3><p>Analysts, portfolio managers and traders open the same tool for different jobs. One question decides which columns the board opens on, which alerts you get and whose sign-off you need.</p><ul><li>A live preview shows the result before you commit</li><li>Everything can be changed later in Setup</li></ul><div class="meta"><span>Everyone</span><span>Step 1 of 7</span></div></div><div class="t pic two"><button class="zoom" data-full="img/trade/welcome.jpg"><img class="shot" src="img/trade/welcome.jpg" width="1440" height="900" loading="lazy" alt="First login: pick your role, with a preview of the board"></button><button class="zoom" data-full="img/trade/setup.jpg"><img class="shot" src="img/trade/setup.jpg" width="1440" height="900" loading="lazy" alt="Setup with role, alert thresholds, data feeds and who signs off"></button></div></div></div>
-    <div class="spanel" role="tabpanel" id="s1" aria-labelledby="st1" hidden><div class="sview"><div class="t txt"><time>07:00</time><h3>Morning</h3><p>34 trade ideas arrived overnight. Home starts with the work, not the data.</p><ul><li>What needs a decision comes first, each with its own button</li><li>Ideas in progress show the stage they have reached</li><li>The full board is one click away</li></ul><div class="meta"><span>Analyst</span><span>Step 2 of 7</span></div></div><div class="t pic"><button class="zoom" data-full="img/trade/home.jpg"><img class="shot" src="img/trade/home.jpg" width="1440" height="900" loading="lazy" alt="Home with needs your decision, ideas in progress, pipeline, new overnight and fund performance"></button></div></div></div>
-    <div class="spanel" role="tabpanel" id="s2" aria-labelledby="st2" hidden><div class="sview"><div class="t txt"><time>09:30</time><h3>The case</h3><p>Prajwal builds the case for Shell. It shows why the model likes the idea, where the price could go and what it does to the book.</p><ul><li>Each reason shows how hard it pushed the score, including the one against it</li><li>"What would prove it wrong" is written down before anyone backs the idea</li><li>Overlap with the book is explained in words</li></ul><div class="meta"><span>Analyst</span><span>Step 3 of 7</span></div></div><div class="t pic"><button class="zoom" data-full="img/trade/case.jpg"><img class="shot" src="img/trade/case.jpg" width="1440" height="900" loading="lazy" alt="The case for Shell plc in the idea panel"></button></div></div></div>
-    <div class="spanel" role="tabpanel" id="s3" aria-labelledby="st3" hidden><div class="sview"><div class="t txt"><time>11:00</time><h3>Tests</h3><p>Three tests, no quant needed. Results appear as each one finishes.</p><ul><li>Settings stay out of the way, one click to edit</li><li>The verdict is in words, with one suggested change</li></ul><div class="meta"><span>Analyst</span><span>Step 4 of 7</span></div></div><div class="t pic"><button class="zoom" data-full="img/trade/tests.jpg"><img class="shot" src="img/trade/tests.jpg" width="1440" height="900" loading="lazy" alt="Tests for Shell plc"></button></div></div></div>
-    <div class="spanel" role="tabpanel" id="s4" aria-labelledby="st4" hidden><div class="sview"><div class="t txt"><time>14:00</time><h3>Sign-off</h3><p>Vani signs off without a meeting. Limit checks run before she opens it.</p><ul><li>Six checks. Five are clear, so only one gets a button</li><li>Approve, approve smaller, send back or block, and every step is recorded</li><li>Mick gets the size, entry and exit together</li></ul><div class="meta"><span>Portfolio manager</span><span>Step 5 of 7</span></div></div><div class="t pic"><button class="zoom" data-full="img/trade/signoff.jpg"><img class="shot" src="img/trade/signoff.jpg" width="1440" height="900" loading="lazy" alt="Sign-off seen by Vani, the portfolio manager, with limit checks"></button></div></div></div>
-    <div class="spanel" role="tabpanel" id="s5" aria-labelledby="st5" hidden><div class="sview"><div class="t txt"><time>15:30</time><h3>Live</h3><p>Shell goes live and the Book updates. The conditions from the case keep watching.</p><ul><li>Each live trade idea against what the model said it would do</li><li>Room before exit: how close a trade is to its "prove it wrong" line</li></ul><div class="meta"><span>Trader and everyone</span><span>Step 6 of 7</span></div></div><div class="t pic"><button class="zoom" data-full="img/trade/book.jpg"><img class="shot" src="img/trade/book.jpg" width="1440" height="900" loading="lazy" alt="The Book with fund performance, limits, where the money is and live ideas"></button></div></div></div>
-    <div class="spanel" role="tabpanel" id="s6" aria-labelledby="st6" hidden><div class="sview"><div class="t txt"><time>17:00</time><h3>Scorecard</h3><p>Did the model earn its keep? The Scorecard closes the loop.</p><ul><li>Trade ideas taken as suggested against the ones the desk changed</li><li>The pass reasons from 07:20 end up here</li><li>When people went against the model, and who turned out right</li></ul><div class="meta"><span>Everyone</span><span>Step 7 of 7</span></div></div><div class="t pic"><button class="zoom" data-full="img/trade/scorecard.jpg"><img class="shot" src="img/trade/scorecard.jpg" width="1440" height="900" loading="lazy" alt="Scorecard"></button></div></div></div>
-  </section>
-
-  <section class="sec" id="decisions">
-    <div class="sh"><h2>Which design calls mattered most?</h2><p>Four of them. Pick one to see the time of day it fixes and the screen it led to.</p></div>
-    <div class="dec">
-      <div class="dlist" role="tablist" aria-label="Decisions">
-        <button role="tab" aria-selected="true" aria-controls="d1" id="dt1"><b>A</b><span>Track each trade idea through its stages</span></button>
-        <button role="tab" aria-selected="false" aria-controls="d2" id="dt2" tabindex="-1"><b>B</b><span>Make passing a real action with a reason</span></button>
-        <button role="tab" aria-selected="false" aria-controls="d3" id="dt3" tabindex="-1"><b>C</b><span>Give the tests plain names</span></button>
-        <button role="tab" aria-selected="false" aria-controls="d4" id="dt4" tabindex="-1"><b>D</b><span>Check confidence against real results</span></button>
-      </div>
-      <div>
-        <div class="t dview" role="tabpanel" id="d1" aria-labelledby="dt1">
-          <button class="zoom" data-full="img/trade/case.jpg"><img class="shot" src="img/trade/case.jpg" width="1440" height="900" loading="lazy" alt="Idea panel for Shell plc open over the page, with tabs Case, Tests, Sign-off and Live"></button>
-          <dl><div><dt>Fixes</dt><dd><span class="when">07:00 and 09:30</span>A ranked feed, with each idea's details on a separate page</dd></div><div><dt>The design</dt><dd class="c">Each idea carries its stage. Case, tests and sign-off open in a panel over whatever page you are on.</dd></div><div><dt>Why</dt><dd>No trading tool I reviewed tracks the idea itself. Task tools like Jira and Linear move work through stages, so I used that model.</dd></div></dl>
-        </div>
-        <div class="t dview" role="tabpanel" id="d2" aria-labelledby="dt2" hidden>
-          <button class="zoom" data-full="img/trade/pass.jpg"><img class="shot" src="img/trade/pass.jpg" width="1440" height="900" loading="lazy" alt="Passing on Brent crude, 47% confidence and built on stale data, with five reasons to choose from"></button>
-          <dl><div><dt>Fixes</dt><dd><span class="when">07:20</span>Ideas nobody acts on sink down the list</dd></div><div><dt>The design</dt><dd class="c">Pass in one click with one of five reasons. Fresh data can bring an idea back, and every pass is logged.</dd></div><div><dt>Why</dt><dd>Without a reason, the model can't learn why people said no, and the same weak idea returns the next morning.</dd></div></dl>
-        </div>
-        <div class="t dview" role="tabpanel" id="d3" aria-labelledby="dt3" hidden>
-          <button class="zoom" data-full="img/trade/tests.jpg"><img class="shot" src="img/trade/tests.jpg" width="1440" height="900" loading="lazy" alt="Tests tab with History replay, Forward paths and Shock scenarios, and a verdict in words"></button>
-          <dl><div><dt>Fixes</dt><dd><span class="when">11:00</span>Test results that only the quant can read</dd></div><div><dt>The design</dt><dd class="c">History replay, Forward paths and Shock scenarios, with the result written as a sentence and one suggested change.</dd></div><div><dt>Why</dt><dd>Back test, Monte Carlo and stress test mean little to a busy portfolio manager. The original names stay in tooltips for specialists.</dd></div></dl>
-          <p class="cap">For Shell, the tests moved the exit from -3.5% to -3.0%.</p>
-        </div>
-        <div class="t dview" role="tabpanel" id="d4" aria-labelledby="dt4" hidden>
-          <button class="zoom" data-full="img/trade/scorecard.jpg"><img class="shot" src="img/trade/scorecard.jpg" width="1440" height="900" loading="lazy" alt="Scorecard comparing the model with the desk, a confidence check, where ideas stopped and the override log"></button>
-          <dl><div><dt>Fixes</dt><dd><span class="when">17:00</span>Nobody checks whether the model's ideas make money</dd></div><div><dt>The design</dt><dd class="c">A Scorecard compares stated confidence with real outcomes, the model with the desk, and logs every override with its result.</dd></div><div><dt>Why</dt><dd>An 84% score is only useful if you know how often 84% turned out right.</dd></div></dl>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <section class="sec" id="problem">
-    <div class="sh"><h2>Where does a trade idea get stuck today?</h2><p>Different people check, test, approve and place each idea, and they pass it along over email, chat and spreadsheets.</p></div>
+    <div class="sh"><p class="lab">Problem</p><h2>Each AI trade idea passed through four people over email, chat and spreadsheets.</h2><p>Every morning the model suggests around 34 trade ideas. An analyst checks each one, a quant tests it, a portfolio manager signs it off and a trader places it. None of that happens in one place, so nobody can see where an idea is, who has it, or why it was dropped.</p><p>Trading platforms are very good at market data. What was missing was a shared place to decide.</p></div>
     <ol class="hours">
       <li class="t"><time>07:00</time><h3>A ranked feed</h3><p>No way to tell which trade ideas are new, stale, clash with the book, or already taken.</p></li>
       <li class="t"><time>07:20</time><h3>Ideas just sink</h3><p>Nobody acts on them, and the model never learns why people said no.</p></li>
@@ -109,14 +58,20 @@
       <li class="t"><time>14:00</time><h3>Sign-off in chat</h3><p>Nobody knows how long a trade idea has been waiting.</p></li>
       <li class="t"><time>17:00</time><h3>Nobody checks the model</h3><p>Do the model's ideas make money? Do the desk's overrides help or hurt?</p></li>
     </ol>
-    <div class="approach">
-      <div class="t"><p class="lab">The brief</p><p style="margin-top:10px">Design a dashboard where a fund's team can see the trade ideas an AI model suggests, check and test them, get them approved, and see how they did afterwards.</p></div>
-      <div class="t"><p class="lab">How I answered it</p><p class="big" style="margin-top:10px">Keep every trade idea in one place and show which stage it is at. Its details, tests and approval open next to the list, so nobody has to switch tools.</p></div>
+    <div class="approach one"><div class="t"><p class="lab">The brief</p><p style="margin-top:10px">Design a dashboard where a fund's team can see the trade ideas an AI model suggests, check and test them, get them approved, and see how they did afterwards.</p></div></div>
+  </section>
+
+  <section class="sec" id="solution">
+    <div class="sh"><p class="lab">Solution</p><h2>Keep every trade idea in one place, and show which stage it has reached.</h2><p>Meridian Desk tracks each idea from the model’s suggestion to its result. Its case, tests and sign-off open in a panel next to the list, so nobody has to switch tools, and a Scorecard checks the model’s record against the desk’s.</p></div>
+    <div class="minis sol" style="grid-template-columns:repeat(3,minmax(0,1fr));margin-top:0">
+      <div class="t"><span class="n">01</span><h3>Every idea in one place</h3><p>Each idea shows its stage, from the model’s suggestion to live.</p></div>
+      <div class="t"><span class="n">02</span><h3>Case, tests and sign-off together</h3><p>One panel opens over any page, so nobody loses their place.</p></div>
+      <div class="t"><span class="n">03</span><h3>A Scorecard for the model</h3><p>Confidence is checked against what actually happened.</p></div>
     </div>
   </section>
 
   <section class="sec" id="research">
-    <div class="sh"><h2>What did I need to learn about trading first?</h2><p>I had no trading background, so I read about how funds use AI trade ideas and learned the words a desk uses. Tap a row on the idea to see what it means.</p></div>
+    <div class="sh"><p class="lab">Research</p><h2>I had no trading background, so I first learned how a fund decides on a trade.</h2><p>I read about how investment firms use AI trade ideas and learned the words a desk uses, so the screens would speak their language. Then I looked at the platforms teams already use, to see where each one stops for this brief. Tap a row on the idea to see what it means.</p></div>
     <div class="rgrid">
       <div class="t idea">
         <p class="lab" style="color:#a9afcf">One trade idea</p>
@@ -146,7 +101,7 @@
   </section>
 
   <section class="sec" id="people">
-    <div class="sh"><h2>Who touches a trade idea?</h2><p>Seven roles. Three of them open the dashboard every day, at different points in the day.</p></div>
+    <div class="sh"><p class="lab">Roles</p><h2>Seven roles touch a trade idea, and three of them use the dashboard every day.</h2><p>The analyst builds the case in the morning, the portfolio manager signs off after lunch and the trader places the order. Risk, data science, IT and senior management set the rules around them.</p></div>
     <div class="pgrid">
       <div class="t person"><span class="at">07:00 to 11:00</span><h3>Prajwal Rege<small>Analyst</small></h3><p><b>Wants</b>To see which overnight ideas are new, stale or already in the book, and to build a case fast.</p><p class="w"><b>Today</b>Ideas arrive as a ranked list with no history. Checking overlap means opening the risk system.</p></div>
       <div class="t person"><span class="at">14:00</span><h3>Vani Menon<small>Portfolio manager</small></h3><p><b>Wants</b>Everything for a decision on one screen, and a clear view of what is waiting for her.</p><p class="w"><b>Today</b>Approvals come by email and chat. Test results live in someone's spreadsheet.</p></div>
@@ -159,7 +114,7 @@
   </section>
 
   <section class="sec" id="structure">
-    <div class="sh"><h2>How is the product laid out?</h2><p>Four places in the top bar, and one panel that opens over any of them, so an idea never sends you to a new page.</p></div>
+    <div class="sh"><p class="lab">Structure</p><h2>Four places in the top bar, and one panel that opens over all of them.</h2><p>Home, Book, Scorecard and Setup. Opening a trade idea never sends you to a new page; its panel slides over whatever you were looking at.</p></div>
     <div class="tree">
       <div class="t"><h3>Home</h3><ul><li>Needs your decision</li><li>Ideas in progress</li><li>New overnight</li><li>Pipeline by stage</li><li>Open board: six stage columns</li></ul></div>
       <div class="t"><h3>Book</h3><ul><li>Fund performance</li><li>Ideas executed</li><li>Limits</li><li>Live positions</li><li>Where the money is</li></ul></div>
@@ -169,16 +124,63 @@
     </div>
   </section>
 
-  <section class="sec" id="iteration">
-    <div class="sh"><h2>How did Home change across drafts?</h2><p>Drag the handle to compare the ideas table with the Home I chose.</p></div>
-    <div class="ba">
-      <div class="frame">
-        <img src="img/trade/home-a.jpg" width="1440" height="900" loading="lazy" alt="Draft 3: an ideas table with a side rail">
-        <img class="after" src="img/trade/home.jpg" width="1440" height="900" loading="lazy" alt="Chosen Home: Today, with needs your decision first">
-        <span class="handle"></span>
-        <input type="range" min="0" max="100" value="50" aria-label="Compare the ideas table with the chosen Home">
+  <section class="sec" id="decisions">
+    <div class="sh"><p class="lab">Decisions</p><h2>Four calls shaped the product.</h2><p>Each one fixes a specific moment in the day. Pick one to see what it fixes and the screen it led to.</p></div>
+    <div class="dec">
+      <div class="dlist" role="tablist" aria-label="Decisions">
+        <button role="tab" aria-selected="true" aria-controls="d1" id="dt1"><b>A</b><span>Track each trade idea through its stages</span></button>
+        <button role="tab" aria-selected="false" aria-controls="d2" id="dt2" tabindex="-1"><b>B</b><span>Make passing a real action with a reason</span></button>
+        <button role="tab" aria-selected="false" aria-controls="d3" id="dt3" tabindex="-1"><b>C</b><span>Give the tests plain names</span></button>
+        <button role="tab" aria-selected="false" aria-controls="d4" id="dt4" tabindex="-1"><b>D</b><span>Check confidence against real results</span></button>
       </div>
-      <span class="l a">Draft 3: ideas table</span><span class="l b">Chosen: Today</span>
+      <div>
+        <div class="t dview" role="tabpanel" id="d1" aria-labelledby="dt1">
+          <button class="zoom" data-full="img/trade/case.jpg"><img class="shot" src="img/trade/case.jpg" width="1440" height="900" loading="lazy" alt="Idea panel for Shell plc open over the page, with tabs Case, Tests, Sign-off and Live"></button>
+          <dl><div><dt>Fixes</dt><dd><span class="when">07:00 and 09:30</span>A ranked feed, with each idea's details on a separate page</dd></div><div><dt>The design</dt><dd class="c">Each idea carries its stage. Case, tests and sign-off open in a panel over whatever page you are on.</dd></div><div><dt>Why</dt><dd>No trading tool I reviewed tracks the idea itself. Task tools like Jira and Linear move work through stages, so I used that model.</dd></div></dl>
+        </div>
+        <div class="t dview" role="tabpanel" id="d2" aria-labelledby="dt2" hidden>
+          <button class="zoom" data-full="img/trade/pass.jpg"><img class="shot" src="img/trade/pass.jpg" width="1440" height="900" loading="lazy" alt="Passing on Brent crude, 47% confidence and built on stale data, with five reasons to choose from"></button>
+          <dl><div><dt>Fixes</dt><dd><span class="when">07:20</span>Ideas nobody acts on sink down the list</dd></div><div><dt>The design</dt><dd class="c">Pass in one click with one of five reasons. Fresh data can bring an idea back, and every pass is logged.</dd></div><div><dt>Why</dt><dd>Without a reason, the model can't learn why people said no, and the same weak idea returns the next morning.</dd></div></dl>
+        </div>
+        <div class="t dview" role="tabpanel" id="d3" aria-labelledby="dt3" hidden>
+          <button class="zoom" data-full="img/trade/tests.jpg"><img class="shot" src="img/trade/tests.jpg" width="1440" height="900" loading="lazy" alt="Tests tab with History replay, Forward paths and Shock scenarios, and a verdict in words"></button>
+          <dl><div><dt>Fixes</dt><dd><span class="when">11:00</span>Test results that only the quant can read</dd></div><div><dt>The design</dt><dd class="c">History replay, Forward paths and Shock scenarios, with the result written as a sentence and one suggested change.</dd></div><div><dt>Why</dt><dd>Back test, Monte Carlo and stress test mean little to a busy portfolio manager. The original names stay in tooltips for specialists.</dd></div></dl>
+          <p class="cap">For Shell, the tests moved the exit from -3.5% to -3.0%.</p>
+        </div>
+        <div class="t dview" role="tabpanel" id="d4" aria-labelledby="dt4" hidden>
+          <button class="zoom" data-full="img/trade/scorecard.jpg"><img class="shot" src="img/trade/scorecard.jpg" width="1440" height="900" loading="lazy" alt="Scorecard comparing the model with the desk, a confidence check, where ideas stopped and the override log"></button>
+          <dl><div><dt>Fixes</dt><dd><span class="when">17:00</span>Nobody checks whether the model's ideas make money</dd></div><div><dt>The design</dt><dd class="c">A Scorecard compares stated confidence with real outcomes, the model with the desk, and logs every override with its result.</dd></div><div><dt>Why</dt><dd>An 84% score is only useful if you know how often 84% turned out right.</dd></div></dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="flow">
+    <div class="sh"><p class="lab">The day</p><h2>One trade idea, Shell plc, from 06:55 to 17:00.</h2><p>The model suggested a buy on Shell at 07:02, and three people touch it before it becomes a trade. Pick a time to see the screen used at that point.</p></div>
+    <div class="stepper" role="tablist" aria-label="The day">
+      <button role="tab" aria-selected="true" data-s="0" id="st0" aria-controls="s0"><i>06:55</i><span>First login</span></button>
+      <button role="tab" aria-selected="false" data-s="1" id="st1" aria-controls="s1" tabindex="-1"><i>07:00</i><span>Morning</span></button>
+      <button role="tab" aria-selected="false" data-s="2" id="st2" aria-controls="s2" tabindex="-1"><i>09:30</i><span>The case</span></button>
+      <button role="tab" aria-selected="false" data-s="3" id="st3" aria-controls="s3" tabindex="-1"><i>11:00</i><span>Tests</span></button>
+      <button role="tab" aria-selected="false" data-s="4" id="st4" aria-controls="s4" tabindex="-1"><i>14:00</i><span>Sign-off</span></button>
+      <button role="tab" aria-selected="false" data-s="5" id="st5" aria-controls="s5" tabindex="-1"><i>15:30</i><span>Live</span></button>
+      <button role="tab" aria-selected="false" data-s="6" id="st6" aria-controls="s6" tabindex="-1"><i>17:00</i><span>Scorecard</span></button>
+    </div>
+    <div class="spanel" role="tabpanel" id="s0" aria-labelledby="st0"><div class="sview"><div class="t txt"><time>06:55</time><h3>First login</h3><p>Analysts, portfolio managers and traders open the same tool for different jobs. One question decides which columns the board opens on, which alerts you get and whose sign-off you need.</p><ul><li>A live preview shows the result before you commit</li><li>Everything can be changed later in Setup</li></ul><div class="meta"><span>Everyone</span><span>Step 1 of 7</span></div></div><div class="t pic two"><button class="zoom" data-full="img/trade/welcome.jpg"><img class="shot" src="img/trade/welcome.jpg" width="1440" height="900" loading="lazy" alt="First login: pick your role, with a preview of the board"></button><button class="zoom" data-full="img/trade/setup.jpg"><img class="shot" src="img/trade/setup.jpg" width="1440" height="900" loading="lazy" alt="Setup with role, alert thresholds, data feeds and who signs off"></button></div></div></div>
+    <div class="spanel" role="tabpanel" id="s1" aria-labelledby="st1" hidden><div class="sview"><div class="t txt"><time>07:00</time><h3>Morning</h3><p>34 trade ideas arrived overnight. Home starts with the work, not the data.</p><ul><li>What needs a decision comes first, each with its own button</li><li>Ideas in progress show the stage they have reached</li><li>The full board is one click away</li></ul><div class="meta"><span>Analyst</span><span>Step 2 of 7</span></div></div><div class="t pic"><button class="zoom" data-full="img/trade/home.jpg"><img class="shot" src="img/trade/home.jpg" width="1440" height="900" loading="lazy" alt="Home with needs your decision, ideas in progress, pipeline, new overnight and fund performance"></button></div></div></div>
+    <div class="spanel" role="tabpanel" id="s2" aria-labelledby="st2" hidden><div class="sview"><div class="t txt"><time>09:30</time><h3>The case</h3><p>Prajwal builds the case for Shell. It shows why the model likes the idea, where the price could go and what it does to the book.</p><ul><li>Each reason shows how hard it pushed the score, including the one against it</li><li>"What would prove it wrong" is written down before anyone backs the idea</li><li>Overlap with the book is explained in words</li></ul><div class="meta"><span>Analyst</span><span>Step 3 of 7</span></div></div><div class="t pic"><button class="zoom" data-full="img/trade/case.jpg"><img class="shot" src="img/trade/case.jpg" width="1440" height="900" loading="lazy" alt="The case for Shell plc in the idea panel"></button></div></div></div>
+    <div class="spanel" role="tabpanel" id="s3" aria-labelledby="st3" hidden><div class="sview"><div class="t txt"><time>11:00</time><h3>Tests</h3><p>Three tests, no quant needed. Results appear as each one finishes.</p><ul><li>Settings stay out of the way, one click to edit</li><li>The verdict is in words, with one suggested change</li></ul><div class="meta"><span>Analyst</span><span>Step 4 of 7</span></div></div><div class="t pic"><button class="zoom" data-full="img/trade/tests.jpg"><img class="shot" src="img/trade/tests.jpg" width="1440" height="900" loading="lazy" alt="Tests for Shell plc"></button></div></div></div>
+    <div class="spanel" role="tabpanel" id="s4" aria-labelledby="st4" hidden><div class="sview"><div class="t txt"><time>14:00</time><h3>Sign-off</h3><p>Vani signs off without a meeting. Limit checks run before she opens it.</p><ul><li>Six checks. Five are clear, so only one gets a button</li><li>Approve, approve smaller, send back or block, and every step is recorded</li><li>Mick gets the size, entry and exit together</li></ul><div class="meta"><span>Portfolio manager</span><span>Step 5 of 7</span></div></div><div class="t pic"><button class="zoom" data-full="img/trade/signoff.jpg"><img class="shot" src="img/trade/signoff.jpg" width="1440" height="900" loading="lazy" alt="Sign-off seen by Vani, the portfolio manager, with limit checks"></button></div></div></div>
+    <div class="spanel" role="tabpanel" id="s5" aria-labelledby="st5" hidden><div class="sview"><div class="t txt"><time>15:30</time><h3>Live</h3><p>Shell goes live and the Book updates. The conditions from the case keep watching.</p><ul><li>Each live trade idea against what the model said it would do</li><li>Room before exit: how close a trade is to its "prove it wrong" line</li></ul><div class="meta"><span>Trader and everyone</span><span>Step 6 of 7</span></div></div><div class="t pic"><button class="zoom" data-full="img/trade/book.jpg"><img class="shot" src="img/trade/book.jpg" width="1440" height="900" loading="lazy" alt="The Book with fund performance, limits, where the money is and live ideas"></button></div></div></div>
+    <div class="spanel" role="tabpanel" id="s6" aria-labelledby="st6" hidden><div class="sview"><div class="t txt"><time>17:00</time><h3>Scorecard</h3><p>Did the model earn its keep? The Scorecard closes the loop.</p><ul><li>Trade ideas taken as suggested against the ones the desk changed</li><li>The pass reasons from 07:20 end up here</li><li>When people went against the model, and who turned out right</li></ul><div class="meta"><span>Everyone</span><span>Step 7 of 7</span></div></div><div class="t pic"><button class="zoom" data-full="img/trade/scorecard.jpg"><img class="shot" src="img/trade/scorecard.jpg" width="1440" height="900" loading="lazy" alt="Scorecard"></button></div></div></div>
+  </section>
+
+  <section class="sec" id="iteration">
+    <div class="sh"><p class="lab">Iterations</p><h2>Home started as a signal feed and ended as a list of what needs a decision.</h2><p>A feed couldn’t show who had an idea, and a full board was too busy to start the day on.</p></div>
+    <div class="iter">
+      <figure class="t"><span class="k">Before · Draft 3, ideas table</span><button class="zoom" data-full="img/trade/home-a.jpg"><img class="shot" src="img/trade/home-a.jpg" loading="lazy" alt="Draft 3: an ideas table with a side rail"></button><ul><li>Every idea in one long table, ranked like a feed</li><li>What needed a decision sat in a narrow side rail</li><li>No way to see which stage an idea had reached</li></ul></figure>
+      <div class="iter-arrow" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="19" fill="#fff" stroke="currentColor" stroke-opacity=".15"/><path d="M13 20h14M21 14l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <figure class="t"><span class="k">After · Today</span><button class="zoom" data-full="img/trade/home.jpg"><img class="shot" src="img/trade/home.jpg" loading="lazy" alt="Final Home: Today"></button><ul><li>What needs a decision comes first, each with its own button</li><li>Ideas in progress show the stage they have reached</li><li>The full board is one click away</li></ul></figure>
     </div>
     <div class="vgrid">
       <div class="t"><span>Draft 1</span><h3>Signal feed</h3><p>A ranked feed with a sidebar of separate pages. Analysts lost their place every time they opened an idea.</p></div>
@@ -199,7 +201,7 @@
   </section>
 
   <section class="sec" id="outcome">
-    <div class="sh"><h2>What would prove it works?</h2><p>Nothing here is measured yet. This is a 48-hour concept built from desk research, and no trading desk has used it.</p></div>
+    <div class="sh"><p class="lab">Next</p><h2>Nothing here is measured yet.</h2><p>This is a 48-hour concept built from desk research, and no trading desk has used it. These are the numbers I would track first, and the questions I would ask a real desk.</p></div>
     <div class="t measure">
       <table>
         <thead><tr><th>I'd measure</th><th>Aim</th><th>How I'd check</th></tr></thead>
@@ -211,19 +213,7 @@
       </table>
     </div>
     <div class="ogrid">
-      <div class="t ask"><p class="lab">Ask a real desk</p><p>Do analysts trust the reasons behind the score, or still open the model's raw output?</p></div>
-      <div class="t ask"><p class="lab">Ask a real desk</p><p>Does writing "what would prove it wrong" slow mornings down, or save time later?</p></div>
-      <div class="t ask"><p class="lab">Ask a real desk</p><p>Is two hours the right sign-off aim, or should it depend on the size of the trade?</p></div>
-      <div class="t notes">
-        <p class="lab">Notes for next time</p>
-        <ul>
-          <li><b>A pass is data.</b> Asking for a reason costs one click and teaches the model.</li>
-          <li><b>Names matter.</b> "History replay" explains itself. "Back test" doesn't, to most people on a desk.</li>
-          <li><b>Show the track record with the score.</b> Confidence alone isn't enough to act on.</li>
-          <li><b>Set the exit before the entry.</b> Good analysts already do it, so every case now asks for it.</li>
-        </ul>
-      </div>
-      <div class="t cta"><p class="end">Every pass logged at 07:20 makes the next morning's list a little better.</p><p>The Behance version has all ten screens and the full day.</p><a href="https://behance.net/siddhesha_pawade" target="_blank" rel="noopener">View on Behance ↗</a></div>
+      <div class="t cta"><p class="end">Want the full story?</p><p>The Behance version has all ten screens and the full day.</p><a href="https://behance.net/siddhesha_pawade" target="_blank" rel="noopener">View on Behance ↗</a></div>
     </div>
   </section>
 </main>

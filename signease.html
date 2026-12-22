@@ -45,69 +45,15 @@
 
 <nav class="tabs" aria-label="Sections">
   <div class="wrap">
-    <a href="#flow">The app</a><a href="#decisions">Decisions</a><a href="#problem">Why</a><a href="#research">Field research</a><a href="#findings">Findings</a><a href="#people">People</a><a href="#structure">Structure</a><a href="#iteration">Drafts</a><a href="#final">Final solution</a><a href="#outcome">Next</a>
+    <a href="#problem">Problem</a><a href="#solution">Solution</a><a href="#research">Research</a><a href="#findings">Findings</a><a href="#people">People</a><a href="#structure">Structure</a><a href="#decisions">Decisions</a><a href="#flow">The app</a><a href="#iteration">Iterations</a><a href="#final">Final solution</a><a href="#outcome">Next</a>
   </div>
   <div class="bar"><i></i></div>
 </nav>
 
 <main class="wrap">
 
-  <section class="sec" id="flow">
-    <div class="sh"><h2>What can someone do with Signease?</h2><p>Every screen follows Ananya, a Deaf learner, and the hearing people she talks to. Pick a part of the app.</p></div>
-    <div class="stepper n6" role="tablist" aria-label="The app">
-      <button role="tab" aria-selected="true" id="st0" aria-controls="s0"><i>Start</i><span>Onboarding</span></button>
-      <button role="tab" aria-selected="false" id="st1" aria-controls="s1" tabindex="-1"><i>Talk</i><span>Translate</span></button>
-      <button role="tab" aria-selected="false" id="st2" aria-controls="s2" tabindex="-1"><i>Talk</i><span>Calls</span></button>
-      <button role="tab" aria-selected="false" id="st3" aria-controls="s3" tabindex="-1"><i>Learn</i><span>ISL for hearing people</span></button>
-      <button role="tab" aria-selected="false" id="st4" aria-controls="s4" tabindex="-1"><i>Learn</i><span>School subjects in ISL</span></button>
-      <button role="tab" aria-selected="false" id="st5" aria-controls="s5" tabindex="-1"><i>Edge cases</i><span>When it goes wrong</span></button>
-    </div>
-    <div class="spanel" role="tabpanel" id="s0" aria-labelledby="st0"><div class="sview"><div class="t txt"><h3>Onboarding</h3><p>Set the role first and everything else follows. Six short steps, one question each.</p><ul><li>The role decides navigation, vocabulary and learning path</li><li>Camera and mic are asked for with a reason</li></ul><div class="meta"><span>Everyone</span><span>1 of 6</span></div></div><div class="t pic phones"><img class="shot phone" src="img/signease/ob-role.png" width="390" height="844" loading="lazy" alt="Who are you? Deaf, hearing, or teacher"><img class="shot phone" src="img/signease/ob-language.png" width="390" height="844" loading="lazy" alt="App language and ISL regional style"><img class="shot phone" src="img/signease/ob-avatar.png" width="390" height="844" loading="lazy" alt="Pick who signs back to you"></div></div></div>
-    <div class="spanel" role="tabpanel" id="s1" aria-labelledby="st1" hidden><div class="sview"><div class="t txt"><h3>Translate</h3><p>Four ways to say it, one place to look: typing, voice, camera and scan.</p><ul><li>Speed and replay sit on the signing avatar</li><li>The camera feed is a card, not a takeover</li></ul><div class="meta"><span>Deaf and hearing</span><span>2 of 6</span></div></div><div class="t pic phones"><img class="shot phone" src="img/signease/tr-result.png" width="390" height="844" loading="lazy" alt="Text to Sign result with the avatar signing"><img class="shot phone" src="img/signease/tr-voice.png" width="390" height="844" loading="lazy" alt="Voice to Sign, listening"><img class="shot phone" src="img/signease/tr-sign.png" width="390" height="844" loading="lazy" alt="Sign to Text with the camera"></div></div></div>
-    <div class="spanel" role="tabpanel" id="s2" aria-labelledby="st2" hidden><div class="sview"><div class="t txt"><h3>Calls, both ways</h3><p>A Deaf user signs and the hearing side hears it. My first build only had the Deaf half of a call; these screens are the other half.</p><ul><li>Before answering, you see who is calling and that their signs will be spoken</li><li>Captions instead of sound, for quiet rooms and loud ones</li></ul><div class="meta"><span>Hearing user</span><span>3 of 6</span></div></div><div class="t pic phones"><img class="shot phone" src="img/signease/call-incoming.png" width="390" height="844" loading="lazy" alt="Incoming video call from Ananya"><img class="shot phone" src="img/signease/call-voice.png" width="390" height="844" loading="lazy" alt="In call, signs spoken aloud"><img class="shot phone" src="img/signease/call-transcript.png" width="390" height="844" loading="lazy" alt="Call transcript with signed turns marked"></div></div></div>
-    <div class="spanel" role="tabpanel" id="s3" aria-labelledby="st3" hidden><div class="sview"><div class="t txt"><h3>Learn ISL, for hearing people</h3><p>A few signs a day, with camera feedback while you practise.</p><ul><li>A daily goal and a lesson timeline, not a maze</li><li>Feedback on hand shape, position and movement</li></ul><div class="meta"><span>Family and friends</span><span>4 of 6</span></div></div><div class="t pic phones"><img class="shot phone" src="img/signease/lh-path.png" width="390" height="844" loading="lazy" alt="Greetings course path"><img class="shot phone" src="img/signease/lh-lesson.png" width="390" height="844" loading="lazy" alt="Namaste lesson with loop and slow speed"><img class="shot phone" src="img/signease/lh-practice.png" width="390" height="844" loading="lazy" alt="Practice with camera feedback"></div></div></div>
-    <div class="spanel" role="tabpanel" id="s4" aria-labelledby="st4" hidden><div class="sview"><div class="t txt"><h3>School subjects, for Deaf learners</h3><p>Four short setup steps pick the right syllabus. Then every unit opens with ISL video, captions underneath.</p><ul><li>Tap a highlighted word to see its sign</li><li>Answer quizzes by signing or typing</li></ul><div class="meta"><span>Deaf students</span><span>5 of 6</span></div></div><div class="t pic phones"><img class="shot phone" src="img/signease/ld-units.png" width="390" height="844" loading="lazy" alt="English units taught in ISL"><img class="shot phone" src="img/signease/ld-lesson.png" width="390" height="844" loading="lazy" alt="Lesson with ISL interpreter video and captions"><img class="shot phone" src="img/signease/ld-quiz.png" width="390" height="844" loading="lazy" alt="Quiz: which word is a noun?"></div></div></div>
-    <div class="spanel" role="tabpanel" id="s5" aria-labelledby="st5" hidden><div class="sview"><div class="t txt"><h3>When it goes wrong</h3><p>Permissions get refused, networks drop and learners pick the wrong answer. Each state keeps the person moving.</p><ul><li>Downloaded lessons keep working offline</li><li>On a weak connection, video pauses and captions keep going</li></ul><div class="meta"><span>Everyone</span><span>6 of 6</span></div></div><div class="t pic phones"><img class="shot phone" src="img/signease/ec-offline.png" width="390" height="844" loading="lazy" alt="Offline: downloaded lessons still work"><img class="shot phone" src="img/signease/ec-weak.png" width="390" height="844" loading="lazy" alt="Weak connection: captions keep going"><img class="shot phone" src="img/signease/ec-wrong.png" width="390" height="844" loading="lazy" alt="Wrong answer with one line on why"></div></div></div>
-  </section>
-
-  <section class="sec" id="decisions">
-    <div class="sh"><h2>Which design calls shaped the app?</h2><p>I built two-way translation and the learning paths first. Plugins and QR study books stay as concepts until the app is tested.</p></div>
-    <div class="dec">
-      <div class="dlist" role="tablist" aria-label="Decisions">
-        <button role="tab" aria-selected="true" aria-controls="d1" id="dt1"><b>A</b><span>Two separate learning paths</span></button>
-        <button role="tab" aria-selected="false" aria-controls="d2" id="dt2" tabindex="-1"><b>B</b><span>Plan for the app reading a sign wrong</span></button>
-        <button role="tab" aria-selected="false" aria-controls="d3" id="dt3" tabindex="-1"><b>C</b><span>Same five tabs for both roles</span></button>
-        <button role="tab" aria-selected="false" aria-controls="d4" id="dt4" tabindex="-1"><b>D</b><span>SOS needs a hold, not a tap</span></button>
-      </div>
-      <div>
-        <div class="t dview" role="tabpanel" id="d1" aria-labelledby="dt1">
-          <div class="duo ph"><figure><span class="k">Hearing learner</span><img class="shot phone" src="img/signease/lh-dashboard.png" width="390" height="844" loading="lazy" alt="Learn ISL dashboard for a hearing learner"></figure><figure><span class="k">Deaf learner</span><img class="shot phone" src="img/signease/ld-home.png" width="390" height="844" loading="lazy" alt="Learn home for a Deaf learner with school subjects in ISL"></figure></div>
-          <dl><div><dt>Fixes</dt><dd><span class="when">Learning</span>One course can't serve both a parent learning ISL and a student learning in it</dd></div><div><dt>The design</dt><dd class="c">Hearing people learn ISL as a new language. Deaf learners study school subjects taught in ISL.</dd></div><div><dt>Why</dt><dd>The goals differ, so the sequences differ. Both paths reuse the same components.</dd></div></dl>
-        </div>
-        <div class="t dview" role="tabpanel" id="d2" aria-labelledby="dt2" hidden>
-          <div class="duo ph"><figure><span class="k">The ideal</span><img class="shot phone" src="img/signease/tr-sign.png" width="390" height="844" loading="lazy" alt="Sign to Text with hand detected at 96%"></figure><figure><span class="k">Designed for</span><img class="shot phone" src="img/signease/ec-unsure.png" width="390" height="844" loading="lazy" alt="Not sure at 54%: Did you mean Thank you? with a second match"></figure></div>
-          <dl><div><dt>Fixes</dt><dd><span class="when">Recognition</span>An app that pretends it reads every sign correctly</dd></div><div><dt>The design</dt><dd class="c">It shows how sure it is, gives a best guess and a second match, and asks when unsure.</dd></div><div><dt>Why</dt><dd>There is no ISL dataset to train a real model, so I designed the behaviour and states rather than the model.</dd></div></dl>
-        </div>
-        <div class="t dview" role="tabpanel" id="d3" aria-labelledby="dt3" hidden>
-          <div class="duo ph"><figure><span class="k">Deaf user</span><img class="shot phone" src="img/signease/home-deaf.png" width="390" height="844" loading="lazy" alt="Home for a Deaf user"></figure><figure><span class="k">Hearing user</span><img class="shot phone" src="img/signease/home-hearing.png" width="390" height="844" loading="lazy" alt="Home for a hearing user"></figure></div>
-          <dl><div><dt>Fixes</dt><dd><span class="when">Shared phone</span>Separate apps or layouts per role</dd></div><div><dt>The design</dt><dd class="c">The role is set at onboarding. Both roles get the same five tabs, with different content.</dd></div><div><dt>Why</dt><dd>A family sharing one phone never has to relearn where things are.</dd></div></dl>
-        </div>
-        <div class="t dview" role="tabpanel" id="d4" aria-labelledby="dt4" hidden>
-          <div class="duo ph"><figure><span class="k">SOS</span><img class="shot phone" src="img/signease/sos.png" width="390" height="844" loading="lazy" alt="Emergency SOS: hold 3 seconds"></figure><figure><span class="k">Quick phrases</span><img class="shot phone" src="img/signease/sos-phrases.png" width="390" height="844" loading="lazy" alt="Emergency quick phrases"></figure></div>
-          <dl><div><dt>Fixes</dt><dd><span class="when">Emergencies</span>Help depends on gestures, notes or whoever is nearby</dd></div><div><dt>The design</dt><dd class="c">Hold for 3 seconds to alert contacts with live location. Ready phrases speak and sign for the user.</dd></div><div><dt>Why</dt><dd>A tap is faster, but phones get pressed in pockets. A hold is still one action and can't fire by accident.</dd></div></dl>
-        </div>
-      </div>
-    </div>
-    <div class="minis">
-      <div class="t"><h3>Sign first, text second</h3><p>Every answer leads with sign video, with text and captions as support.</p></div>
-      <div class="t"><h3>One shape for two roles</h3><p>The same five tabs, different content.</p></div>
-      <div class="t"><h3>Light enough for a low-end phone</h3><p>Short clips, offline lessons, system fonts, 44pt tap targets.</p></div>
-      <div class="t"><h3>Help one tap away</h3><p>Emergency help and quick translate stay on Home.</p></div>
-    </div>
-  </section>
-
   <section class="sec" id="problem">
-    <div class="sh"><h2>Why does Signease exist?</h2><p>My elder sister is Deaf. I watched her struggle to order food, explain symptoms to a doctor, even join a family conversation. A pen, a phone and a lot of patience stood in for a shared language.</p></div>
+    <div class="sh"><p class="lab">Problem</p><h2>Deaf people in India couldn’t talk, learn or get help in their own language.</h2><p>Indian Sign Language (ISL) is a first language for millions, but most teachers, doctors and employers don’t sign, and existing apps teach American or British Sign Language, often in one direction only.</p><p>My elder sister is Deaf. I watched her struggle to order food, explain symptoms to a doctor and join family conversations, with a pen, a phone and a lot of patience standing in for a shared language.</p></div>
     <div class="minis" style="margin-top:0">
       <div class="t"><span class="n">5M</span><h3>Census 2011</h3><p>Deaf people counted in India.</p></div>
       <div class="t"><span class="n">18M</span><h3>National Association of the Deaf</h3><p>Their estimate.</p></div>
@@ -119,14 +65,20 @@
       <li class="t"><span class="tag">Information</span><h3>Forms and websites are hard</h3><p>ISL and written grammar differ, so reading is harder than it looks.</p></li>
       <li class="t"><span class="tag">Education</span><h3>Teachers can't sign</h3><p>Most teachers cannot sign, and there are no ISL study materials.</p></li>
     </ol>
-    <div class="approach">
-      <div class="t"><p class="lab">The question I worked on</p><p style="margin-top:10px">How might Deaf people communicate and learn in ISL, and hearing people meet them halfway, so language stops being a barrier at school, at work and in emergencies?</p></div>
-      <div class="t"><p class="lab">What I set out to build</p><p class="big" style="margin-top:10px">More than an assistant: tools that treat ISL as a real language and also raise awareness among hearing people.</p></div>
+    <div class="approach one"><div class="t"><p class="lab">The question I worked on</p><p style="margin-top:10px">How might Deaf people communicate and learn in ISL, and hearing people meet them halfway, so language stops being a barrier at school, at work and in emergencies?</p></div></div>
+  </section>
+
+  <section class="sec" id="solution">
+    <div class="sh"><p class="lab">Solution</p><h2>An ISL-first app that translates both ways and teaches each side.</h2><p>One app for Deaf people, their families and teachers, and anyone who wants to talk with them. It translates between text, voice and ISL in both directions, voices signs during calls, has a learning path for each role and keeps SOS on Home.</p></div>
+    <div class="minis sol" style="grid-template-columns:repeat(3,minmax(0,1fr));margin-top:0">
+      <div class="t"><span class="n">01</span><h3>Two-way translation</h3><p>Text, voice and ISL in both directions, with a signing avatar.</p></div>
+      <div class="t"><span class="n">02</span><h3>Calls where signs are spoken</h3><p>The hearing side hears the signs, with captions for loud or quiet rooms.</p></div>
+      <div class="t"><span class="n">03</span><h3>Two learning paths and SOS</h3><p>ISL for hearing people, school subjects in ISL for Deaf learners, and help on Home.</p></div>
     </div>
   </section>
 
   <section class="sec" id="research">
-    <div class="sh"><h2>What did I learn at two Deaf schools?</h2><p>Three visits: Buldhana, my home town in Maharashtra, and Guwahati in Assam. Then online interviews with working Deaf adults, and talks with parents of Deaf children.</p></div>
+    <div class="sh"><p class="lab">Research</p><h2>I went to two Deaf schools to learn from the people closest to the problem.</h2><p>Three visits to Buldhana, my home town in Maharashtra, and Guwahati in Assam, then online interviews with working Deaf adults and talks with parents. I also read the research on sign language and reading, and looked at the tools Deaf learners can use today.</p></div>
     <div class="minis" style="grid-template-columns:repeat(5,minmax(0,1fr));margin-top:0">
       <div class="t"><span class="n">2</span><h3>Deaf schools</h3><p>Buldhana and Guwahati</p></div>
       <div class="t"><span class="n">30</span><h3>Students in activities</h3><p>Classes 5 to 10, Guwahati</p></div>
@@ -202,7 +154,7 @@
   </section>
 
   <section class="sec" id="findings">
-    <div class="sh"><h2>What did the research add up to?</h2><p>I put every quote and observation on a note and moved the notes until six themes held. Tap a finding to see what it changed in the app.</p></div>
+    <div class="sh"><p class="lab">Findings</p><h2>Six themes came out of the research.</h2><p>I put every quote and observation on a note and moved the notes until six themes held. Tap a finding to see what it changed in the app.</p></div>
     <div class="tree six" style="margin-top:0">
       <div class="t"><h3>Language is the wall</h3><ul><li><i class="src" style="background:#3346d3"></i>"We don't understand language subjects"</li><li><i class="src" style="background:#3346d3"></i>"I love Maths"</li><li><i class="src" style="background:#1f8a52"></i>Signs fast, writes slow</li><li><i class="src" style="background:#1f8a52"></i>Marks fall only in languages</li></ul></div>
       <div class="t"><h3>Teachers can't sign</h3><ul><li><i class="src" style="background:#3346d3"></i>"Our sir doesn't know ISL"</li><li><i class="src" style="background:#1f8a52"></i>Teacher learnt signs from students</li><li><i class="src" style="background:#1f8a52"></i>Lessons happen on the board</li><li><i class="src" style="background:#8a5a12"></i>No ISL in teacher training</li></ul></div>
@@ -223,7 +175,7 @@
   </section>
 
   <section class="sec" id="people">
-    <div class="sh"><h2>Who is it for?</h2><p>Deaf learners at the centre, then everyone they need to talk to. The closer to the centre, the more the design depends on them.</p></div>
+    <div class="sh"><p class="lab">People</p><h2>Deaf learners at the centre, and everyone they need to talk to around them.</h2><p>The closer someone is to the centre, the more the design depends on them.</p></div>
     <div class="figs one"><figure class="t"><img class="shot" src="img/signease/stakeholders.png" width="978" height="562" loading="lazy" alt="Stakeholder map with Deaf learners at the centre, then family, teachers and peers, then schools, hospitals, NGOs, then employers, interpreters and publishers"></figure></div>
     <div class="minis">
       <div class="t"><h3>Prajwal, 14</h3><p>Student in Buldhana. Loves Maths and wants to be an engineer, but his teacher can't sign. Wants to learn in his own language.</p></div>
@@ -242,7 +194,7 @@
   </section>
 
   <section class="sec" id="structure">
-    <div class="sh"><h2>How is the app put together?</h2><p>48 screens in 12 modules, inside one five-tab app. Both roles share the tabs; some modules belong to one role only.</p></div>
+    <div class="sh"><p class="lab">Structure</p><h2>48 screens in 12 modules, inside one five-tab app.</h2><p>Both roles use the same five tabs. Some modules belong to one role only.</p></div>
     <div class="figs">
       <figure class="t" style="grid-row:span 2"><button class="zoom" data-full="img/signease/ia-tree.png"><img class="shot" src="img/signease/ia-tree.png" width="1024" height="938" loading="lazy" alt="App architecture: 48 screens in 12 modules, shared by both roles unless noted"></button><figcaption><b>App architecture</b>Lighter modules belong to one role only.</figcaption></figure>
       <figure class="t"><button class="zoom" data-full="img/signease/flow-1.png"><img class="shot" src="img/signease/flow-1.png" width="932" height="247" loading="lazy" alt="Flow 1: getting in"></button><figcaption><b>Flow 1</b>Getting in</figcaption><button class="zoom" data-full="img/signease/flow-2.png" style="margin-top:18px"><img class="shot" src="img/signease/flow-2.png" width="932" height="325" loading="lazy" alt="Flow 2: say something to a hearing person"></button><figcaption><b>Flow 2</b>Say something to a hearing person</figcaption></figure>
@@ -250,16 +202,66 @@
     </div>
   </section>
 
-  <section class="sec" id="iteration">
-    <div class="sh"><h2>How did the look change?</h2><p>I redesigned Home twice before anyone used it. Drag to compare the first draft with the final one.</p></div>
-    <div class="ba ph">
-      <div class="frame">
-        <img src="img/signease/v1-home.png" width="552" height="1155" loading="lazy" alt="Draft 1 home on solid purple">
-        <img class="after" src="img/signease/home-deaf.png" width="390" height="844" loading="lazy" alt="Final home on native iOS">
-        <span class="handle"></span>
-        <input type="range" min="0" max="100" value="50" aria-label="Compare draft 1 with the final home">
+  <section class="sec" id="decisions">
+    <div class="sh"><p class="lab">Decisions</p><h2>Sign first, two learning paths, and honest when it can’t read a sign.</h2><p>I built two-way translation and the learning paths first. Plugins and QR study books stay as concepts until the app is tested. Pick a call to see what it fixes.</p></div>
+    <div class="dec">
+      <div class="dlist" role="tablist" aria-label="Decisions">
+        <button role="tab" aria-selected="true" aria-controls="d1" id="dt1"><b>A</b><span>Two separate learning paths</span></button>
+        <button role="tab" aria-selected="false" aria-controls="d2" id="dt2" tabindex="-1"><b>B</b><span>Plan for the app reading a sign wrong</span></button>
+        <button role="tab" aria-selected="false" aria-controls="d3" id="dt3" tabindex="-1"><b>C</b><span>Same five tabs for both roles</span></button>
+        <button role="tab" aria-selected="false" aria-controls="d4" id="dt4" tabindex="-1"><b>D</b><span>SOS needs a hold, not a tap</span></button>
       </div>
-      <span class="l a">Draft 1</span><span class="l b">Final</span>
+      <div>
+        <div class="t dview" role="tabpanel" id="d1" aria-labelledby="dt1">
+          <div class="duo ph"><figure><span class="k">Hearing learner</span><img class="shot phone" src="img/signease/lh-dashboard.png" width="390" height="844" loading="lazy" alt="Learn ISL dashboard for a hearing learner"></figure><figure><span class="k">Deaf learner</span><img class="shot phone" src="img/signease/ld-home.png" width="390" height="844" loading="lazy" alt="Learn home for a Deaf learner with school subjects in ISL"></figure></div>
+          <dl><div><dt>Fixes</dt><dd><span class="when">Learning</span>One course can't serve both a parent learning ISL and a student learning in it</dd></div><div><dt>The design</dt><dd class="c">Hearing people learn ISL as a new language. Deaf learners study school subjects taught in ISL.</dd></div><div><dt>Why</dt><dd>The goals differ, so the sequences differ. Both paths reuse the same components.</dd></div></dl>
+        </div>
+        <div class="t dview" role="tabpanel" id="d2" aria-labelledby="dt2" hidden>
+          <div class="duo ph"><figure><span class="k">The ideal</span><img class="shot phone" src="img/signease/tr-sign.png" width="390" height="844" loading="lazy" alt="Sign to Text with hand detected at 96%"></figure><figure><span class="k">Designed for</span><img class="shot phone" src="img/signease/ec-unsure.png" width="390" height="844" loading="lazy" alt="Not sure at 54%: Did you mean Thank you? with a second match"></figure></div>
+          <dl><div><dt>Fixes</dt><dd><span class="when">Recognition</span>An app that pretends it reads every sign correctly</dd></div><div><dt>The design</dt><dd class="c">It shows how sure it is, gives a best guess and a second match, and asks when unsure.</dd></div><div><dt>Why</dt><dd>There is no ISL dataset to train a real model, so I designed the behaviour and states rather than the model.</dd></div></dl>
+        </div>
+        <div class="t dview" role="tabpanel" id="d3" aria-labelledby="dt3" hidden>
+          <div class="duo ph"><figure><span class="k">Deaf user</span><img class="shot phone" src="img/signease/home-deaf.png" width="390" height="844" loading="lazy" alt="Home for a Deaf user"></figure><figure><span class="k">Hearing user</span><img class="shot phone" src="img/signease/home-hearing.png" width="390" height="844" loading="lazy" alt="Home for a hearing user"></figure></div>
+          <dl><div><dt>Fixes</dt><dd><span class="when">Shared phone</span>Separate apps or layouts per role</dd></div><div><dt>The design</dt><dd class="c">The role is set at onboarding. Both roles get the same five tabs, with different content.</dd></div><div><dt>Why</dt><dd>A family sharing one phone never has to relearn where things are.</dd></div></dl>
+        </div>
+        <div class="t dview" role="tabpanel" id="d4" aria-labelledby="dt4" hidden>
+          <div class="duo ph"><figure><span class="k">SOS</span><img class="shot phone" src="img/signease/sos.png" width="390" height="844" loading="lazy" alt="Emergency SOS: hold 3 seconds"></figure><figure><span class="k">Quick phrases</span><img class="shot phone" src="img/signease/sos-phrases.png" width="390" height="844" loading="lazy" alt="Emergency quick phrases"></figure></div>
+          <dl><div><dt>Fixes</dt><dd><span class="when">Emergencies</span>Help depends on gestures, notes or whoever is nearby</dd></div><div><dt>The design</dt><dd class="c">Hold for 3 seconds to alert contacts with live location. Ready phrases speak and sign for the user.</dd></div><div><dt>Why</dt><dd>A tap is faster, but phones get pressed in pockets. A hold is still one action and can't fire by accident.</dd></div></dl>
+        </div>
+      </div>
+    </div>
+    <div class="minis">
+      <div class="t"><h3>Sign first, text second</h3><p>Every answer leads with sign video, with text and captions as support.</p></div>
+      <div class="t"><h3>One shape for two roles</h3><p>The same five tabs, different content.</p></div>
+      <div class="t"><h3>Light enough for a low-end phone</h3><p>Short clips, offline lessons, system fonts, 44pt tap targets.</p></div>
+      <div class="t"><h3>Help one tap away</h3><p>Emergency help and quick translate stay on Home.</p></div>
+    </div>
+  </section>
+
+  <section class="sec" id="flow">
+    <div class="sh"><p class="lab">The app</p><h2>What someone can do with Signease, part by part.</h2><p>Every screen follows Ananya, a Deaf learner, and the hearing people she talks to.</p></div>
+    <div class="stepper n6" role="tablist" aria-label="The app">
+      <button role="tab" aria-selected="true" id="st0" aria-controls="s0"><i>Start</i><span>Onboarding</span></button>
+      <button role="tab" aria-selected="false" id="st1" aria-controls="s1" tabindex="-1"><i>Talk</i><span>Translate</span></button>
+      <button role="tab" aria-selected="false" id="st2" aria-controls="s2" tabindex="-1"><i>Talk</i><span>Calls</span></button>
+      <button role="tab" aria-selected="false" id="st3" aria-controls="s3" tabindex="-1"><i>Learn</i><span>ISL for hearing people</span></button>
+      <button role="tab" aria-selected="false" id="st4" aria-controls="s4" tabindex="-1"><i>Learn</i><span>School subjects in ISL</span></button>
+      <button role="tab" aria-selected="false" id="st5" aria-controls="s5" tabindex="-1"><i>Edge cases</i><span>When it goes wrong</span></button>
+    </div>
+    <div class="spanel" role="tabpanel" id="s0" aria-labelledby="st0"><div class="sview"><div class="t txt"><h3>Onboarding</h3><p>Set the role first and everything else follows. Six short steps, one question each.</p><ul><li>The role decides navigation, vocabulary and learning path</li><li>Camera and mic are asked for with a reason</li></ul><div class="meta"><span>Everyone</span><span>1 of 6</span></div></div><div class="t pic phones"><img class="shot phone" src="img/signease/ob-role.png" width="390" height="844" loading="lazy" alt="Who are you? Deaf, hearing, or teacher"><img class="shot phone" src="img/signease/ob-language.png" width="390" height="844" loading="lazy" alt="App language and ISL regional style"><img class="shot phone" src="img/signease/ob-avatar.png" width="390" height="844" loading="lazy" alt="Pick who signs back to you"></div></div></div>
+    <div class="spanel" role="tabpanel" id="s1" aria-labelledby="st1" hidden><div class="sview"><div class="t txt"><h3>Translate</h3><p>Four ways to say it, one place to look: typing, voice, camera and scan.</p><ul><li>Speed and replay sit on the signing avatar</li><li>The camera feed is a card, not a takeover</li></ul><div class="meta"><span>Deaf and hearing</span><span>2 of 6</span></div></div><div class="t pic phones"><img class="shot phone" src="img/signease/tr-result.png" width="390" height="844" loading="lazy" alt="Text to Sign result with the avatar signing"><img class="shot phone" src="img/signease/tr-voice.png" width="390" height="844" loading="lazy" alt="Voice to Sign, listening"><img class="shot phone" src="img/signease/tr-sign.png" width="390" height="844" loading="lazy" alt="Sign to Text with the camera"></div></div></div>
+    <div class="spanel" role="tabpanel" id="s2" aria-labelledby="st2" hidden><div class="sview"><div class="t txt"><h3>Calls, both ways</h3><p>A Deaf user signs and the hearing side hears it. My first build only had the Deaf half of a call; these screens are the other half.</p><ul><li>Before answering, you see who is calling and that their signs will be spoken</li><li>Captions instead of sound, for quiet rooms and loud ones</li></ul><div class="meta"><span>Hearing user</span><span>3 of 6</span></div></div><div class="t pic phones"><img class="shot phone" src="img/signease/call-incoming.png" width="390" height="844" loading="lazy" alt="Incoming video call from Ananya"><img class="shot phone" src="img/signease/call-voice.png" width="390" height="844" loading="lazy" alt="In call, signs spoken aloud"><img class="shot phone" src="img/signease/call-transcript.png" width="390" height="844" loading="lazy" alt="Call transcript with signed turns marked"></div></div></div>
+    <div class="spanel" role="tabpanel" id="s3" aria-labelledby="st3" hidden><div class="sview"><div class="t txt"><h3>Learn ISL, for hearing people</h3><p>A few signs a day, with camera feedback while you practise.</p><ul><li>A daily goal and a lesson timeline, not a maze</li><li>Feedback on hand shape, position and movement</li></ul><div class="meta"><span>Family and friends</span><span>4 of 6</span></div></div><div class="t pic phones"><img class="shot phone" src="img/signease/lh-path.png" width="390" height="844" loading="lazy" alt="Greetings course path"><img class="shot phone" src="img/signease/lh-lesson.png" width="390" height="844" loading="lazy" alt="Namaste lesson with loop and slow speed"><img class="shot phone" src="img/signease/lh-practice.png" width="390" height="844" loading="lazy" alt="Practice with camera feedback"></div></div></div>
+    <div class="spanel" role="tabpanel" id="s4" aria-labelledby="st4" hidden><div class="sview"><div class="t txt"><h3>School subjects, for Deaf learners</h3><p>Four short setup steps pick the right syllabus. Then every unit opens with ISL video, captions underneath.</p><ul><li>Tap a highlighted word to see its sign</li><li>Answer quizzes by signing or typing</li></ul><div class="meta"><span>Deaf students</span><span>5 of 6</span></div></div><div class="t pic phones"><img class="shot phone" src="img/signease/ld-units.png" width="390" height="844" loading="lazy" alt="English units taught in ISL"><img class="shot phone" src="img/signease/ld-lesson.png" width="390" height="844" loading="lazy" alt="Lesson with ISL interpreter video and captions"><img class="shot phone" src="img/signease/ld-quiz.png" width="390" height="844" loading="lazy" alt="Quiz: which word is a noun?"></div></div></div>
+    <div class="spanel" role="tabpanel" id="s5" aria-labelledby="st5" hidden><div class="sview"><div class="t txt"><h3>When it goes wrong</h3><p>Permissions get refused, networks drop and learners pick the wrong answer. Each state keeps the person moving.</p><ul><li>Downloaded lessons keep working offline</li><li>On a weak connection, video pauses and captions keep going</li></ul><div class="meta"><span>Everyone</span><span>6 of 6</span></div></div><div class="t pic phones"><img class="shot phone" src="img/signease/ec-offline.png" width="390" height="844" loading="lazy" alt="Offline: downloaded lessons still work"><img class="shot phone" src="img/signease/ec-weak.png" width="390" height="844" loading="lazy" alt="Weak connection: captions keep going"><img class="shot phone" src="img/signease/ec-wrong.png" width="390" height="844" loading="lazy" alt="Wrong answer with one line on why"></div></div></div>
+  </section>
+
+  <section class="sec" id="iteration">
+    <div class="sh"><p class="lab">Iterations</p><h2>Home moved from a purple wash to native iOS.</h2><p>I redesigned it twice before anyone used it, then checked it against Apple’s guidelines.</p></div>
+    <div class="iter ph">
+      <figure class="t"><span class="k">Before · Draft 2, light glass</span><button class="zoom" data-full="img/signease/v2-home.png"><img class="shot phone" src="img/signease/v2-home.png" loading="lazy" alt="Draft 2 home in light glass with gradients"></button><ul><li>Gradients, glow and blur on every card</li><li>Titles, chips and buttons all in purple</li><li>Body text smaller than iOS uses for reading</li></ul></figure>
+      <div class="iter-arrow" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="19" fill="#fff" stroke="currentColor" stroke-opacity=".15"/><path d="M13 20h14M21 14l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <figure class="t"><span class="k">After · Final</span><button class="zoom" data-full="img/signease/home-deaf.png"><img class="shot phone" src="img/signease/home-deaf.png" loading="lazy" alt="Final home on native iOS"></button><ul><li>Solid white cards on #F4F3F7, no blur or glow</li><li>Purple kept for actions only</li><li>The iOS text sizes, from 34 down to 13</li></ul></figure>
     </div>
     <div class="vgrid" style="grid-template-columns:repeat(3,minmax(0,1fr))">
       <div class="t"><span>Draft 1</span><h3>Solid purple</h3><p>Heavy and tiring. Cards and text lost contrast against purple.</p></div>
@@ -301,7 +303,7 @@
   </section>
 
   <section class="sec" id="outcome">
-    <div class="sh"><h2>What would prove it works?</h2><p>There is no trained ISL model, so sign-to-text is designed, not built. Nothing has been usability tested yet, and I make no educational or literacy claims.</p></div>
+    <div class="sh"><p class="lab">Next</p><h2>Clickable now, tested next.</h2><p>There is no trained ISL model, so sign-to-text is designed, not built. Nothing has been usability tested yet, and I make no educational or literacy claims.</p></div>
     <div class="t measure">
       <table>
         <thead><tr><th>Planned task</th><th>With</th><th>Passes when</th></tr></thead>
@@ -314,19 +316,7 @@
       </table>
     </div>
     <div class="ogrid">
-      <div class="t ask"><p class="lab">Then</p><p>Put Translate in front of five Deaf students and time it, rather than ask about it.</p></div>
-      <div class="t ask"><p class="lab">Then</p><p>Prototype the grammar lesson on paper. No existing tool has tried it.</p></div>
-      <div class="t ask"><p class="lab">Then</p><p>Take the sign vocabulary to ISLRTC for review before treating any of it as correct.</p></div>
-      <div class="t notes">
-        <p class="lab">Notes for next time</p>
-        <ul>
-          <li><b>Lead with sign.</b> Written language is a second language, so captions support rather than lead.</li>
-          <li><b>Be honest when unsure.</b> Without a trained model, the honest guess is the real product.</li>
-          <li><b>Test before polishing.</b> I'd test Translate with Deaf students before redesigning the look twice.</li>
-          <li><b>Keep one layout for both roles.</b> A shared phone needs a shape both people already know.</li>
-        </ul>
-      </div>
-      <div class="t cta"><p class="end">Not translating for Deaf people, but letting them communicate, understand and be understood in their own language.</p><p>The Behance version has the personas, empathy maps, every flow and all 48 screens.</p><a href="https://behance.net/siddhesha_pawade" target="_blank" rel="noopener">View on Behance ↗</a></div>
+      <div class="t cta"><p class="end">Want the full story?</p><p>The Behance version has the personas, empathy maps, every flow and all 48 screens.</p><a href="https://behance.net/siddhesha_pawade" target="_blank" rel="noopener">View on Behance ↗</a></div>
     </div>
   </section>
 </main>
