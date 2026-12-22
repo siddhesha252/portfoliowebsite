@@ -459,3 +459,34 @@ button.zoom:focus-visible,.xc button:focus-visible,.xc input:focus-visible{outli
 .b-stat.w b{font-size:clamp(22px,1.8vw,28px);hyphens:none}
 .b-stat.long b{font-size:clamp(20px,1.6vw,24px);overflow-wrap:anywhere}
 .b-stat.long b{font-size:clamp(15px,1.25vw,19px);overflow-wrap:normal;word-break:normal;line-height:1.2}
+
+/* research: annotated trade idea */
+.idea-map{grid-column:1/-1;position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,360px) minmax(0,1fr);gap:56px;align-items:stretch;margin:0;padding:28px 32px 32px}
+.idea-map .im-lab{grid-column:1/-1;margin-bottom:-28px}
+.im-notes{display:flex;flex-direction:column;justify-content:space-around;gap:18px;position:relative;z-index:1}
+.im-notes.left{text-align:right}
+.im-note h4{font-size:15px;font-weight:700;color:var(--blue);margin-bottom:4px}
+.im-note p{font-size:14px;line-height:1.5;color:var(--muted)}
+.im-card{position:relative;z-index:1;background:var(--night);color:#eef0fb;border-radius:20px;padding:22px 24px 12px;align-self:center}
+.im-top{display:flex;align-items:center;gap:12px;padding-bottom:12px}
+.im-top b{font-size:24px;letter-spacing:-.02em}
+.im-buy{font-size:12px;font-weight:800;letter-spacing:.04em;padding:4px 10px;border-radius:6px;background:#2fbf71;color:#06210f}
+.im-card dl > div{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-top:1px solid rgba(255,255,255,.1)}
+.im-card dt{font-size:14px;color:#a9afcf}
+.im-card dd{font-size:15px;font-weight:700;font-variant-numeric:tabular-nums}
+.im-card dd.good{color:#5fe0a0}
+.im-card dd.bad{color:#ff8a7a}
+.im-lines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.im-lines path{fill:none;stroke:var(--blue);stroke-width:1.3;opacity:.7}
+.im-lines circle{fill:var(--blue)}
+.rgrid .idea-map ~ .flips{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:1100px){
+  .idea-map{grid-template-columns:minmax(0,1fr);gap:22px;padding:22px}
+  .idea-map .im-lab{margin-bottom:0}
+  .im-card{order:-1;justify-self:center;width:100%;max-width:420px}
+  .im-notes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 22px}
+  .im-notes.left{text-align:left}
+  .im-lines{display:none}
+  .rgrid .idea-map ~ .flips{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:560px){ .im-notes,.rgrid .idea-map ~ .flips{grid-template-columns:minmax(0,1fr)} }

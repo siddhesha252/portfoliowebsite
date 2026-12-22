@@ -30,3 +30,23 @@
     links.forEach(function(a){var t=document.querySelector(a.getAttribute('href'));if(t)spy.observe(t);});}
   if(bar&&main)addEventListener('scroll',function(){var t=main.getBoundingClientRect(),p=Math.min(1,Math.max(0,-t.top/(t.height-innerHeight)));bar.style.width=(p*100)+'%';},{passive:true});
 })();
+
+// annotated trade idea: a pointer from each note to its row on the card
+(function(){
+  var map=document.querySelector('.idea-map'); if(!map) return;
+  function draw(){
+    var svg=map.querySelector('.im-lines'); svg.innerHTML='';
+    if(getComputedStyle(svg).display==='none') return;
+    var box=map.getBoundingClientRect(), card=map.querySelector('.im-card').getBoundingClientRect(), out='';
+    map.querySelectorAll('.im-note').forEach(function(n){
+      var row=map.querySelector('.im-card [data-row="'+n.dataset.row+'"]').getBoundingClientRect();
+      var h=n.querySelector('h4').getBoundingClientRect(), left=n.parentNode.classList.contains('left');
+      var y1=h.top+h.height/2-box.top, y2=row.top+row.height/2-box.top;
+      var x1=(left?h.right+12:h.left-12)-box.left, x2=(left?card.left:card.right)-box.left;
+      var bend=left?x2-22:x2+22;
+      out+='<path d="M'+x1+' '+y1+' H'+bend+' L'+x2+' '+y2+'"/><circle cx="'+x2+'" cy="'+y2+'" r="4"/>';
+    });
+    svg.innerHTML=out;
+  }
+  draw(); addEventListener('resize',draw); if(document.fonts) document.fonts.ready.then(draw);
+})();
