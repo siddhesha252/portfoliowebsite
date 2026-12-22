@@ -52,6 +52,18 @@
     .wk-text{display:block;padding-top:16px}
     .wk-body{font-size:15px}
   }
+  /* stacking: words and picture hold their place, the next picture slides over the last */
+  .wk-head{padding:28px 80px 0}
+  @media (min-width:1024px){
+    .wk-col{--t:max(92px,calc((100vh - var(--ch,505px))/2))}
+    .wk-head .wk-sub{margin-top:12px}
+    .wk-left{top:var(--t);height:var(--ch,505px);justify-content:center}
+    .wk-list{gap:38vh}
+    .wk-card{position:sticky;top:var(--t)}
+    .wk-card+.wk-card .wk-cover{box-shadow:0 -14px 44px -26px rgba(21,26,51,.3);transition:box-shadow .3s}
+    .wk-card.set .wk-cover{box-shadow:none}
+  }
+  @media (max-width:1023px){ .wk-head{padding:20px var(--gut) 0} .wk-col{padding-top:0} }
 </style>
 </head>
 <body>
@@ -63,10 +75,11 @@
   <nav><a href="./">Home</a><a class="on" href="work.html">Work</a><a href="./#about">About</a><a href="playground.html">Playground</a><a href="resume_siddhesha.pdf" download>Resume</a></nav>
 </header>
 
+<div class="wk-head"><h1>Work</h1><p class="wk-sub">I look for the human side of every system.</p></div>
 <main class="wk-col">
   <div>
     <div class="wk-left">
-      <div><h1>Work</h1><p class="wk-sub">I look for the human side of every system.</p></div>
+      
       <div class="wk-now">
         <p class="wk-label">Designed for</p>
         <p class="wk-name">a trading team</p>
@@ -122,26 +135,23 @@
 <div class="cursor" aria-hidden="true"><svg viewBox="0 0 22 24"><path d="M2 1.5l17.5 9.2-7.6 1.9-3.6 7.4z" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg><span class="tag">You</span></div>
 <script src="site.js"></script>
 <script>
-  // the left side follows whichever project is in the middle of the screen
-  (function(){
-    var box=document.querySelector('.wk-now'), name=box.querySelector('.wk-name'), about=box.querySelector('.wk-about');
-    var still=matchMedia('(prefers-reduced-motion:reduce)').matches, now=document.querySelector('.wk-card');
-    function show(c){
-      if(c===now) return; now=c;
-      name.textContent=c.dataset.who;
-      about.querySelector('h2').textContent=c.querySelector('h2').textContent;
-      about.querySelector('.wk-body').textContent=c.querySelector('.wk-body').textContent;
-      about.querySelector('.wk-go').href=c.getAttribute('href');
-      if(!still) [name,about].forEach(function(x,i){ x.animate([{opacity:0,transform:'translateY(16px)'},{opacity:1,transform:'none'}],{duration:420,delay:i*50,fill:'backwards',easing:'cubic-bezier(.16,1,.3,1)'}); });
-    }
-    var cards=[].slice.call(document.querySelectorAll('.wk-card'));
-    function pick(){
-      var mid=innerHeight/2, best=null, gap=Infinity;
-      cards.forEach(function(c){ var r=c.getBoundingClientRect(), d=Math.abs(r.top+r.height/2-mid); if(d<gap){ gap=d; best=c; } });
-      show(best);
-    }
-    addEventListener('scroll',pick,{passive:true}); addEventListener('resize',pick);
-  })();
+/* the words on the left follow the picture on top of the stack */
+(function(){
+  var root=document.documentElement, box=document.querySelector('.wk-now'), cards=[].slice.call(document.querySelectorAll('.wk-card')), now=cards[0], raf=0;
+  var still=matchMedia('(prefers-reduced-motion:reduce)').matches, q=function(c){ return box.querySelector(c); };
+  function fill(){ q('.wk-name').textContent=now.dataset.who; q('h2').textContent=now.querySelector('h2').textContent; q('.wk-body').textContent=now.querySelector('.wk-body').textContent; q('.wk-go').href=now.getAttribute('href'); }
+  function pick(){
+    raf=0; if(innerWidth<1024) return;
+    var h=cards[0].offsetHeight; root.style.setProperty('--ch',h+'px');
+    var top=parseFloat(getComputedStyle(cards[0]).top)||104, c=cards[0];
+    cards.forEach(function(x){ if(x.getBoundingClientRect().top<top+h*.5) c=x; x.classList.toggle('set',x.getBoundingClientRect().top<=top+1); });
+    if(c===now) return;
+    now=c; fill();
+    if(!still&&box.animate) box.animate([{opacity:0,transform:'translateY(14px)'},{opacity:1,transform:'none'}],{duration:420,easing:'cubic-bezier(.16,1,.3,1)'});
+  }
+  function ask(){ if(!raf) raf=requestAnimationFrame(pick); }
+  addEventListener('scroll',ask,{passive:true}); addEventListener('resize',ask); pick();
+})();
 </script>
 </body>
 </html>
