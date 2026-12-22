@@ -444,3 +444,14 @@ button.zoom:focus-visible,.xc button:focus-visible,.xc input:focus-visible{outli
 @media (min-width:1101px){ .iter:not(.ph) .shot{max-height:calc(100vh - 460px);object-fit:cover;object-position:top} }
 @media (max-width:1100px){ .iter{grid-template-columns:minmax(0,1fr)} .iter-arrow{transform:rotate(90deg)} .ogrid .cta{flex-direction:column;align-items:flex-start} .ogrid .cta p:not(.end){margin:0} }
 @media (min-width:1101px){ .iter.ph .shot{max-height:calc(100vh - 540px);min-height:240px} .iter:not(.ph) .shot{max-height:calc(100vh - 560px)} .iter figure{gap:10px;padding:20px} .iter li{font-size:14px} }
+.b-title p.credit{font-size:14px;color:#c6cbe4;padding:10px 14px;border-radius:12px;background:rgba(255,255,255,.07);max-width:560px}
+.mypart{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:14px;margin-top:14px}
+.mypart .t{padding:24px}
+.mypart h3{font-size:18px;font-weight:700;margin-top:8px}
+.mypart p:not(.lab){font-size:15px;line-height:1.55;color:var(--muted);margin-top:6px}
+.mypart .solo{border:2px solid var(--blue)}
+.mypart .solo .lab{color:var(--blue)}
+.mypart ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 20px;margin-top:10px}
+.mypart li{font-size:15px;line-height:1.5;padding-left:20px;position:relative}
+.mypart li::before{content:"✓";position:absolute;left:0;color:#1f8a52;font-weight:800}
+@media (max-width:1100px){ .mypart,.mypart ul{grid-template-columns:minmax(0,1fr)} }
