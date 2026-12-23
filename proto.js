@@ -5,6 +5,24 @@
   var $=function(q){return root.querySelector(q)};
   var screen=$('.pscreen'),tap=$('.ptap'),now=$('.pnow'),count=$('.pcount'),bar=$('.pbar i'),list=$('.psteps'),playB=$('[data-play]'),againB=$('[data-again]'),nextB=$('[data-next]'),help=$('.phelp');
   var tabs=[].slice.call(document.querySelectorAll(root.dataset.tabs+' [role=tab]'));
+  var row=tabs[0].parentNode,menu=document.querySelector('.tabs');
+  // after a flow is picked, bring the cards and the whole phone into one frame under the sticky menu.
+  // it follows the cards as it moves, so an image loading further up cannot leave it half way; any scroll by the reader stops it
+  var moving=0;
+  ['wheel','touchstart','keydown'].forEach(function(n){addEventListener(n,function(){moving++},{passive:true})});
+  function frame(){
+    var t=tabs[flow],top=(menu?(parseFloat(getComputedStyle(menu).top)||0)+menu.offsetHeight:0)+10,r=row.getBoundingClientRect(),p=$('.pphone').getBoundingClientRect(),how=calm.matches?'auto':'smooth';
+    if(row.scrollWidth>row.clientWidth)row.scrollTo({left:t.offsetLeft-row.offsetLeft-(row.clientWidth-t.offsetWidth)/2,behavior:how});
+    if(r.top>=top-2&&p.bottom<=innerHeight-4)return;
+    var id=++moving,from=r.top-top,t0=0,put=function(left){window.scrollTo({top:scrollY+row.getBoundingClientRect().top-top-left,behavior:'instant'})};
+    if(calm.matches)return put(0);
+    var end=setTimeout(function(){if(id===moving){moving++;put(0)}},900);
+    requestAnimationFrame(function f(n){
+      if(id!==moving)return clearTimeout(end);
+      t0=t0||n;var q=Math.min(1,(n-t0)/520);put(from*Math.pow(1-q,3));
+      if(q<1)requestAnimationFrame(f);else clearTimeout(end);
+    });
+  }
   var calm=matchMedia('(prefers-reduced-motion: reduce)');
   var flow=0,step=0,cur=null,layer=null,hist=[],playing=false,wanted=!calm.matches,seen=false,ended=false,run=0,busy=false,timer=0;
   var ICON={pause:'<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 1h3.6v12H2zM8.4 1H12v12H8.4z"/></svg>',play:'<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1l10 6-10 6z"/></svg>'};
@@ -36,7 +54,7 @@
     var id=++run;clearTimeout(timer);
     return ready(k).then(function(){
       if(id!==run)return false;
-      var old=layer,d=build(k);cur=k;layer=d;
+      var old=layer,d=build(k);cur=k;layer=d;mark();
       [].slice.call(screen.querySelectorAll('.pscr')).forEach(function(x){if(x!==old)x.remove()});
       screen.insertBefore(d,tap);
       var a=[];
@@ -54,8 +72,8 @@
     });
   }
 
-  function mark(){
-    var f=P.flows[flow],st=f.st[step],off=cur&&cur!==st[0];
+  function mark(now0){
+    var f=P.flows[flow],st=f.st[step],off=!now0&&cur&&cur!==st[0];
     now.textContent=off?title(cur):st[1];
     count.textContent=off?'You are trying the prototype':'Step '+(step+1)+' of '+f.st.length;
     bar.style.transform='scaleX('+(step+1)/f.st.length+')';
@@ -114,7 +132,7 @@
   function start(i,auto){
     flow=i;step=0;hist=[];ended=false;busy=false;playing=!!auto&&seen;
     list.innerHTML='';P.flows[i].st.forEach(function(s,n){var li=document.createElement('li'),b=document.createElement('button');b.type='button';b.innerHTML='<b>'+(n+1)+'</b><span></span>';b.lastChild.textContent=s[1];b.addEventListener('click',function(){jump(n)});li.appendChild(b);list.appendChild(li)});
-    list.scrollTop=0;ui();P.flows[i].st.slice(0,3).forEach(function(s){load(src(s[0]))});
+    list.scrollTop=0;ui();mark(true);P.flows[i].st.slice(0,3).forEach(function(s){load(src(s[0]))});
     return open(P.flows[i].st[0][0],cur?'fade':'none');
   }
   function jump(n){var p=playing;run++;busy=false;ended=false;step=n;hist=P.flows[flow].st.slice(0,n).map(function(s){return s[0]});playing=p;ui();open(P.flows[flow].st[n][0],'fade')}
@@ -122,7 +140,7 @@
   playB.addEventListener('click',function(){playing?pause():play()});
   againB.addEventListener('click',function(){run++;ended=true;play()});
   nextB.addEventListener('click',function(){if(tabs[flow+1]){wanted=true;tabs[flow+1].click()}});
-  tabs.forEach(function(t,i){new MutationObserver(function(){if(t.getAttribute('aria-selected')==='true'&&i!==flow){run++;wanted=wanted||ended||!calm.matches;start(i,wanted)}}).observe(t,{attributes:true,attributeFilter:['aria-selected']})});
+  tabs.forEach(function(t,i){new MutationObserver(function(){if(t.getAttribute('aria-selected')==='true'&&i!==flow){run++;wanted=wanted||ended||!calm.matches;start(i,wanted);frame()}}).observe(t,{attributes:true,attributeFilter:['aria-selected']})});
   start(0,false);
   new IntersectionObserver(function(e){
     seen=e[0].isIntersecting;

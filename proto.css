@@ -1,8 +1,10 @@
 /* Phone prototype: one big phone that plays each flow, and can be tapped */
-.sview.proto{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:clamp(20px,3vw,56px);align-items:center;margin-top:26px}
+/* --h is the phone height: what is left of the window under the two sticky bars and the flow cards,
+   so cards, phone and both info cards are always in one frame */
+.sview.proto{--h:clamp(440px,calc(100vh - 219px),812px);grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:clamp(20px,3vw,56px);align-items:center;margin-top:0}
 .proto .txt,.proto .pside{box-sizing:border-box}
 .proto .txt .meta{margin-top:4px}
-.pphone{--h:clamp(500px,calc(100vh - 164px),812px);position:relative;height:var(--h);aspect-ratio:399/836;flex:none;border-radius:calc(var(--h)*.066);background:#10121b;padding:calc(var(--h)*.0144);box-sizing:border-box;box-shadow:0 0 0 1.5px #3b3f52 inset,0 30px 60px -28px rgba(21,26,51,.45)}
+.pphone{position:relative;height:var(--h);aspect-ratio:399/836;flex:none;border-radius:calc(var(--h)*.066);background:#10121b;padding:calc(var(--h)*.0144);box-sizing:border-box;box-shadow:0 0 0 1.5px #3b3f52 inset,0 30px 60px -28px rgba(21,26,51,.45)}
 .pphone::before,.pphone::after{content:"";position:absolute;width:3px;background:#2a2d3b;border-radius:2px}
 .pphone::before{left:-3px;top:21%;height:7%;box-shadow:0 calc(var(--h)*.088) 0 #2a2d3b}
 .pphone::after{right:-3px;top:25%;height:11%}
@@ -21,8 +23,8 @@
 .pscr button:focus-visible{outline:3px solid #f06b3f;outline-offset:-2px}
 .pscr.hint button{background:rgba(51,70,211,.16);box-shadow:inset 0 0 0 1.5px rgba(51,70,211,.5)}
 .ptap{position:absolute;z-index:8;left:0;top:0;width:calc(var(--u)*44);height:calc(var(--u)*44);margin:calc(var(--u)*-22) 0 0 calc(var(--u)*-22);border-radius:50%;background:rgba(240,107,63,.42);border:2px solid #fff;box-shadow:0 2px 10px rgba(21,26,51,.3);box-sizing:border-box;opacity:0;pointer-events:none}
-.pside{display:flex;flex-direction:column;gap:14px;min-width:0;padding:22px;background:#fff;border:1px solid var(--line);border-radius:26px}
-.pphone{scroll-margin-top:140px}
+.pside{max-height:var(--h);display:flex;flex-direction:column;gap:14px;min-width:0;padding:22px;background:#fff;border:1px solid var(--line);border-radius:26px}
+
 .pnow{font-family:var(--disp);font-size:22px;font-weight:700;line-height:1.25;letter-spacing:-.01em;min-height:1.25em;margin:0}
 .pside .pcount{font-size:13px;font-weight:700;color:var(--muted);margin:0}
 .pbar{height:4px;border-radius:4px;background:var(--line);overflow:hidden}
@@ -32,7 +34,7 @@
 .pbtns button.on{background:var(--blue);border-color:var(--blue);color:#fff}
 .pbtns button:focus-visible,.psteps button:focus-visible{outline:3px solid #f06b3f;outline-offset:2px}
 .pbtns svg{width:14px;height:14px;fill:currentColor}
-.psteps{list-style:none;margin:0;padding:0;overflow-y:auto;max-height:calc(clamp(500px,100vh - 164px,812px) - 290px);scrollbar-width:thin;scrollbar-color:#cfd4f3 transparent}
+.psteps{list-style:none;margin:0;padding:0;overflow-y:auto;flex:0 1 auto;min-height:0;scrollbar-width:thin;scrollbar-color:#cfd4f3 transparent}
 .psteps button{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:24px 1fr;gap:8px;width:100%;padding:8px 6px;border-radius:8px;font-size:14px;line-height:1.4;color:var(--muted)}
 .psteps button b{font-weight:700;font-variant-numeric:tabular-nums}
 .psteps button:hover{color:var(--ink,#151a33)}
@@ -44,13 +46,39 @@
   .proto .pside{grid-column:2;grid-row:1}
   .proto .ptxt{grid-column:2;grid-row:2}
   .psteps{display:none}
-  .pphone{--h:clamp(500px,calc(100vh - 170px),720px)}
+  .sview.proto{--h:clamp(440px,calc(100vh - 219px),720px);row-gap:14px}
+  .proto .pside{max-height:none}
 }
 @media (max-width:760px){
   .sview.proto{grid-template-columns:minmax(0,1fr);gap:18px;justify-items:center}
-  .pphone,.proto .pside,.proto .ptxt{grid-column:1;grid-row:auto}
+  .pphone,.proto .pside,.proto .ptxt{grid-column:1}
+  .pphone{grid-row:1}.proto .pside{grid-row:2}.proto .ptxt{grid-row:3}
   .proto .pside,.proto .ptxt{width:100%}
-  .pphone{--h:min(690px,calc((100vw - 48px)*2.095))}
   .pnow{font-size:20px;min-height:2.5em}
-  .pphone{--h:min(690px,calc((100vw - 48px)*2.095),calc(100svh - 150px))}
+  .sview.proto{--h:clamp(440px,calc(100svh - 212px),min(690px,calc((100vw - 48px)*2.095)))}
+}
+/* flow cards on one slim row */
+.stepper.slim{grid-template-columns:repeat(9,minmax(max-content,1fr));margin-bottom:16px;overflow-x:auto;scrollbar-width:none}
+.stepper.slim::-webkit-scrollbar{display:none}
+.stepper.slim button{padding:7px 11px;gap:1px;border-radius:12px;min-height:51px;justify-content:center;white-space:nowrap}
+.stepper.slim button i{line-height:1.3}
+.stepper.slim button span{font-size:12.5px;line-height:1.35}
+.stepper.slim button:focus-visible{outline:3px solid #f06b3f;outline-offset:-3px}
+/* shorter windows and tablets: tighter text so nothing runs past the phone */
+@media (min-width:1181px) and (max-height:760px){
+  .sview.proto .txt{padding:18px 20px;gap:9px}
+  .sview.proto .txt h3{font-size:19px}
+  .sview.proto .txt p{font-size:14.5px;line-height:1.5}
+  .sview.proto .txt ul li{font-size:14px;line-height:1.45;padding:6px 0 6px 18px}
+  .sview.proto .txt ul li::before{top:12px}
+  .proto .pside{padding:18px 20px;gap:12px}
+}
+@media (min-width:761px) and (max-width:1180px){
+  .sview.proto .txt{padding:16px 18px;gap:8px}
+  .sview.proto .txt h3{font-size:18px;line-height:1.25}
+  .sview.proto .txt p{font-size:14px;line-height:1.45}
+  .sview.proto .txt ul li{font-size:14px;line-height:1.4;padding:6px 0 6px 18px}
+  .sview.proto .txt ul li::before{top:12px}
+  .proto .pside{padding:16px 18px;gap:10px}
+  .pnow{font-size:19px}
 }
