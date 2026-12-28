@@ -1,0 +1,63 @@
+/* Case study hero picture: a device with a few cards from the app lifted out of its screen.
+   Everything is drawn on a 1000 x 1250 picture; --u is one unit of it, so the scene scales as one piece. */
+.xc .b-cover.scene{display:block;position:relative;overflow:visible;container-type:size;background:#dfe3ff}
+.sc-pic{position:absolute;inset:0;overflow:hidden;border-radius:var(--r)}
+.sc-in{--u:calc(max(100cqw,80cqh)/1000);position:absolute;left:50%;top:50%;width:calc(var(--u)*1000);height:calc(var(--u)*1250);transform:translate(-50%,-50%)}
+.xc .scene img{display:block;width:100%;max-width:none;height:auto;border-radius:0;box-shadow:none}
+.sc-card{position:absolute;color:#151a33;font-size:max(11px,calc(var(--u)*26));line-height:1.3}
+.sc-face{background:#fff;border-radius:1.25em;box-shadow:0 1.6em 3em -1.1em rgba(26,33,84,.42),0 .25em .8em rgba(26,33,84,.08)}
+.scene b{display:block;font-weight:800;letter-spacing:-.01em}
+.scene small{display:block;font-size:.86em;font-weight:500;color:#5a6182}
+.scene svg{display:block;width:1.15em;height:1.15em;flex:none}
+.sc-ic{display:grid;place-items:center;flex:none;width:2.5em;height:2.5em;border-radius:.8em;color:#fff}
+
+/* TrackIt: a straight phone (frame in screens.css) with three small cards that overlap only its edges */
+.xc .b-cover.s-phone{background:linear-gradient(168deg,#e9ecff,#d3d9fb)}
+.s-phone .sc-in{--u:calc(min(100cqw,80cqh)/1000)}
+.s-phone .fp{--w:510;--x:245;--y:70;--sh:rgba(44,54,130,.5)}
+.s-phone .sc-card{font-size:max(10px,calc(var(--u)*23.5))}
+.s-phone .sc-face{border-radius:1.1em;padding:.9em 1em;box-shadow:0 1.1em 2em -.9em rgba(26,33,84,.4),0 .15em .5em rgba(26,33,84,.08)}
+.s-phone .sc-top{display:flex;align-items:center;gap:.6em}
+.xc .s-phone .sc-top img{width:2.1em;height:2.1em}
+.s-phone .c1{right:1.5%;top:19.5%;width:calc(max(var(--u)*275,124px))}
+.s-phone .c1 strong{display:block;font-size:1.65em;font-weight:700;letter-spacing:-.02em;line-height:1.2;margin:.35em 0 .3em}
+.s-phone .sc-bar{display:flex;gap:.18em;height:.55em}
+.s-phone .sc-bar i{border-radius:.2em}
+.s-phone .c2{left:1.5%;top:47%;width:calc(max(var(--u)*275,124px))}
+.s-phone .sc-who{display:flex;align-items:center;gap:.55em;margin-top:.6em}
+.s-phone .sc-who em{font-style:normal;font-weight:700;margin-left:auto;white-space:nowrap}
+.s-phone .sc-who span{display:grid;place-items:center;width:2.2em;height:2.2em;border-radius:50%;color:#fff;font-size:.78em;font-weight:700}
+.s-phone .c3{right:1.5%;top:68.5%;width:calc(max(var(--u)*275,124px))}
+.s-phone .c3 small{margin-top:.45em}
+.s-phone .c3 .sc-ic{width:2.1em;height:2.1em;border-radius:50%;background:#fbe7e6;color:#c23b36}
+
+/* Meridian Desk: light glass */
+.s-laptop .sc-face{padding:1.05em 1.25em;background:rgba(255,255,255,.78);border:1px solid rgba(255,255,255,.95);-webkit-backdrop-filter:blur(14px) saturate(1.3);backdrop-filter:blur(14px) saturate(1.3)}
+.s-laptop .sc-line{display:flex;align-items:center;gap:.6em;white-space:nowrap}
+.s-laptop .sc-line b{font-size:1.12em}
+.s-laptop .sc-buy{font-size:.76em;font-weight:800;letter-spacing:.04em;color:#0b6b4c;background:#cdf3e3;border-radius:2em;padding:.25em .75em}
+.s-laptop .c1{left:max(5%,calc(50% - 50cqw + 14px));top:14%}
+.s-laptop .c1 strong{font-family:var(--disp);font-size:2.1em;line-height:1;letter-spacing:-.03em;color:#0b6b4c;margin-right:.1em}
+.s-laptop .c2{right:max(5%,calc(50% - 50cqw + 14px));top:74.5%}
+.s-laptop .sc-steps{display:flex;align-items:center;gap:.5em;margin-top:.75em;font-size:.88em;font-weight:600;white-space:nowrap}
+.s-laptop .sc-steps span{display:inline-flex;align-items:center;gap:.4em}
+.s-laptop .sc-steps span::before{content:"";width:.7em;height:.7em;border-radius:50%;background:#1f9d74;box-sizing:border-box}
+.s-laptop .sc-steps .now{color:#2947d6}.s-laptop .sc-steps .now::before{background:#3f6bff}
+.s-laptop .sc-steps .todo{color:#5a6182}.s-laptop .sc-steps .todo::before{background:none;border:.14em solid #8189a8}
+.s-laptop .sc-steps i{width:1.1em;height:.12em;background:#b9c0dc}
+
+/* one entrance: the device settles, then the cards lift out of its screen */
+@keyframes sc-rise{from{opacity:0;transform:translateY(28px)}}
+@keyframes sc-lift{from{opacity:0;transform:translate(var(--fx,0),var(--fy,0)) scale(.86)}}
+.sc-dev{animation:sc-rise .8s cubic-bezier(.23,1,.32,1) backwards}
+.s-laptop .sc-dev{animation:none}
+.sc-pop{animation:sc-lift .75s cubic-bezier(.23,1,.32,1) backwards;animation-delay:calc(.35s + var(--i)*.11s)}
+.c1 .sc-pop{--i:0}.c2 .sc-pop{--i:1}.c3 .sc-pop{--i:2}
+.s-phone .c1 .sc-pop,.s-phone .c3 .sc-pop{--fx:-30%}.s-phone .c2 .sc-pop{--fx:30%}
+.s-laptop .c1 .sc-pop{--fx:30%;--fy:60%}.s-laptop .c2 .sc-pop{--fx:-14%;--fy:-60%}
+@media (prefers-reduced-motion:reduce){.sc-dev{animation:none}.sc-pop{--fx:0!important;--fy:0!important;animation-name:sc-fade}@keyframes sc-fade{from{opacity:0}}}
+@media (prefers-reduced-transparency:reduce){.s-laptop .sc-face{background:#fff;-webkit-backdrop-filter:none;backdrop-filter:none}}
+@media (max-width:1100px){
+  .xc .b-cover.scene{aspect-ratio:1/1;overflow:hidden}
+}
+@media (max-width:560px){.xc .b-cover.scene{aspect-ratio:4/5}.s-laptop .sc-card{font-size:12px}.s-phone .fp{--w:490;--x:255}.s-phone .c1{top:9%}.s-phone .c2{top:58%}.s-phone .c3{display:none}}
