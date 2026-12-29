@@ -276,7 +276,7 @@
   .fc-waves{position:absolute;inset:0;z-index:0;width:100%;height:100%}
   .fc-waves path{fill:none;stroke:rgba(255,255,255,.13);stroke-width:1}
   /* the cut-out keeps a thin white outline (four 0.6px shadows) */
-  .fc-shot{position:absolute;right:-10%;bottom:0;height:86%;width:auto;z-index:1;
+  .fc-shot{position:absolute;right:-10%;bottom:0;height:78.8%;max-width:none;width:auto;z-index:1;
     filter:saturate(1.08) contrast(1.04) drop-shadow(.6px 0 0 #fff) drop-shadow(-.6px 0 0 #fff) drop-shadow(0 .6px 0 #fff) drop-shadow(0 -.6px 0 #fff)}
   .fc-copy{position:absolute;left:8%;top:7%;z-index:4;max-width:56%}
   .fc-copy .t{font-weight:500;font-size:6.4cqw;letter-spacing:-.02em;line-height:1.3;margin-bottom:1.4cqw}
@@ -764,7 +764,7 @@
           <!-- front: color photo -->
           <div class="fc-face">
             <svg class="fc-waves" viewBox="0 0 440 587" preserveAspectRatio="none" aria-hidden="true"></svg>
-            <img class="fc-shot" src="img/about/portrait-fort-crop.png" alt="Siddhesha smiling">
+            <img class="fc-shot" src="img/about/portrait-night-crop.webp" alt="Siddhesha smiling">
             <div class="fc-copy"><p class="t">DESIGN</p><p class="l">Designing experiences</p><p class="s">for humans within systems.</p></div>
           </div>
           <!-- back: the same photo drawn in characters -->
@@ -1297,7 +1297,7 @@ analyze()</p>
     var card=document.getElementById('flipcard'); if(!card) return;
     var back=card.querySelector('.fc-back'), cv=back.querySelector('canvas'), hint=card.parentNode.querySelector('.fc-hint');
     // grayscale, contrast-boosted head-and-shoulders crop that matches the front photo's framing
-    var SRC='img/about/portrait-fort-ascii.png', CW=700, CH=950, PLACE={h:.86,right:-.1};
+    var SRC="img/about/portrait-night-ascii.png", CW=1035, CH=1032, PLACE={h:.788,right:-.1};
     var RAMP=' .:-=+*#', BITS='01', L=RAMP.length-1;
     var img=new Image(), grid=null, cols=0, rows=0, cw=0, ch=0, ox=0, oy=0, dpr=1, fontPx=5, reveal=1, revealStart=0, pointer=null, raf=0;
 
