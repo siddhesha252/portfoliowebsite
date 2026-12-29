@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en" data-theme="periapricot">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plan a Trip, an AI trip planner, Siddhesha Pawade</title>
+<link rel="icon" href="/favicon.ico?v=2" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/img/icon/icon-192.png?v=2" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+<meta name="description" content="Plan a Trip case study: an AI trip planner concept for the Cleartrip app, with research, user testing and a working prototype.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sacramento&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="bento.css">
+<link rel="stylesheet" href="scene.css">
+<link rel="stylesheet" href="screens.css">
+<link rel="stylesheet" href="story.css">
+<link rel="stylesheet" href="trip.css">
+</head>
+<body>
+<div class="site">
+<div class="xc" data-name="Project">
+
+<header class="head">
+  <a class="brand" href="./" aria-label="Sidd, home"><span class="name">Sidd</span></a>
+  <nav><a href="./">Home</a><a class="on" href="work.html">Work</a><a href="./#about">About</a><a href="playground.html">Playground</a><a href="resume_siddhesha.pdf" download>Resume</a></nav>
+</header>
+
+<section class="hero op trip"><div class="in"><div><p class="crumb"><a href="work.html">Work</a> / Plan a Trip</p><h1>Plan a Trip <span>An AI trip planner for the Cleartrip app, for groups and weekend getaways.</span></h1><p class="ld">Describe the trip once and get travel, stay and activities as one plan. Change any part before you approve it.</p><p class="role">A concept I designed, prototyped and tested for a design assignment. It is not an official Cleartrip feature.</p><div class="go"><a class="vbtn" href="https://group-trip-planner-prototype.vercel.app/video" target="_blank" rel="noopener" data-video><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M234.49,111.07,90.41,22.94A20,20,0,0,0,60,39.87V216.13a20,20,0,0,0,30.41,16.93l144.08-88.13a19.82,19.82,0,0,0,0-33.86ZM84,208.85V47.15L216.16,128Z"/></svg>Watch the video walkthrough</a><a class="alt" href="#prototype">Go to the prototype</a></div></div><div class="bp2">
+      <div class="main">
+        <p class="rw"><b>Cleartrip AI planner</b><span>Weekend escape</span></p>
+        <p class="big">Plan <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.8 19.2L16 11L19.5 7.5C21 6 21.5 4 21 3C20 2.5 18 3 16.5 4.5L13 8L4.8 6.2C4.3 6.1 3.9 6.3 3.7 6.7L3.4 7.2C3.2 7.7 3.3 8.2 3.7 8.5L9 12L7 15H4L3 16L6 18L8 21L9 20V17L12 15L15.5 20.3C15.8 20.7 16.3 20.8 16.8 20.6L17.3 20.4C17.7 20.1 17.9 19.7 17.8 19.2Z"/></svg> Trip</p>
+        <ul><li><span>Travel</span>Flight there and back</li><li><span>Stay</span>Casa Palmeira, 2 nights</li><li><span>Activities</span>Kayaking, heritage walk</li></ul>
+      </div>
+      <div class="stub">
+        <p><small>Goa</small><b>22 to 24 Jan</b><small>6 friends from Pune</small></p>
+        <p><strong>₹12,000</strong><small>per person</small></p>
+        <div class="code" aria-hidden="true"></div>
+      </div>
+    </div>
+    <dl class="facts"><div><dt>Made by</dt><dd>Solo</dd></div><div><dt>Time cap</dt><dd>12 hours</dd></div><div><dt>Format</dt><dd>Mobile-first web app</dd></div><div><dt>Scope</dt><dd>Research, UX, UI, prototype, testing</dd></div></dl></div></section>
+
+<nav class="tabs" aria-label="Sections">
+  <div class="wrap">
+    <a href="#problem">Problem</a><a href="#solution">Solution</a><a href="#research">Research</a><a href="#structure">Structure</a><a href="#decisions">Decisions</a><a href="#flow">The trip</a><a href="#iterations">Iterations</a><a href="#testing">User testing</a><a href="#edge">Edge cases</a><a href="#tradeoffs">Trade-offs</a><a href="#prototype">Prototype</a>
+  </div>
+  <div class="bar"><i></i></div>
+</nav>
+
+<main class="wrap">
+
+  <section class="sec" id="problem">
+    <div class="sh"><h2>Planning a trip means putting it together by hand.</h2><p>Travel apps make people search for flights, stays and activities separately. Group organisers also have to sort out budgets and preferences across people.</p></div>
+    <ol class="wkend">
+      <li class="t"><h3>Six friends want a beach weekend</h3><p>They are in Pune and want to go in January.</p></li>
+      <li class="t"><h3>The group chat collects the details</h3><p>Dates and budgets are spread across messages.</p></li>
+      <li class="t"><h3>Every search is in its own tab</h3><p>Flights, stays and activities are looked up one by one.</p></li>
+    </ol>
+    <p class="t oppo">How might Cleartrip help people discover and shape a realistic multi-day trip through conversation, while keeping costs, assumptions and decisions clear?</p>
+  </section>
+
+
+  <section class="sec" id="solution">
+    <div class="sh"><h2>One conversation to start, one shared plan to edit.</h2><p>I looked at three directions: a budget-first planner, a group negotiation room and a calendar-first planner. I combined the budget dial with the group room.</p></div>
+    <div class="ideas">
+      <article class="t"><div><h3>One message to a full plan</h3><p>Describe the trip once. Travel, stay and activities arrive as one plan.</p></div><div class="two"><button class="zoom" data-full="img/cleartrip/details.webp"><img class="shot phone" src="img/cleartrip/details.webp" width="780" height="1688" loading="lazy" alt="Trip details taken from one message"></button><button class="zoom" data-full="img/cleartrip/building.webp"><img class="shot phone" src="img/cleartrip/building.webp" width="780" height="1688" loading="lazy" alt="The plan being built"></button></div></article>
+      <article class="t"><div><h3>Budget dial</h3><p>Move the amount and the whole plan updates.</p></div><div class="two"><button class="zoom" data-full="img/cleartrip/plan.webp"><img class="shot phone" src="img/cleartrip/plan.webp" width="780" height="1688" loading="lazy" alt="Budget dial at ₹12,000"></button><button class="zoom" data-full="img/cleartrip/dial.webp"><img class="shot phone" src="img/cleartrip/dial.webp" width="780" height="1688" loading="lazy" alt="Budget dial at ₹11,000"></button></div></article>
+      <article class="t"><div><h3>Private group budgets</h3><p>Friends add limits privately. Only a group count is shown.</p></div><div class="two"><button class="zoom" data-full="img/cleartrip/friend.webp"><img class="shot phone" src="img/cleartrip/friend.webp" width="780" height="1688" loading="lazy" alt="A friend sets a private limit"></button><button class="zoom" data-full="img/cleartrip/group.webp"><img class="shot phone" src="img/cleartrip/group.webp" width="780" height="1688" loading="lazy" alt="The group count, 4 of 6 people"></button></div></article>
+      <article class="t"><div><h3>Reality check</h3><p>Flags tight timings and offers a fix.</p></div><div class="two"><button class="zoom" data-full="img/cleartrip/reality.webp"><img class="shot phone" src="img/cleartrip/reality.webp" width="780" height="1688" loading="lazy" alt="A timing warning about kayaking"></button><button class="zoom" data-full="img/cleartrip/compare.webp"><img class="shot phone" src="img/cleartrip/compare.webp" width="780" height="1688" loading="lazy" alt="Two plans compared"></button></div></article>
+    </div>
+  </section>
+
+
+  <section class="sec" id="research">
+    <div class="sh"><h2>I spoke to four people about how they plan trips.</h2><p>Two conversations were in person and two were online. We talked about how they find places, what they check before finalising, how groups share the work and how much control AI should have.</p></div>
+    <div class="vo">
+      <div class="t"><img src="img/cleartrip/interview-1.webp" width="1100" height="701" loading="lazy" alt="In-person interview with the weekend traveller, eyes covered"><h3>Weekend traveller<small>Age 38, in person</small></h3><div><p>Wants planning to be quicker, with destinations, stays and activities together. Wants to keep the final decision.</p><p class="need"><span>Need</span>Organise short trips without researching many options.</p></div></div>
+      <div class="t"><img src="img/cleartrip/interview-2.webp" width="1100" height="701" loading="lazy" alt="In-person interview with the workation traveller, eyes covered"><h3>Workation traveller<small>Age 41, in person</small></h3><div><p>A workspace and power backup can influence the choice of stay. Wants to select, change and reject AI suggestions.</p><p class="need"><span>Need</span>Planning that fits work and leisure together.</p></div></div>
+      <div class="t"><img src="img/cleartrip/interview-3.webp" width="1100" height="701" loading="lazy" alt="Online interview with the group coordinator, eyes covered"><h3>Group coordinator<small>Age 27, online</small></h3><div><p>Groups split the stay, itinerary and tickets, but the information stays spread across people and apps.</p><p class="need"><span>Need</span>A shared space, so one person does not manage everything.</p></div></div>
+      <div class="t"><img src="img/cleartrip/interview-4.webp" width="1100" height="701" loading="lazy" alt="Online interview with the frequent traveller, eyes covered"><h3>Frequent traveller<small>Age 30, online</small></h3><div><p>Finds offbeat places through Instagram travel pages, then researches access, stay and cost elsewhere.</p><p class="need"><span>Need</span>Turn saved inspiration into a realistic plan.</p></div></div>
+    </div>
+    <p class="small">These are short versions of my notes, not word-for-word quotes.</p>
+    <h3 class="sub">What I found, and what it led to</h3>
+    <div class="finds five">
+      <div class="t"><p>People want AI to help, but they keep the final decision.</p><p class="to">Review, edit, swap or reject any suggestion.</p></div>
+      <div class="t"><p>Transport, stay and activities are researched on different platforms.</p><p class="to">One itinerary and one estimated cost in one place.</p></div>
+      <div class="t"><p>Instagram and travel pages lead to offbeat places.</p><p class="to">Turn an idea into a practical itinerary.</p></div>
+      <div class="t"><p>Groups divide planning tasks between members.</p><p class="to">Everyone adds their part, and the group’s preferences are visible.</p></div>
+      <div class="t"><p>Some people want suggestions. Others already know where they are going.</p><p class="to">Start with a place or without one, alone or with a group.</p></div>
+    </div>
+    <h3 class="sub">Who I designed for</h3>
+    <p class="subp">The group coordinator comes first and the weekend escaper second. Both use the same planner. The second path is shorter because there is nobody else to ask.</p>
+    <div class="pers duo2">
+      <article class="per"><div class="pic"><img src="img/cleartrip/coordinator.webp" width="700" height="700" loading="lazy" alt="Illustrated portrait for the group coordinator persona"></div>
+        <div class="id"><h3>Group coordinator</h3><p>25 to 35. The friend who usually organises trips for 4 to 8 people.</p></div>
+        <div class="pan"><h4>Goal</h4><p>A realistic trip that works for the group, without negotiating every detail or exposing anyone’s spending limit.</p><h4>What makes it hard</h4><p>Dates, budgets and interests that don’t match.</p><p class="got"><b>In the planner</b>Uses everything, including the invite link, the Group tab and the vote</p></div></article>
+      <article class="per"><div class="pic"><img src="img/cleartrip/escaper.webp" width="700" height="700" loading="lazy" alt="Illustrated portrait for the weekend escaper persona"></div>
+        <div class="id"><h3>Weekend escaper</h3><p>24 to 30. A young professional who plans a weekend alone.</p></div>
+        <div class="pan"><h4>Goal</h4><p>The best complete trip within the budget, without researching every destination separately.</p><h4>What makes it hard</h4><p>Firm on dates and budget, but still open about where to go.</p><p class="got"><b>In the planner</b>Same planner, without the invite link, Group tab or vote</p></div></article>
+    </div>
+  </section>
+
+
+  <section class="sec" id="structure">
+    <div class="sh"><h2>Everything happens around one plan.</h2><p>The first three steps collect what is needed. After that, people stay in one workspace, and details open on top of the plan.</p></div>
+    <div class="tree">
+      <div class="t"><h3>Start</h3><ul><li>Four trip types</li><li>Ask in your own words</li><li>Just me, or with friends</li><li>Paste your group chat</li></ul></div>
+      <div class="t"><h3>Chat and clarify</h3><ul><li>Trip details as chips</li><li>Up to three questions</li><li>Assumptions you can correct</li><li>Invite link for friends</li></ul></div>
+      <div class="t"><h3>Destinations</h3><ul><li>Two or three places</li><li>Full cost per person</li><li>Travel time by each way</li><li>Why it fits</li></ul></div>
+      <div class="t"><h3>Plan workspace</h3><ul><li>Chat: ask for any change</li><li>Plan: budget, transport, stay, activities, day by day</li><li>Group: replies, dates and votes</li></ul></div>
+      <div class="t panelbar"><b>What friends see from the link</b><span>Who invited them</span><span>Set a private limit</span><span>Dates and one priority</span><span>One anonymous vote</span></div>
+    </div>
+    <h3 class="sub">Two paths through the planner</h3>
+    <div class="ftabs f2" role="tablist" aria-label="Paths"><button role="tab" aria-selected="true" aria-controls="p1" id="pt1"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M164.38,181.1a52,52,0,1,0-72.76,0,75.89,75.89,0,0,0-30,28.89,12,12,0,0,0,20.78,12,53,53,0,0,1,91.22,0,12,12,0,1,0,20.78-12A75.89,75.89,0,0,0,164.38,181.1ZM100,144a28,28,0,1,1,28,28A28,28,0,0,1,100,144Zm147.21,9.59a12,12,0,0,1-16.81-2.39c-8.33-11.09-19.85-19.59-29.33-21.64a12,12,0,0,1-1.82-22.91,20,20,0,1,0-24.78-28.3,12,12,0,1,1-21-11.6,44,44,0,1,1,73.28,48.35,92.18,92.18,0,0,1,22.85,21.69A12,12,0,0,1,247.21,153.59Zm-192.28-24c-9.48,2.05-21,10.55-29.33,21.65A12,12,0,0,1,6.41,136.79,92.37,92.37,0,0,1,29.26,115.1a44,44,0,1,1,73.28-48.35,12,12,0,1,1-21,11.6,20,20,0,1,0-24.78,28.3,12,12,0,0,1-1.82,22.91Z"/></svg>Group coordinator</button><button role="tab" aria-selected="false" aria-controls="p2" id="pt2" tabindex="-1"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M234.38,210a123.36,123.36,0,0,0-60.78-53.23,76,76,0,1,0-91.2,0A123.36,123.36,0,0,0,21.62,210a12,12,0,1,0,20.77,12c18.12-31.32,50.12-50,85.61-50s67.49,18.69,85.61,50a12,12,0,0,0,20.77-12ZM76,96a52,52,0,1,1,52,52A52.06,52.06,0,0,1,76,96Z"/></svg>Weekend escaper</button></div>
+    <div class="t trip-pan fpan">
+      <div role="tabpanel" id="p1" aria-labelledby="pt1"><p class="fdesc">With friends. Planning carries on while they reply.</p><ol class="fg flat" style="--n:9"><li class="nd" style="grid-column:1;--i:0"><span class="ic"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M172,108a12,12,0,0,1-12,12H96a12,12,0,0,1,0-24h64A12,12,0,0,1,172,108Zm-12,28H96a12,12,0,0,0,0,24h64a12,12,0,0,0,0-24Zm76-8A108,108,0,0,1,78.77,224.15L46.34,235A20,20,0,0,1,21,209.66l10.81-32.43A108,108,0,1,1,236,128Zm-24,0A84,84,0,1,0,55.27,170.06a12,12,0,0,1,1,9.81l-9.93,29.79,29.79-9.93a12.1,12.1,0,0,1,3.8-.62,12,12,0,0,1,6,1.62A84,84,0,0,0,212,128Z"/></svg></span><b>Describe the trip</b></li><li class="nd" style="grid-column:2;--i:1"><span class="ic"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M40,92H70.06a36,36,0,0,0,67.88,0H216a12,12,0,0,0,0-24H137.94a36,36,0,0,0-67.88,0H40a12,12,0,0,0,0,24Zm64-24A12,12,0,1,1,92,80,12,12,0,0,1,104,68Zm112,96H201.94a36,36,0,0,0-67.88,0H40a12,12,0,0,0,0,24h94.06a36,36,0,0,0,67.88,0H216a12,12,0,0,0,0-24Zm-48,24a12,12,0,1,1,12-12A12,12,0,0,1,168,188Z"/></svg></span><b>Check the details</b></li><li class="nd" style="grid-column:3;--i:2"><span class="ic"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M117.18,188.74a12,12,0,0,1,0,17l-5.12,5.12A58.26,58.26,0,0,1,70.6,228h0A58.62,58.62,0,0,1,29.14,127.92L63.89,93.17a58.64,58.64,0,0,1,98.56,28.11,12,12,0,1,1-23.37,5.44,34.65,34.65,0,0,0-58.22-16.58L46.11,144.89A34.62,34.62,0,0,0,70.57,204h0a34.41,34.41,0,0,0,24.49-10.14l5.11-5.12A12,12,0,0,1,117.18,188.74ZM226.83,45.17a58.65,58.65,0,0,0-82.93,0l-5.11,5.11a12,12,0,0,0,17,17l5.12-5.12a34.63,34.63,0,1,1,49,49L175.1,145.86A34.39,34.39,0,0,1,150.61,156h0a34.63,34.63,0,0,1-33.69-26.72,12,12,0,0,0-23.38,5.44A58.64,58.64,0,0,0,150.56,180h.05a58.28,58.28,0,0,0,41.47-17.17l34.75-34.75a58.62,58.62,0,0,0,0-82.91Z"/></svg></span><b>Share one link</b><em class="n">Friends set a private limit</em></li><li class="nd" style="grid-column:4;--i:3"><span class="ic"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M231.38,46.54a12,12,0,0,0-10.29-2.18L161.4,59.28l-60-30a12,12,0,0,0-8.28-.91l-64,16A12,12,0,0,0,20,56V200a12,12,0,0,0,14.91,11.64L94.6,196.72l60,30a12,12,0,0,0,8.28.91l64-16A12,12,0,0,0,236,200V56A12,12,0,0,0,231.38,46.54ZM108,59.42l40,20V196.58l-40-20Zm-64,6,40-10V174.63l-40,10ZM212,190.63l-40,10V81.37l40-10Z"/></svg></span><b>Compare places</b></li><li class="nd" style="grid-column:5;--i:4"><span class="ic"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M208,28H188V24a12,12,0,0,0-24,0v4H92V24a12,12,0,0,0-24,0v4H48A20,20,0,0,0,28,48V208a20,20,0,0,0,20,20H208a20,20,0,0,0,20-20V48A20,20,0,0,0,208,28ZM68,52a12,12,0,0,0,24,0h72a12,12,0,0,0,24,0h16V76H52V52ZM52,204V100H204V204Zm120.49-84.49a12,12,0,0,1,0,17l-48,48a12,12,0,0,1-17,0l-24-24a12,12,0,0,1,17-17L116,159l39.51-39.52A12,12,0,0,1,172.49,119.51Z"/></svg></span><b>Watch the plan build</b></li><li class="nd" style="grid-column:6;--i:5"><span class="ic"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M209.88,69.83A115.19,115.19,0,0,0,128,36h-.41C63.85,36.22,12,88.76,12,153.13V176a20,20,0,0,0,20,20H224a20,20,0,0,0,20-20V152A115.25,115.25,0,0,0,209.88,69.83ZM220,172H127.32l46.44-65A12,12,0,1,0,154.24,93L97.82,172H36V153.13c0-1.72,0-3.43.14-5.13H56a12,12,0,0,0,0-24H40.62c10.91-33.39,40-58.52,75.38-63.21V80a12,12,0,0,0,24,0V60.8A92,92,0,0,1,215.66,124H200a12,12,0,0,0,0,24h19.9c.06,1.33.1,2.66.1,4Z"/></svg></span><b>Move the budget dial</b><em class="n">Shows how many it works for</em></li><li class="nd" style="grid-column:7;--i:6"><span class="ic"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M128,20A108,108,0,1,0,236,128,108.12,108.12,0,0,0,128,20Zm0,192a84,84,0,1,1,84-84A84.09,84.09,0,0,1,128,212Zm-12-80V80a12,12,0,0,1,24,0v52a12,12,0,0,1-24,0Zm28,40a16,16,0,1,1-16-16A16,16,0,0,1,144,172Z"/></svg></span><b>Fix risky timings</b></li><li class="nd" style="grid-column:8;--i:7"><span class="ic"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M243.14,131.54l-32-80h0a12,12,0,0,0-13.73-7.25L140,57V40a12,12,0,0,0-24,0V62.37L53.4,76.29a12,12,0,0,0-8.54,7.25h0l0,0v0l-32,79.92A12,12,0,0,0,12,168c0,12.13,6.2,22.43,17.45,29A55,55,0,0,0,56,204a55,55,0,0,0,26.55-7C93.8,190.43,100,180.13,100,168a12,12,0,0,0-.86-4.46L72.38,96.65,116,87V204H104a12,12,0,0,0,0,24h48a12,12,0,0,0,0-24H140V81.63l40.42-9-23.56,58.9A12,12,0,0,0,156,136c0,12.13,6.2,22.43,17.45,29a53.78,53.78,0,0,0,53.1,0C237.8,158.43,244,148.13,244,136A12,12,0,0,0,243.14,131.54ZM56,180c-3.71,0-18-1.87-19.81-10.18L56,120.31l19.81,49.51C74,178.13,59.71,180,56,180Zm144-32c-3.71,0-18-1.87-19.81-10.18L200,88.31l19.81,49.51C218,146.13,203.71,148,200,148Z"/></svg></span><b>Compare two plans</b><em class="n">Friends vote once</em></li><li class="nd end" style="grid-column:9;--i:8"><span class="ic"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M176.49,95.51a12,12,0,0,1,0,17l-56,56a12,12,0,0,1-17,0l-24-24a12,12,0,1,1,17-17L112,143l47.51-47.52A12,12,0,0,1,176.49,95.51ZM236,128A108,108,0,1,1,128,20,108.12,108.12,0,0,1,236,128Zm-24,0a84,84,0,1,0-84,84A84.09,84.09,0,0,0,212,128Z"/></svg></span><b>Approve the plan</b></li></ol></div>
+      <div role="tabpanel" id="p2" aria-labelledby="pt2" hidden><p class="fdesc">Just me. No invite link, Group tab or vote.</p><ol class="fg flat" style="--n:7"><li class="nd" style="grid-column:1;--i:0"><span class="ic"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M172,108a12,12,0,0,1-12,12H96a12,12,0,0,1,0-24h64A12,12,0,0,1,172,108Zm-12,28H96a12,12,0,0,0,0,24h64a12,12,0,0,0,0-24Zm76-8A108,108,0,0,1,78.77,224.15L46.34,235A20,20,0,0,1,21,209.66l10.81-32.43A108,108,0,1,1,236,128Zm-24,0A84,84,0,1,0,55.27,170.06a12,12,0,0,1,1,9.81l-9.93,29.79,29.79-9.93a12.1,12.1,0,0,1,3.8-.62,12,12,0,0,1,6,1.62A84,84,0,0,0,212,128Z"/></svg></span><b>Describe the trip</b></li><li class="nd" style="grid-column:2;--i:1"><span class="ic"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M40,92H70.06a36,36,0,0,0,67.88,0H216a12,12,0,0,0,0-24H137.94a36,36,0,0,0-67.88,0H40a12,12,0,0,0,0,24Zm64-24A12,12,0,1,1,92,80,12,12,0,0,1,104,68Zm112,96H201.94a36,36,0,0,0-67.88,0H40a12,12,0,0,0,0,24h94.06a36,36,0,0,0,67.88,0H216a12,12,0,0,0,0-24Zm-48,24a12,12,0,1,1,12-12A12,12,0,0,1,168,188Z"/></svg></span><b>Check the details</b></li><li class="nd" style="grid-column:3;--i:2"><span class="ic"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M231.38,46.54a12,12,0,0,0-10.29-2.18L161.4,59.28l-60-30a12,12,0,0,0-8.28-.91l-64,16A12,12,0,0,0,20,56V200a12,12,0,0,0,14.91,11.64L94.6,196.72l60,30a12,12,0,0,0,8.28.91l64-16A12,12,0,0,0,236,200V56A12,12,0,0,0,231.38,46.54ZM108,59.42l40,20V196.58l-40-20Zm-64,6,40-10V174.63l-40,10ZM212,190.63l-40,10V81.37l40-10Z"/></svg></span><b>Compare places</b></li><li class="nd" style="grid-column:4;--i:3"><span class="ic"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M208,28H188V24a12,12,0,0,0-24,0v4H92V24a12,12,0,0,0-24,0v4H48A20,20,0,0,0,28,48V208a20,20,0,0,0,20,20H208a20,20,0,0,0,20-20V48A20,20,0,0,0,208,28ZM68,52a12,12,0,0,0,24,0h72a12,12,0,0,0,24,0h16V76H52V52ZM52,204V100H204V204Zm120.49-84.49a12,12,0,0,1,0,17l-48,48a12,12,0,0,1-17,0l-24-24a12,12,0,0,1,17-17L116,159l39.51-39.52A12,12,0,0,1,172.49,119.51Z"/></svg></span><b>Watch the plan build</b></li><li class="nd" style="grid-column:5;--i:4"><span class="ic"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M209.88,69.83A115.19,115.19,0,0,0,128,36h-.41C63.85,36.22,12,88.76,12,153.13V176a20,20,0,0,0,20,20H224a20,20,0,0,0,20-20V152A115.25,115.25,0,0,0,209.88,69.83ZM220,172H127.32l46.44-65A12,12,0,1,0,154.24,93L97.82,172H36V153.13c0-1.72,0-3.43.14-5.13H56a12,12,0,0,0,0-24H40.62c10.91-33.39,40-58.52,75.38-63.21V80a12,12,0,0,0,24,0V60.8A92,92,0,0,1,215.66,124H200a12,12,0,0,0,0,24h19.9c.06,1.33.1,2.66.1,4Z"/></svg></span><b>Move the budget dial</b></li><li class="nd" style="grid-column:6;--i:5"><span class="ic"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M128,20A108,108,0,1,0,236,128,108.12,108.12,0,0,0,128,20Zm0,192a84,84,0,1,1,84-84A84.09,84.09,0,0,1,128,212Zm-12-80V80a12,12,0,0,1,24,0v52a12,12,0,0,1-24,0Zm28,40a16,16,0,1,1-16-16A16,16,0,0,1,144,172Z"/></svg></span><b>Fix risky timings</b></li><li class="nd end" style="grid-column:7;--i:6"><span class="ic"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M176.49,95.51a12,12,0,0,1,0,17l-56,56a12,12,0,0,1-17,0l-24-24a12,12,0,1,1,17-17L112,143l47.51-47.52A12,12,0,0,1,176.49,95.51ZM236,128A108,108,0,1,1,128,20,108.12,108.12,0,0,1,236,128Zm-24,0a84,84,0,1,0-84,84A84.09,84.09,0,0,0,212,128Z"/></svg></span><b>Approve the plan</b></li></ol></div>
+    </div>
+  </section>
+
+
+  <section class="sec" id="decisions">
+    <div class="sh"><h2>Five decisions that shaped the planner.</h2><p>Each one shows what I decided against and why.</p></div>
+    <div class="dec">
+      <div class="dlist" role="tablist" aria-label="Decisions">
+        <button role="tab" aria-selected="true" aria-controls="d0" id="dt0"><b>A</b><span>One plan with a total</span></button>
+        <button role="tab" aria-selected="false" aria-controls="d1" id="dt1" tabindex="-1"><b>B</b><span>Private limits, shown as a count</span></button>
+        <button role="tab" aria-selected="false" aria-controls="d2" id="dt2" tabindex="-1"><b>C</b><span>Chat to start, then a plan to edit</span></button>
+        <button role="tab" aria-selected="false" aria-controls="d3" id="dt3" tabindex="-1"><b>D</b><span>Named steps while it builds</span></button>
+        <button role="tab" aria-selected="false" aria-controls="d4" id="dt4" tabindex="-1"><b>E</b><span>Label every guess</span></button>
+      </div>
+      <div>
+        <div class="t dview three" role="tabpanel" id="d0" aria-labelledby="dt0">
+          <div class="duo ph"><figure><button class="zoom" data-full="img/cleartrip/travel-after.webp"><img class="shot phone" src="img/cleartrip/travel-after.webp" width="780" height="1688" loading="lazy" alt="Transport with times and airports"></button></figure><figure><button class="zoom" data-full="img/cleartrip/stay-after.webp"><img class="shot phone" src="img/cleartrip/stay-after.webp" width="780" height="1688" loading="lazy" alt="Stay details"></button></figure></div>
+          <dl><div class="w"><dt>Instead of</dt><dd>Separate results for flights, stays and activities.</dd></div><div class="y"><dt>In the planner</dt><dd>One plan with a total per person.</dd></div><div><dt>Why</dt><dd>People had to put the trip together by hand.</dd></div></dl>
+        </div>
+        <div class="t dview three" role="tabpanel" id="d1" aria-labelledby="dt1" hidden>
+          <div class="duo ph"><figure><button class="zoom" data-full="img/cleartrip/friend.webp"><img class="shot phone" src="img/cleartrip/friend.webp" width="780" height="1688" loading="lazy" alt="A friend sets a private limit"></button></figure><figure><button class="zoom" data-full="img/cleartrip/group.webp"><img class="shot phone" src="img/cleartrip/group.webp" width="780" height="1688" loading="lazy" alt="The organiser sees a group count"></button></figure></div>
+          <dl><div class="w"><dt>Instead of</dt><dd>Showing each friend’s budget.</dd></div><div class="y"><dt>In the planner</dt><dd>Private limits, shown only as a group count.</dd></div><div><dt>Why</dt><dd>No one should be able to tell who can spend what.</dd></div></dl>
+        </div>
+        <div class="t dview three" role="tabpanel" id="d2" aria-labelledby="dt2" hidden>
+          <div class="duo ph"><figure><button class="zoom" data-full="img/cleartrip/details.webp"><img class="shot phone" src="img/cleartrip/details.webp" width="780" height="1688" loading="lazy" alt="Trip details in the chat"></button></figure><figure><button class="zoom" data-full="img/cleartrip/swap-after.webp"><img class="shot phone" src="img/cleartrip/swap-after.webp" width="780" height="1688" loading="lazy" alt="The plan after a change"></button></figure></div>
+          <dl><div class="w"><dt>Instead of</dt><dd>A chat-only planner.</dd></div><div class="y"><dt>In the planner</dt><dd>Chat to start, then a plan you can edit. Both change the same plan.</dd></div><div><dt>Why</dt><dd>Chat is good for saying what you want. A plan is better for checking and changing it.</dd></div></dl>
+        </div>
+        <div class="t dview three" role="tabpanel" id="d3" aria-labelledby="dt3" hidden>
+          <div class="duo ph"><figure><button class="zoom" data-full="img/cleartrip/building.webp"><img class="shot phone" src="img/cleartrip/building.webp" width="780" height="1688" loading="lazy" alt="The plan building in named steps"></button></figure><figure><button class="zoom" data-full="img/cleartrip/missing.webp"><img class="shot phone" src="img/cleartrip/missing.webp" width="488" height="1055" loading="lazy" alt="Some results are missing"></button></figure></div>
+          <dl><div class="w"><dt>Instead of</dt><dd>A spinner while the plan is made.</dd></div><div class="y"><dt>In the planner</dt><dd>Named steps, and parts of the plan that fill in.</dd></div><div><dt>Why</dt><dd>People can see what the AI is doing.</dd></div></dl>
+        </div>
+        <div class="t dview three" role="tabpanel" id="d4" aria-labelledby="dt4" hidden>
+          <div class="duo ph"><figure><button class="zoom" data-full="img/cleartrip/review.webp"><img class="shot phone" src="img/cleartrip/review.webp" width="780" height="1688" loading="lazy" alt="Review with assumptions marked"></button></figure><figure><button class="zoom" data-full="img/cleartrip/warning.webp"><img class="shot phone" src="img/cleartrip/warning.webp" width="488" height="1055" loading="lazy" alt="A warning before approval"></button></figure></div>
+          <dl><div class="w"><dt>Instead of</dt><dd>Showing guesses as facts.</dd></div><div class="y"><dt>In the planner</dt><dd>Every item marked Confirmed, Assumed or Estimated.</dd></div><div><dt>Why</dt><dd>Sample data must never look like live prices.</dd></div></dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="sec" id="flow">
+    <div class="sh"><h2>From a sentence to an approved plan.</h2><p>Every screen follows one sample trip: six friends from Pune, a weekend in Goa and a budget of ₹12,000 each.</p></div>
+    <div class="stepper n6" role="tablist" aria-label="The trip">
+      <button role="tab" aria-selected="true" id="st0" aria-controls="s0"><i>Describe</i><span>Say it in your own words</span></button>
+      <button role="tab" aria-selected="false" id="st1" aria-controls="s1" tabindex="-1"><i>Invite</i><span>One link for friends</span></button>
+      <button role="tab" aria-selected="false" id="st2" aria-controls="s2" tabindex="-1"><i>Choose</i><span>Compare places</span></button>
+      <button role="tab" aria-selected="false" id="st3" aria-controls="s3" tabindex="-1"><i>Adjust</i><span>Move the budget</span></button>
+      <button role="tab" aria-selected="false" id="st4" aria-controls="s4" tabindex="-1"><i>Check</i><span>Fix a risky timing</span></button>
+      <button role="tab" aria-selected="false" id="st5" aria-controls="s5" tabindex="-1"><i>Approve</i><span>Then book</span></button>
+    </div>
+    <div class="spanel" role="tabpanel" id="s0" aria-labelledby="st0"><div class="tstep"><div class="tw"><h3>Describe the trip</h3><p>Type the trip in your own words, or tap a trip type. The planner turns it into details you can edit.</p><ul><li>Every detail is a chip that can be changed</li><li>Up to three quick questions, only for what is missing</li><li>Guesses are marked Assumed</li></ul></div><figure><button class="zoom" data-full="img/cleartrip/start.webp"><img class="shot phone" src="img/cleartrip/start.webp" width="780" height="1688" loading="lazy" alt="Start"></button><figcaption>Start</figcaption></figure><figure><button class="zoom" data-full="img/cleartrip/details.webp"><img class="shot phone" src="img/cleartrip/details.webp" width="780" height="1688" loading="lazy" alt="Check the details"></button><figcaption>Check the details</figcaption></figure></div></div>
+    <div class="spanel" role="tabpanel" id="s1" aria-labelledby="st1" hidden><div class="tstep"><div class="tw"><h3>Invite friends with one link</h3><p>Planning carries on while friends reply. They open a link, with no account, and set the most they are comfortable spending.</p><ul><li>Spending limits stay private</li><li>Each friend adds free days and one priority</li></ul></div><figure><button class="zoom" data-full="img/cleartrip/invite.webp"><img class="shot phone" src="img/cleartrip/invite.webp" width="780" height="1688" loading="lazy" alt="Share the link"></button><figcaption>Share the link</figcaption></figure><figure><button class="zoom" data-full="img/cleartrip/friend.webp"><img class="shot phone" src="img/cleartrip/friend.webp" width="780" height="1688" loading="lazy" alt="What a friend sees"></button><figcaption>What a friend sees</figcaption></figure></div></div>
+    <div class="spanel" role="tabpanel" id="s2" aria-labelledby="st2" hidden><div class="tstep"><div class="tw"><h3>Choose a place</h3><p>One short table compares places on cost, travel time, type and pace. Pick one and the plan fills in step by step.</p><ul><li>Full trip cost for one person</li><li>Travel time by flight, train, bus and car</li></ul></div><figure><button class="zoom" data-full="img/cleartrip/places.webp"><img class="shot phone" src="img/cleartrip/places.webp" width="780" height="1688" loading="lazy" alt="Places that fit"></button><figcaption>Places that fit</figcaption></figure><figure><button class="zoom" data-full="img/cleartrip/building.webp"><img class="shot phone" src="img/cleartrip/building.webp" width="780" height="1688" loading="lazy" alt="Building the plan"></button><figcaption>Building the plan</figcaption></figure></div></div>
+    <div class="spanel" role="tabpanel" id="s3" aria-labelledby="st3" hidden><div class="tstep"><div class="tw"><h3>Move the budget dial</h3><p>Change the amount and the whole plan updates. It shows what changed and how many people the new amount works for.</p><ul><li>₹12,000 works for 4 of 6 people</li><li>₹11,000 works for all 6</li><li>Locked items stay put</li></ul></div><figure><button class="zoom" data-full="img/cleartrip/plan.webp"><img class="shot phone" src="img/cleartrip/plan.webp" width="780" height="1688" loading="lazy" alt="At ₹12,000"></button><figcaption>At ₹12,000</figcaption></figure><figure><button class="zoom" data-full="img/cleartrip/dial.webp"><img class="shot phone" src="img/cleartrip/dial.webp" width="780" height="1688" loading="lazy" alt="At ₹11,000"></button><figcaption>At ₹11,000</figcaption></figure></div></div>
+    <div class="spanel" role="tabpanel" id="s4" aria-labelledby="st4" hidden><div class="tstep"><div class="tw"><h3>Check if the plan is realistic</h3><p>The cheaper flight lands later, so kayaking would start before the group arrives. The planner says why and offers a fix.</p><ul><li>Says how much time is short</li><li>Moving kayaking to Saturday costs nothing extra</li></ul></div><figure><button class="zoom" data-full="img/cleartrip/reality.webp"><img class="shot phone" src="img/cleartrip/reality.webp" width="780" height="1688" loading="lazy" alt="Reality check"></button><figcaption>Reality check</figcaption></figure><figure><button class="zoom" data-full="img/cleartrip/group.webp"><img class="shot phone" src="img/cleartrip/group.webp" width="780" height="1688" loading="lazy" alt="The group view"></button><figcaption>The group view</figcaption></figure></div></div>
+    <div class="spanel" role="tabpanel" id="s5" aria-labelledby="st5" hidden><div class="tstep"><div class="tw"><h3>Decide together, then approve</h3><p>Friends vote once between two plans. The organiser reviews the cost and assumptions, then approves.</p><ul><li>Votes are anonymous</li><li>Nothing is booked or paid before the approval</li></ul></div><figure><button class="zoom" data-full="img/cleartrip/compare.webp"><img class="shot phone" src="img/cleartrip/compare.webp" width="780" height="1688" loading="lazy" alt="Compare two plans"></button><figcaption>Compare two plans</figcaption></figure><figure><button class="zoom" data-full="img/cleartrip/review.webp"><img class="shot phone" src="img/cleartrip/review.webp" width="780" height="1688" loading="lazy" alt="Review and approve"></button><figcaption>Review and approve</figcaption></figure></div></div>
+  </section>
+
+
+  <section class="sec" id="iterations">
+    <div class="sh"><h2>Seven iterations, with a step back to simpler screens.</h2><p>A second AI reviewed iterations 1 to 4. Its reviews fixed real problems, but the screens got longer each time. In iteration 6 I went back to the simpler layouts, and iteration 7 came after user testing.</p></div>
+    <div class="ftabs f4" role="tablist" aria-label="Screens that changed"><button role="tab" aria-selected="true" aria-controls="i0" id="it0">Compare two plans</button><button role="tab" aria-selected="false" aria-controls="i1" id="it1" tabindex="-1">Plan</button><button role="tab" aria-selected="false" aria-controls="i2" id="it2" tabindex="-1">Start</button><button role="tab" aria-selected="false" aria-controls="i3" id="it3" tabindex="-1">Group</button></div>
+    <ol class="itrow" role="tabpanel" id="i0" aria-labelledby="it0"><li><button class="zoom" data-full="img/cleartrip/it-compare-1-long.webp"><img src="img/cleartrip/it-compare-1-long.webp" width="780" height="1794" loading="lazy" alt="Compare two plans, iteration 1"></button><h3>Iteration 1</h3><p>A short comparison of the two flights.</p></li><li><button class="zoom" data-full="img/cleartrip/it-compare-5-long.webp"><img src="img/cleartrip/it-compare-5-long.webp" width="780" height="2590" loading="lazy" alt="Compare two plans, iteration 5"></button><h3>Iteration 5</h3><p>A longer table of what changes, and a line with the date, replies and votes.</p></li><li><button class="zoom" data-full="img/cleartrip/it-compare-6-long.webp"><img src="img/cleartrip/it-compare-6-long.webp" width="780" height="1934" loading="lazy" alt="Compare two plans, iteration 6"></button><h3>Iteration 6</h3><p>Short again. The full comparison opens on a tap.</p></li><li class="last"><button class="zoom" data-full="img/cleartrip/it-compare-7-long.webp"><img src="img/cleartrip/it-compare-7-long.webp" width="780" height="2022" loading="lazy" alt="Compare two plans, iteration 7"></button><h3>Iteration 7</h3><p>Airports for each flight, and a Pick button under each plan.</p></li></ol>
+    <ol class="itrow" role="tabpanel" id="i1" aria-labelledby="it1" hidden><li><button class="zoom" data-full="img/cleartrip/it-plan-1-long.webp"><img src="img/cleartrip/it-plan-1-long.webp" width="780" height="4330" loading="lazy" alt="Plan, iteration 1"></button><h3>Iteration 1</h3><p>Cards for transport, stay, activities and local travel.</p></li><li><button class="zoom" data-full="img/cleartrip/it-plan-3-long.webp"><img src="img/cleartrip/it-plan-3-long.webp" width="780" height="5746" loading="lazy" alt="Plan, iteration 3"></button><h3>Iteration 3</h3><p>The day-by-day plan moved to the top, with a cost breakdown above it.</p></li><li><button class="zoom" data-full="img/cleartrip/it-plan-6-long.webp"><img src="img/cleartrip/it-plan-6-long.webp" width="653" height="4000" loading="lazy" alt="Plan, iteration 6"></button><h3>Iteration 6</h3><p>Cards by category again, followed by a map.</p></li><li class="last"><button class="zoom" data-full="img/cleartrip/it-plan-7-long.webp"><img src="img/cleartrip/it-plan-7-long.webp" width="390" height="4000" loading="lazy" alt="Plan, iteration 7"></button><h3>Iteration 7</h3><p>Dates, city and budget can be edited, with flight times and airports.</p></li></ol>
+    <ol class="itrow" role="tabpanel" id="i2" aria-labelledby="it2" hidden><li><button class="zoom" data-full="img/cleartrip/it-start-1-long.webp"><img src="img/cleartrip/it-start-1-long.webp" width="780" height="1846" loading="lazy" alt="Start, iteration 1"></button><h3>Iteration 1</h3><p>Three trip types.</p></li><li><button class="zoom" data-full="img/cleartrip/it-start-3-long.webp"><img src="img/cleartrip/it-start-3-long.webp" width="780" height="2354" loading="lazy" alt="Start, iteration 3"></button><h3>Iteration 3</h3><p>Four trip types with photos, and an option for people who are flexible.</p></li><li><button class="zoom" data-full="img/cleartrip/it-start-6-long.webp"><img src="img/cleartrip/it-start-6-long.webp" width="780" height="2380" loading="lazy" alt="Start, iteration 6"></button><h3>Iteration 6</h3><p>Cards that follow the current Cleartrip app.</p></li><li class="last"><button class="zoom" data-full="img/cleartrip/it-start-7-long.webp"><img src="img/cleartrip/it-start-7-long.webp" width="780" height="2578" loading="lazy" alt="Start, iteration 7"></button><h3>Iteration 7</h3><p>Added “I know where I’m going”, and a button that says what it will plan.</p></li></ol>
+    <ol class="itrow" role="tabpanel" id="i3" aria-labelledby="it3" hidden><li><button class="zoom" data-full="img/cleartrip/it-group-1-long.webp"><img src="img/cleartrip/it-group-1-long.webp" width="780" height="1778" loading="lazy" alt="Group, iteration 1"></button><h3>Iteration 1</h3><p>What the group wants, described in words.</p></li><li><button class="zoom" data-full="img/cleartrip/it-group-3-long.webp"><img src="img/cleartrip/it-group-3-long.webp" width="780" height="2226" loading="lazy" alt="Group, iteration 3"></button><h3>Iteration 3</h3><p>Dates that work, and what the group wants as counts.</p></li><li><button class="zoom" data-full="img/cleartrip/it-group-5-long.webp"><img src="img/cleartrip/it-group-5-long.webp" width="780" height="2406" loading="lazy" alt="Group, iteration 5"></button><h3>Iteration 5</h3><p>A line at the top with the date, replies and votes.</p></li><li class="last"><button class="zoom" data-full="img/cleartrip/it-group-7-long.webp"><img src="img/cleartrip/it-group-7-long.webp" width="780" height="2444" loading="lazy" alt="Group, iteration 7"></button><h3>Iteration 7</h3><p>That line is gone. A link opens the plan that works for everyone.</p></li></ol>
+    <p class="small">Click a screen to see its full length.</p>
+  </section>
+
+
+  <section class="sec" id="testing">
+    <div class="sh"><h2>User testing: what was confusing or missing.</h2><p>I tested the working prototype on a phone with two people and wrote down where they got stuck. Then I changed the design and updated the prototype.</p></div>
+    <div class="sess">
+      <div class="t who"><div><h3>A group coordinator</h3><p>Someone who plans trips for friends.</p></div><div><h3>A traveller going to Goa</h3><p>Someone who had already chosen the place.</p></div></div>
+      <figure class="t"><img src="img/cleartrip/testing-1.webp" width="960" height="976" loading="lazy" alt="A person answering the workation questions in the prototype on a phone"></figure>
+      <figure class="t"><img src="img/cleartrip/testing-2.webp" width="720" height="732" loading="lazy" alt="A person holding a phone with the budget dial open in the prototype"></figure>
+    </div>
+    <h3 class="sub">My notes from testing</h3>
+    <div class="noteps">
+      <button class="zoom" data-full="img/cleartrip/notes-3.webp"><img src="img/cleartrip/notes-3.webp" width="740" height="1000" loading="lazy" alt="Handwritten notes from testing, page 1"></button>
+      <button class="zoom" data-full="img/cleartrip/notes-2.webp"><img src="img/cleartrip/notes-2.webp" width="740" height="1000" loading="lazy" alt="Handwritten notes from testing, page 2"></button>
+      <button class="zoom" data-full="img/cleartrip/notes-1.webp"><img src="img/cleartrip/notes-1.webp" width="740" height="1000" loading="lazy" alt="Handwritten notes from testing, page 3"></button>
+    </div>
+    <h3 class="sub">What I changed</h3>
+    <div class="ftabs f7" role="tablist" aria-label="Changes after testing"><button role="tab" aria-selected="true" aria-controls="c0" id="ct0">Workation needs</button><button role="tab" aria-selected="false" aria-controls="c1" id="ct1" tabindex="-1">Dates</button><button role="tab" aria-selected="false" aria-controls="c2" id="ct2" tabindex="-1">Budget</button><button role="tab" aria-selected="false" aria-controls="c3" id="ct3" tabindex="-1">Comparing</button><button role="tab" aria-selected="false" aria-controls="c4" id="ct4" tabindex="-1">Transport</button><button role="tab" aria-selected="false" aria-controls="c5" id="ct5" tabindex="-1">Swapping</button><button role="tab" aria-selected="false" aria-controls="c6" id="ct6" tabindex="-1">Booking</button></div>
+    <div class="t trip-pan">
+      <div class="chg" role="tabpanel" id="c0" aria-labelledby="ct0"><div><h4>What I noted</h4><p class="said">Only one need at the stay could be picked. Someone may want a desk and power backup.</p><h4>What changed</h4><p class="now">The question now says “Choose all that apply”, so a desk, power backup and fast wifi can be picked together.</p></div><figure><figcaption>Before</figcaption><button class="zoom" data-full="img/cleartrip/work-before.webp"><img class="shot phone" src="img/cleartrip/work-before.webp" width="780" height="1688" loading="lazy" alt="Workation needs, before"></button></figure><figure class="aft"><figcaption>After</figcaption><button class="zoom" data-full="img/cleartrip/work-after.webp"><img class="shot phone" src="img/cleartrip/work-after.webp" width="780" height="1688" loading="lazy" alt="Workation needs, after"></button></figure></div>
+      <div class="chg" role="tabpanel" id="c1" aria-labelledby="ct1" hidden><div><h4>What I noted</h4><p class="said">The dates were picked automatically, with no way to add them by hand.</p><h4>What changed</h4><p class="now">A calendar. Tap the day you leave, then set how many days the trip is.</p></div><figure><figcaption>Before</figcaption><button class="zoom" data-full="img/cleartrip/dates-before.webp"><img class="shot phone" src="img/cleartrip/dates-before.webp" width="780" height="1688" loading="lazy" alt="Dates, before"></button></figure><figure class="aft"><figcaption>After</figcaption><button class="zoom" data-full="img/cleartrip/dates-after.webp"><img class="shot phone" src="img/cleartrip/dates-after.webp" width="780" height="1688" loading="lazy" alt="Dates, after"></button></figure></div>
+      <div class="chg" role="tabpanel" id="c2" aria-labelledby="ct2" hidden><div><h4>What I noted</h4><p class="said">The amount only had minus and plus. It could not be typed.</p><h4>What changed</h4><p class="now">Tap the amount to type it. The plan also lists what the amount covers: travel, stay and activities.</p></div><figure><figcaption>Before</figcaption><button class="zoom" data-full="img/cleartrip/budget-before.webp"><img class="shot phone" src="img/cleartrip/budget-before.webp" width="780" height="1688" loading="lazy" alt="Budget, before"></button></figure><figure class="aft"><figcaption>After</figcaption><button class="zoom" data-full="img/cleartrip/plan.webp"><img class="shot phone" src="img/cleartrip/plan.webp" width="780" height="1688" loading="lazy" alt="Budget, after"></button></figure></div>
+      <div class="chg" role="tabpanel" id="c3" aria-labelledby="ct3" hidden><div><h4>What I noted</h4><p class="said">The comparison was mixed up. One place showed travel by road, others by bus or train.</p><h4>What changed</h4><p class="now">Every place shows flight, train, bus and car. The one used in the plan is darker, and cost has its own row.</p></div><figure><figcaption>Before</figcaption><button class="zoom" data-full="img/cleartrip/places-before.webp"><img class="shot phone" src="img/cleartrip/places-before.webp" width="780" height="1688" loading="lazy" alt="Comparing, before"></button></figure><figure class="aft"><figcaption>After</figcaption><button class="zoom" data-full="img/cleartrip/places.webp"><img class="shot phone" src="img/cleartrip/places.webp" width="780" height="1688" loading="lazy" alt="Comparing, after"></button></figure></div>
+      <div class="chg" role="tabpanel" id="c4" aria-labelledby="ct4" hidden><div><h4>What I noted</h4><p class="said">It did not show which flight or train, or which airport or station.</p><h4>What changed</h4><p class="now">The flight number, times and the airport at each end, with the full journey one tap away.</p></div><figure><figcaption>Before</figcaption><button class="zoom" data-full="img/cleartrip/travel-before.webp"><img class="shot phone" src="img/cleartrip/travel-before.webp" width="780" height="1688" loading="lazy" alt="Transport, before"></button></figure><figure class="aft"><figcaption>After</figcaption><button class="zoom" data-full="img/cleartrip/travel-after.webp"><img class="shot phone" src="img/cleartrip/travel-after.webp" width="780" height="1688" loading="lazy" alt="Transport, after"></button></figure></div>
+      <div class="chg" role="tabpanel" id="c5" aria-labelledby="ct5" hidden><div><h4>What I noted</h4><p class="said">After picking an option the AI had not suggested, the button said “Back to plan”, which was confusing.</p><h4>What changed</h4><p class="now">The button says “Keep this change”, and undo names the stay it goes back to.</p></div><figure><figcaption>Before</figcaption><button class="zoom" data-full="img/cleartrip/swap-before.webp"><img class="shot phone" src="img/cleartrip/swap-before.webp" width="780" height="1688" loading="lazy" alt="Swapping, before"></button></figure><figure class="aft"><figcaption>After</figcaption><button class="zoom" data-full="img/cleartrip/swap-after.webp"><img class="shot phone" src="img/cleartrip/swap-after.webp" width="780" height="1688" loading="lazy" alt="Swapping, after"></button></figure></div>
+      <div class="chg" role="tabpanel" id="c6" aria-labelledby="ct6" hidden><div><h4>What I noted</h4><p class="said">Cleartrip is a booking app, so approving the trip should help book it as well.</p><h4>What changed</h4><p class="now">An approved plan now leads to booking. One person pays, or everyone pays their share.</p></div><figure class="aft"><figcaption>After: plan approved</figcaption><button class="zoom" data-full="img/cleartrip/approved.webp"><img class="shot phone" src="img/cleartrip/approved.webp" width="780" height="1688" loading="lazy" alt="Booking, plan approved"></button></figure><figure class="aft"><figcaption>After: booking</figcaption><button class="zoom" data-full="img/cleartrip/book.webp"><img class="shot phone" src="img/cleartrip/book.webp" width="780" height="1688" loading="lazy" alt="Booking, after"></button></figure></div>
+    </div>
+    <p class="small">I also let people leave from any city, and used the same words for “Let the AI suggest” in every trip type.</p>
+  </section>
+
+
+  <section class="sec" id="edge">
+    <div class="sh"><h2>Keep what works, and offer a clear next step.</h2><p>Results can be slow, friends may not reply and flights get cancelled. Each case says what happened and what can be done.</p></div>
+    <div class="lead">
+      <figure><button class="zoom" data-full="img/cleartrip/no-match.webp"><img class="shot phone" src="img/cleartrip/no-match.webp" width="488" height="1055" loading="lazy" alt="No matching trip"></button><figcaption><b>No matching trip</b>Says why nothing fits, then offers a nearby place, the bus or more budget</figcaption></figure>
+      <figure><button class="zoom" data-full="img/cleartrip/missing.webp"><img class="shot phone" src="img/cleartrip/missing.webp" width="488" height="1055" loading="lazy" alt="Some results are missing"></button><figcaption><b>Some results are missing</b>Keeps what is ready and doesn’t invent the rest</figcaption></figure>
+      <figure><button class="zoom" data-full="img/cleartrip/slow.webp"><img class="shot phone" src="img/cleartrip/slow.webp" width="488" height="1055" loading="lazy" alt="Taking longer than usual"></button><figcaption><b>Taking longer than usual</b>Finished results are saved, so you can leave</figcaption></figure>
+      <figure><button class="zoom" data-full="img/cleartrip/no-replies.webp"><img class="shot phone" src="img/cleartrip/no-replies.webp" width="488" height="1055" loading="lazy" alt="No replies yet"></button><figcaption><b>No replies yet</b>Planning can go on without waiting for friends</figcaption></figure>
+      <figure><button class="zoom" data-full="img/cleartrip/warning.webp"><img class="shot phone" src="img/cleartrip/warning.webp" width="488" height="1055" loading="lazy" alt="Warning before approval"></button><figcaption><b>Warning before approval</b>One problem to settle before the plan is approved</figcaption></figure>
+      <figure><button class="zoom" data-full="img/cleartrip/cancelled.webp"><img class="shot phone" src="img/cleartrip/cancelled.webp" width="488" height="1055" loading="lazy" alt="Flight cancelled"></button><figcaption><b>Flight cancelled</b>Keeps the stay and activities, and offers other flights</figcaption></figure>
+    </div>
+  </section>
+
+
+  <section class="sec" id="tradeoffs">
+    <div class="sh"><h2>What I traded off, and what is still open.</h2><p>The planner is a working prototype with sample data. It has been tested with two people, so it still needs more testing.</p></div>
+    <div class="trade">
+      <div class="t"><h3>Scope or completeness</h3><p>One strong group journey, plus a lighter weekend, workation and long-holiday path.</p></div>
+      <div class="t"><h3>Automation or control</h3><p>AI builds and adapts the plan. The person makes the final decisions.</p></div>
+      <div class="t"><h3>Speed or certainty</h3><p>Simulated results with clear labels, instead of implying live availability.</p></div>
+    </div>
+    <div class="status">
+      <div class="t"><h3>Working in the prototype</h3><ul><li>All four trip types, with friends or alone</li><li>The budget dial, swaps, locks and undo</li><li>Fixes, votes, approval and the booking steps</li></ul></div>
+      <div class="t"><h3>Not real yet</h3><ul><li>Prices, flights and stays are sample data</li><li>AI replies follow rules, not a live model</li><li>Bookings, payments and friends’ replies are simulated</li></ul></div>
+    </div>
+  </section>
+
+  <section class="sec" id="prototype">
+    <div class="pt">
+      <div><h2>Try the prototype.</h2><p>It works on a phone and on a computer. Use it here, or open it in a new tab.</p>
+        <h3>Things to try</h3>
+        <ul><li>Plan a weekend with friends, starting from an example</li><li>Lower the budget by ₹1,000 and see what changes</li><li>Open the timing warning and apply a fix</li><li>Press C on your keyboard to test what happens when things go wrong</li></ul>
+        <a class="vbtn" href="https://group-trip-planner-prototype.vercel.app" target="_blank" rel="noopener"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228,104a12,12,0,0,1-24,0V69l-59.51,59.51a12,12,0,0,1-17-17L187,52H152a12,12,0,0,1,0-24h64a12,12,0,0,1,12,12Zm-44,24a12,12,0,0,0-12,12v64H52V84h64a12,12,0,0,0,0-24H48A20,20,0,0,0,28,80V208a20,20,0,0,0,20,20H176a20,20,0,0,0,20-20V140A12,12,0,0,0,184,128Z"/></svg>Open the prototype</a></div>
+      <div class="tryit" data-src="https://group-trip-planner-prototype.vercel.app/"><img src="img/cleartrip/start.webp" width="780" height="1688" loading="lazy" alt="Start screen of the prototype"><button type="button" aria-label="Start the prototype here"><span class="vbtn"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M234.49,111.07,90.41,22.94A20,20,0,0,0,60,39.87V216.13a20,20,0,0,0,30.41,16.93l144.08-88.13a19.82,19.82,0,0,0,0-33.86ZM84,208.85V47.15L216.16,128Z"/></svg>Start here</span></button></div>
+    </div>
+  </section>
+</main>
+
+<a class="next-link" data-cursor="project" href="ai-trade.html">
+  <div class="next" data-name="Next project">
+    <div><p class="k">Next project</p><p class="nm">AI Trade Dashboard<sup>01</sup></p><p>A shared board for AI trade ideas</p></div>
+    <img src="img/covers/ai-trade-v3.jpg" width="460" height="277" alt="AI Trade Dashboard cover" loading="lazy">
+  </div>
+</a>
+
+<footer class="foot">
+  <div><p>Since we have come to the finish line, I believe we should get in touch. Drop me a hi!</p><a class="mail" href="mailto:siddheshapawade3@gmail.com">siddheshapawade3@gmail.com</a></div>
+  <div class="credits">
+    <p>Curated by <b>Siddhesha Pawade</b></p>
+    <p>Powered by coffee, claude and curiosity.</p>
+    <hr>
+    <div class="socials">
+      <a aria-label="LinkedIn" href="https://linkedin.com/in/siddhesha-pawade"><img src="img/v2/linkedin.svg" width="34" height="34" alt=""></a>
+      <a aria-label="Behance" href="https://behance.net/siddhesha_pawade" class="be">Bē</a>
+      <a aria-label="Instagram" href="#"><img src="img/v2/instagram.svg" width="34" height="34" alt=""></a>
+    </div>
+  </div>
+</footer>
+</div>
+</div>
+
+<dialog class="viewer" aria-label="Screen, full size"><button type="button" aria-label="Close">&times;</button><p></p></dialog>
+<dialog class="vid" aria-label="Video walkthrough"><button type="button" aria-label="Close">&times;</button><video controls playsinline preload="none" poster="https://group-trip-planner-prototype.vercel.app/video/cover.jpg" src="https://group-trip-planner-prototype.vercel.app/video/walkthrough.mp4"></video></dialog>
+<div class="cursor" aria-hidden="true"><svg viewBox="0 0 22 24"><path d="M2 1.5l17.5 9.2-7.6 1.9-3.6 7.4z" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg><span class="tag">You</span></div>
+<script src="site.js"></script>
+<script src="bento.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="scene.js"></script>
+<script>
+/* the walkthrough plays on this page, and the prototype loads in the phone only when asked */
+(function(){
+  var d=document.querySelector('.vid'),v=d.querySelector('video');
+  document.querySelector('[data-video]').addEventListener('click',function(e){if(!d.showModal||e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();d.showModal();var p=v.play();if(p)p.catch(function(){});});
+  d.addEventListener('click',function(e){if(e.target!==v)d.close();});
+  d.addEventListener('close',function(){v.pause();});
+  var l=document.querySelector('.tryit');
+  l.querySelector('button').addEventListener('click',function(){var f=document.createElement('iframe');f.title='Trip planner prototype';f.src=l.dataset.src;f.addEventListener('load',function(){f.focus();});l.innerHTML='';l.appendChild(f);});
+})();
+</script>
+</body>
+</html>
