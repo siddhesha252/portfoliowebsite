@@ -496,9 +496,6 @@
   .nav-qr:active{transform:scale(.97)}
 
   /* facts on every project card. Each fact has a left rule; the first 13px are clipped so a wrapped line never starts with one */
-  .rd-meta{display:flex;flex-wrap:wrap;row-gap:4px;margin-left:-13px;clip-path:inset(0 0 0 13px);font-weight:600;font-size:14px;line-height:1.4;color:var(--label)}
-  .rd-meta span{padding-left:12px;margin-right:12px;border-left:1px solid color-mix(in srgb,var(--blue) 28%,transparent);white-space:nowrap}
-  .details .rd-meta{margin-top:-6px;max-width:none;font-size:15px;line-height:1.4;color:var(--label)}
 
   /* Quick read */
   html:has(dialog.qr[open]){overflow:hidden}
@@ -625,8 +622,6 @@
   @media (max-width:1023px){
     .nav-qr{display:none}
     .rd-ctas .btn,.rd-ctas .btn-ghost{height:46px}
-    .rd-meta{font-size:13px}
-    .details .rd-meta{font-size:14px}
     .path{padding-top:24px;padding-bottom:80px}
     .path-sub{font-size:16px}
     .path-notes{display:none}
@@ -840,7 +835,7 @@ analyze()</p>
         <div class="ai-cover"><img src="img/covers/ai-trade-v3.jpg" alt="AI Trade Dashboard on a laptop"></div>
         <div class="ai-details">
           <p class="ai-meta"><span>01</span>AI RECOMMENDATIONS</p>
-          <h3>AI Trade Dashboard</h3><p class="rd-meta"><span>Solo design</span><span>2-week design project</span><span>Web dashboard</span></p>
+          <h3>AI Trade Dashboard</h3>
           <p class="ai-line">Meridian Desk, a shared board for AI trade ideas</p>
           <p class="ai-body">From the overnight suggestion to a signed-off trade. Each idea moves across one board, with the case, the tests and the sign-off opening beside it.</p>
           <div class="ai-foot"><div class="tags"><span>APPROVAL FLOW</span><span>DASHBOARD DESIGN</span></div><span class="ai-link">View case study →</span></div>
@@ -850,7 +845,7 @@ analyze()</p>
         <div class="ai-cover"><img src="img/covers/ally.jpg" alt="Ally dashboard on a laptop and phone"></div>
         <div class="ai-details">
           <p class="ai-meta"><span>02</span>AI ASSISTANT</p>
-          <h3>Ally</h3><p class="rd-meta"><span>Solo design</span><span>48-hour design task</span><span>Built around WhatsApp</span></p>
+          <h3>Ally</h3>
           <p class="ai-line">An AI copilot for a home bakery</p>
           <p class="ai-body">Ally answers routine WhatsApp questions from verified data and stops at anything that would commit Lakshmi to a price, a date or an order.</p>
           <div class="ai-foot"><div class="tags"><span>ERROR RECOVERY</span><span>WEB + MOBILE</span></div><span class="ai-link">View case study →</span></div>
@@ -860,7 +855,7 @@ analyze()</p>
         <div class="ai-cover"><img src="img/covers/cleartrip.jpg" alt="Plan a Trip screens"></div>
         <div class="ai-details">
           <p class="ai-meta"><span>03</span>AGENTIC AI</p>
-          <h3>Plan a Trip</h3><p class="rd-meta"><span>Solo design</span><span>1 week</span><span>Working prototype</span></p>
+          <h3>Plan a Trip</h3>
           <p class="ai-line">An AI trip planner for the Cleartrip app</p>
           <p class="ai-body">Describe a trip once and get travel, stay and activities as one plan. Friends add private budgets, and every part can be changed before it is approved.</p>
           <div class="ai-foot"><div class="tags"><span>AI UX</span><span>USER TESTING</span></div><span class="ai-link">View case study →</span></div>
@@ -874,21 +869,27 @@ analyze()</p>
     <div class="projects">
       <a class="proj" href="siama.html" data-cursor="project">
         <div class="cover"><img src="img/covers/siama-v2.jpg" alt="SIAMA dashboard on a laptop"></div>
-        <div class="details"><h3>SIAMA</h3><p class="rd-meta"><span>Solo design and code</span><span>6-month thesis</span><span>Live web platform</span></p>
+        <div class="details"><h3>SIAMA</h3>
           <p><b>Making craft education more contextual and connected</b>Toolkit that helps craft educators understand the people, practices and markets surrounding Indian crafts. I transformed an existing prototype into a more structured, persistent and insight-driven experience.</p>
           <div class="tags"><span>SYSTEM DESIGN</span><span>INFO VISUALIZATION</span></div></div>
       </a>
       <a class="proj" href="trackit-household.html" data-cursor="project">
         <div class="cover"><img src="img/covers/trackit-v2.jpg" alt="TrackIt app screens"></div>
-        <div class="details"><h3>TrackIt</h3><p class="rd-meta"><span>Group course project</span><span>Extended solo</span><span>iOS app</span></p>
-          <p><b>Shared splits, budgets and an AI assistant</b>I designed these on my own as a personal project. TrackIt began as a group course project with bills and batch payments.</p>
-          <div class="tags"><span>UI UX</span><span>AI UX</span></div></div>
+        <div class="details"><h3>TrackIt</h3>
+          <p><b>Shared expenses and budgets for flatmates</b>An app for people who share a flat. Split rent, groceries and bills, plan the monthly budget and see where the money goes. The AI assistant reads receipts and drafts the budget, and you confirm it.</p>
+          <div class="tags"><span>FINTECH APP</span><span>UI UX</span><span>AI UX</span></div></div>
       </a>
       <a class="proj" href="signease.html" data-cursor="project">
         <div class="cover"><img src="img/covers/signease-v3.jpg" alt="Signease app screens"></div>
-        <div class="details"><h3>Signease</h3><p class="rd-meta"><span>Solo design</span><span>Field research</span><span>Mobile app</span></p>
+        <div class="details"><h3>Signease</h3>
           <p><b>Bridging communication through Indian Sign Language</b>An accessibility-focused ecosystem designed to bring Deaf and hearing people closer through Indian Sign Language.</p>
           <div class="tags"><span>UI UX</span><span>ACCESSIBILITY</span></div></div>
+      </a>
+      <a class="proj" href="presscommons.html" data-cursor="project">
+        <div class="cover"><img src="img/covers/presscommons.jpg" alt="PressCommons on a laptop and phone"></div>
+        <div class="details"><h3>PressCommons</h3>
+          <p><b>A shared home for independent journalism</b>A concept for independent journalists in India: a publisher-owned home for stories, a News Facts label on each one, and a record when a platform restricts them.</p>
+          <div class="tags"><span>NEW MEDIA DESIGN</span><span>SERVICE DESIGN</span></div></div>
       </a>
     </div>
     <a class="all-work" href="work.html">All work in one place <span aria-hidden="true">→</span></a>
@@ -1086,7 +1087,7 @@ analyze()</p>
         <li><a href="ally.html"><img src="img/covers/ally.jpg" alt=""><div><b>Ally</b><span>An AI copilot that stops at anything that commits the owner. 48-hour task.</span></div></a></li>
         <li><a href="siama.html"><img src="img/covers/siama-v2.jpg" alt=""><div><b>SIAMA</b><span>A planning platform I designed and coded. 6-month thesis.</span></div></a></li>
       </ol>
-      <a class="qr-all" href="work.html">All six case studies →</a>
+      <a class="qr-all" href="work.html">All seven case studies →</a>
       <h3>What I do</h3>
       <div class="qr-skills"><span>User research</span><span>Information architecture</span><span>User flows</span><span>Prototyping</span><span>Usability testing</span><span>Accessibility</span><span>Design systems</span><span>Data visualization</span></div>
       <p class="qr-tools"><b>Tools:</b> Figma, Framer, Python, HTML/CSS</p>
