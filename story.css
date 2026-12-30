@@ -143,7 +143,7 @@ summary::-webkit-details-marker{display:none}
 
 
 .ftabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-bottom:14px}
-.ftabs button{display:flex;align-items:center;gap:11px;text-align:left;padding:13px 15px;border:1px solid var(--line);border-radius:16px;background:#fff;color:var(--ink);font:700 14.5px/1.3 Manrope,sans-serif;cursor:pointer}
+.ftabs button{display:flex;align-items:center;gap:11px;text-align:left;padding:13px 15px;border:1px solid var(--line);border-radius:16px;background:#fff;color:var(--ink);font:700 14.5px/1.3 "Host Grotesk",sans-serif;cursor:pointer}
 .ftabs svg{flex:none;width:21px;height:21px;color:var(--blue)}
 .ftabs button:hover{border-color:var(--blue)}
 .ftabs button[aria-selected=true]{background:var(--blue);border-color:var(--blue);color:#fff}

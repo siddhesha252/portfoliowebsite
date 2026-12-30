@@ -16,7 +16,7 @@
   --shadow:0 1px 2px rgba(42,42,79,.06),0 18px 40px -16px rgba(42,42,79,.22);
   position:relative;isolation:isolate;display:flex;flex-direction:column;
   background:url(img/cs/29cfc1c143f1.png) 0 0/22px 22px repeat,#fff;
-  color:var(--ink);font-family:Manrope,sans-serif;
+  color:var(--ink);font-family:"Host Grotesk",sans-serif;
 }
 .cs .dot-fade{position:absolute;left:0;right:0;top:560px;bottom:0;z-index:-1;pointer-events:none;
   background:linear-gradient(180deg,rgba(255,255,255,0) 0,#fff 420px,#fff 100%)}

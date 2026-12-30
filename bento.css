@@ -1,5 +1,5 @@
 /* Shared layout for case studies: interactive bento. */
-.xc{--disp:"Bricolage Grotesque",Manrope,sans-serif;--tile:#fff;--r:24px;--night:#10142a;color:var(--ink);font-family:Manrope,sans-serif}
+.xc{--disp:"Host Grotesk",sans-serif;--tile:#fff;--r:24px;--night:#10142a;color:var(--ink);font-family:"Host Grotesk",sans-serif}
 .xc *{box-sizing:border-box}
 .xc h1,.xc h2,.xc h3,.xc h4,.xc p,.xc ol,.xc ul,.xc figure,.xc dl,.xc dd{margin:0}
 .xc ul,.xc ol{padding:0;list-style:none}
@@ -199,7 +199,7 @@ button.zoom:focus-visible,.xc button:focus-visible,.xc input:focus-visible{outli
 .next{display:flex;justify-content:space-between;align-items:center;gap:40px;padding:64px 80px 96px;border-top:1px solid var(--line);margin-top:96px}
 .next .k{font-size:15px;font-weight:600;color:var(--muted)}
 .next .nm{font-family:var(--disp);font-size:84px;font-weight:700;letter-spacing:-.03em;line-height:1.1}
-.next sup{font-size:18px;font-family:Manrope}
+.next sup{font-size:18px;font-family:"Host Grotesk"}
 .next img{border-radius:20px;width:460px}
 
 .viewer{border:0;padding:0;background:transparent;max-width:min(1400px,94vw)}
@@ -261,7 +261,7 @@ button.zoom:focus-visible,.xc button:focus-visible,.xc input:focus-visible{outli
 .measure .ok{color:#1f8a52;font-weight:800}
 .measure .no{color:var(--muted)}
 .measure tr.us td{background:var(--tint)}
-.measure td:nth-child(2).plain{font-family:Manrope,sans-serif;font-size:15px;font-weight:600;color:var(--ink);white-space:normal}
+.measure td:nth-child(2).plain{font-family:"Host Grotesk",sans-serif;font-size:15px;font-weight:600;color:var(--ink);white-space:normal}
 .person .q{font-size:17px;font-weight:700;line-height:1.4}
 .person.main{border:2px solid var(--blue)}
 .minis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:14px}

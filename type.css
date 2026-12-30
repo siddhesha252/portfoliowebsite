@@ -1,0 +1,36 @@
+/* Type for the whole site (2026-12-30): Host Grotesk everywhere, with the girl's face beside the "Sidd" logo.
+   Every page loads this file last, so sizes and weights set here win over the page's own styles. */
+
+h1,h2,h3,h4,.fact,.statement,.end-big,.r-title{font-weight:500!important;letter-spacing:-.035em!important}
+h1 b,h2 b,h3 b{font-weight:600!important}
+h3,h4,.wk h2,.path-list b{font-weight:500!important;letter-spacing:-.015em!important}
+.wk-name{font-weight:500!important;letter-spacing:-.035em!important}
+.btn,.btn-ghost{font-weight:600}
+
+/* home hero */
+.hello{margin-bottom:10px;font-size:30px!important;line-height:1.5!important;font-weight:400!important;letter-spacing:-.01em!important}
+.fact{font-size:clamp(36px,4vw,60px)!important;line-height:1.2!important}
+.fc-copy .t{letter-spacing:0}
+
+/* places that used the handwriting font: plain, straight and a little smaller */
+.center h2,.a-eyebrow,.qr-top p,.path-notes span,.end-big .hand,.hand,.fc-hint p,.polaroid figcaption,.print figcaption,.about-tag span{letter-spacing:-.01em!important}
+.a-eyebrow{font-size:24px!important}
+.center h2{font-size:40px!important}
+.fc-hint p{margin:3px 0 0 4px;font-size:17px!important;font-weight:500}
+.qr-facts dt{font-size:16px!important}
+.path-notes span{font-size:18px!important}
+.end-big .hand{rotate:0deg!important;font-size:1em!important}
+.pg h1 .hand{transform:none!important}
+.polaroid figcaption,.about-tag span{font-size:16px!important}
+
+/* logo: face + name */
+.brand{display:flex;align-items:center;gap:8px;width:auto;height:44px}
+.brand .face{display:block;flex:none;width:42px;height:42px}
+.brand .name{position:static!important;font-size:24px!important;line-height:1!important;font-weight:500!important;letter-spacing:-.02em!important}
+
+@media (max-width:760px){
+  .hello{font-size:24px!important}
+  .fact{font-size:clamp(28px,7.6vw,46px)!important}
+  .brand{height:40px}
+  .brand .face{width:36px;height:36px}
+}
