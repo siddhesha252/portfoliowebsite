@@ -31,3 +31,7 @@
   .z .ft{display:grid;grid-template-columns:1fr 1fr}
 }
 @media (min-width:521px) and (max-width:900px){.xc .z .b-cover.scene{max-width:440px}.xc .z .art{margin-top:-90px}}
+.sec figure.walk{display:block;width:100%;max-width:1040px;margin:0;padding:0;background:none;border:0;border-radius:0}
+.sec figure.walk video{display:block;width:100%;max-width:none;height:auto;aspect-ratio:16/9;border-radius:22px;background:#3143d3}
+.walk video:focus-visible{outline:2px solid #3346d3;outline-offset:3px}
+.sec figure.walk figcaption{padding:0;text-align:left;margin-top:10px;font-size:14px;color:#4f566e}
