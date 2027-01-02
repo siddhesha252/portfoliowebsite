@@ -18,7 +18,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@300..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="type.css">
 <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="trackit-open.css">
+<link rel="stylesheet" href="trackit-open.css?v=9">
 </head>
 <body>
 <div class="site">
@@ -29,7 +29,7 @@
   <nav><a href="./">Home</a><a class="on" href="work.html">Work</a><a href="./#about">About</a><a href="playground.html">Playground</a><a href="resume_siddhesha.pdf" download>Resume</a></nav>
 </header>
 
-<section class="hero z"><div class="in"><div class="g"><div><p class="cr"><a href="work.html">Work</a> / TrackIt</p><h1>TrackIt</h1><h2>Money at home, without the awkward “who paid for this?”</h2><p class="ds" style="margin-bottom:12px">A household finance app with splits, budgets and an AI assistant.</p><p class="me">I designed the splits, budgets, payment patterns and all the AI features on my own. The first version, with bills and batch payments, was a group project of four.</p><div class="ln"><a class="go" href="https://trackit-prototype.vercel.app" target="_blank" rel="noopener">Try the prototype</a><a href="https://behance.net/siddhesha_pawade" target="_blank" rel="noopener">Full case study on Behance →</a></div></div><div class="stage"><div class="b-cover scene s-phone" role="img" aria-label="TrackIt home screen on a phone, with cards for an AI draft budget of ₹40,000 for December, a shared grocery split, and a shopping budget alert.">
+<section class="hero z"><div class="in"><div class="g"><div><p class="cr"><a href="work.html">Work</a> / TrackIt</p><h1>TrackIt</h1><h2>All your home expenses in one place.</h2><p class="ds">A finance app for people sharing a flat or a home, with splits, budgets and an AI assistant.</p><div class="ln"><a class="go" href="https://trackit-prototype.vercel.app" target="_blank" rel="noopener">Try the prototype</a><a class="see" href="#walkthrough"><svg aria-hidden="true" viewBox="0 0 256 256" width="20" height="20" fill="currentColor"><path d="M128,20A108,108,0,1,0,236,128,108.12,108.12,0,0,0,128,20Zm0,192a84,84,0,1,1,84-84A84.09,84.09,0,0,1,128,212Zm-20-44V88l60,40Z"/></svg>Watch the walkthrough</a></div></div><div class="stage"><div class="b-cover scene s-phone" role="img" aria-label="TrackIt home screen on a phone, with cards for an AI draft budget of ₹40,000 for December, a shared grocery split, and a shopping budget alert.">
     <div class="sc-in">
       <div class="fp sc-dev"><img src="img/trackit-flow/1-home.webp" width="750" height="1624" fetchpriority="high" alt=""></div>
       <div class="sc-card c1" data-depth="7"><div class="sc-pop"><div class="sc-face"><div class="sc-top"><img src="img/hero/trackit-ai.webp" width="57" height="57" alt=""><div><b>TrackIt AI</b><small>December draft</small></div></div><strong>₹ 40,000</strong><div class="sc-bar"><i style="flex:138;background:#cfd1d6"></i><i style="flex:81;background:#969fe6"></i><i style="flex:34;background:#dd9a37"></i><i style="flex:36;background:#2a9d86"></i><i style="flex:53;background:#c8c6ec"></i><i style="flex:60;background:#5a63c4"></i></div></div></div></div>
@@ -66,7 +66,7 @@
 
   <section class="sec" id="solution">
     <div class="sh"><p class="lab">Solution</p><h2>One app for the household’s month.</h2><p>Split shared expenses, plan a budget and organise recurring bills without moving between apps. The AI explains spending and drafts budgets and splits. Each bill is paid through a UPI app people already use, so TrackIt never holds money.</p></div>
-    <h3 class="sub">Walkthrough</h3>
+    <h3 class="sub" id="walkthrough">Walkthrough</h3>
     <figure class="walk"><video controls preload="none" playsinline width="1920" height="1080" poster="video/trackit-walkthrough.webp" aria-label="TrackIt walkthrough, 2 minutes 34 seconds, with voice and captions"><source src="video/trackit-walkthrough.mp4" type="video/mp4"><a href="video/trackit-walkthrough.mp4">Download the walkthrough video</a></video><figcaption>2 min 34 s, with sound and captions.</figcaption></figure>
     <h3 class="sub">Three product principles</h3>
     <div class="prin">
@@ -74,6 +74,8 @@
       <div class="t"><img src="img/trackit2/autopay-settings.png" width="375" height="812" loading="lazy" alt="Auto-pay settings with a limit per payment" style="object-position:0 34%"><h3>Automation with control</h3><p>People review, set limits and approve. Nothing is paid or saved without their yes.</p></div>
       <div class="t"><img src="img/trackit2/triggers.png" width="375" height="812" loading="lazy" alt="Spending triggers screen" style="object-position:0 45%"><h3>Insights that lead to action</h3><p>Each spending pattern comes with something to do about it, not only a chart.</p></div>
     </div>
+    <h3 class="sub">What I worked on</h3>
+    <p class="credit">I designed the splits, budgets, payment patterns and all the AI features on my own. The first version, with bills and batch payments, was a group project of four.</p>
     <div class="mypart">
       <div class="t"><p class="lab">With the team of 4</p><h3>The first version</h3><p>Bills, the monthly basket and the first payment flow.</p></div>
       <div class="t solo"><p class="lab">On my own</p><h3>Everything after it</h3><ul><li>Splits for shared bills and expenses</li><li>Budgets</li><li>Spending triggers and payment patterns</li><li>All three AI features: Plan with AI, Split with AI and Ask AI</li></ul></div>
@@ -88,6 +90,14 @@
       <div class="t"><h3>Competitor review</h3><p>Five apps people already have, compared for gaps and trust issues.</p></div>
       <div class="t"><h3>Affinity mapping</h3><p>Five themes that became the app’s structure.</p></div>
     </div>
+    <h3 class="sub">Five themes from affinity mapping</h3>
+    <ul class="themes">
+      <li><h4>Automation and efficiency</h4><ul><li>One-click payment</li><li>Batch payments</li><li>Auto reminders</li></ul></li>
+      <li><h4>Control and flexibility</h4><ul><li>Spending limits</li><li>Edit or cancel</li><li>Variable bill tracking</li></ul></li>
+      <li><h4>Tracking and transparency</h4><ul><li>Bill history</li><li>Payment review</li><li>Expense overview</li></ul></li>
+      <li><h4>Trust and security</h4><ul><li>Verified transactions</li><li>Reassurance messages</li><li>Secure sign-in</li></ul></li>
+      <li><h4>Insights and awareness</h4><ul><li>Expense analytics</li><li>Monthly trends</li><li>Receipts and proof</li></ul></li>
+    </ul>
     <h3 class="sub">What existing apps do, and what TrackIt does about it</h3>
     <div class="t measure comp">
       <table>
@@ -129,6 +139,13 @@
         <div class="id"><h3>Isha &amp; Karan</h3><dl><div><dt>Age</dt><dd>27 and 29</dd></div><div><dt>Profession</dt><dd>Both working</dd></div><div><dt>Needs</dt><dd>One shared budget</dd></div></dl></div>
         <div class="pan"><h4>Behaviour</h4><ul><li>Just moved to a new city together</li><li>Pay bills from two different accounts</li></ul><h4>Goals</h4><ul><li>Plan rent, bills and savings together</li><li>Know who has paid what</li></ul><h4>Pain points</h4><ul><li>Unsure what a month costs in a new city</li><li>A bill gets paid twice, or not at all</li></ul><p class="got"><b>In TrackIt</b>A household budget drafted with AI, and shared bills</p></div></article>
     </div>
+    <h3 class="sub">Empathy map</h3>
+    <div class="emap">
+      <section><h4>Says</h4><ul><li class="neha"><img src="img/trackit-people/neha.webp" width="700" height="672" loading="lazy" alt=""><p><b>Neha</b>“Who paid for the groceries last time?”</p></li><li class="rohan"><img src="img/trackit-people/rohan.webp" width="700" height="672" loading="lazy" alt=""><p><b>Rohan</b>“Show me what’s due, what’s paid and what’s coming up.”</p></li><li class="couple"><img src="img/trackit-people/couple.webp" width="700" height="672" loading="lazy" alt=""><p><b>Isha &amp; Karan</b>“I want everything in one place.”</p></li></ul></section>
+      <section><h4>Thinks</h4><ul><li class="neha"><img src="img/trackit-people/neha.webp" width="700" height="672" loading="lazy" alt=""><p><b>Neha</b>I don’t want to keep asking my friends for money.</p></li><li class="rohan"><img src="img/trackit-people/rohan.webp" width="700" height="672" loading="lazy" alt=""><p><b>Rohan</b>I need control, but I also want automation.</p></li><li class="couple"><img src="img/trackit-people/couple.webp" width="700" height="672" loading="lazy" alt=""><p><b>Isha &amp; Karan</b>We should be saving something every month.</p></li></ul></section>
+      <section><h4>Does</h4><ul><li class="neha"><img src="img/trackit-people/neha.webp" width="700" height="672" loading="lazy" alt=""><p><b>Neha</b>Works out everyone’s share in the group chat.</p></li><li class="rohan"><img src="img/trackit-people/rohan.webp" width="700" height="672" loading="lazy" alt=""><p><b>Rohan</b>Sets phone reminders instead of trusting auto-pay.</p></li><li class="couple"><img src="img/trackit-people/couple.webp" width="700" height="672" loading="lazy" alt=""><p><b>Isha &amp; Karan</b>Pays bills from two accounts, then checks who paid what.</p></li></ul></section>
+      <section><h4>Feels</h4><ul><li class="neha"><img src="img/trackit-people/neha.webp" width="700" height="672" loading="lazy" alt=""><p><b>Neha</b>Awkward about asking for money back.</p></li><li class="rohan"><img src="img/trackit-people/rohan.webp" width="700" height="672" loading="lazy" alt=""><p><b>Rohan</b>Nervous about missing a payment.</p></li><li class="couple"><img src="img/trackit-people/couple.webp" width="700" height="672" loading="lazy" alt=""><p><b>Isha &amp; Karan</b>Unsure what a month in the new city should cost.</p></li></ul></section>
+    </div>
     <p class="t oppo" style="margin-top:14px">No roles inside a household: everyone can add bills, expenses and splits. A bank connection belongs to the person who made it.</p>
   </section>
 
@@ -151,10 +168,19 @@
       <div role="tabpanel" id="fm4" aria-labelledby="ft4" hidden><p class="fdesc">Imports, manual expenses and upcoming bills together, ending in a budget the user confirms.</p><ol class="fg" style="--n:8"><li class="nd" style="grid-column:1;--i:0"><span class="ic"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M236,208a12,12,0,0,1-12,12H32a12,12,0,0,1-12-12V48a12,12,0,0,1,24,0v99l43.51-43.52a12,12,0,0,1,17,0L128,127l43-43H160a12,12,0,0,1,0-24h40a12,12,0,0,1,12,12v40a12,12,0,0,1-24,0V101l-51.51,51.52a12,12,0,0,1-17,0L96,129,44,181v15H224A12,12,0,0,1,236,208Z"/></svg></span><b>Insights</b></li><li class="arc" style="grid-column:1/7;--s:6"><span>Or open the planner from Budget<i>, on to AI Budget Planner</i></span></li><li class="nd" style="grid-column:2;--i:1"><span class="ic"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M128,20A108,108,0,1,0,236,128,108.12,108.12,0,0,0,128,20Zm12,24.87A84,84,0,0,1,194,76.07L140,107.22ZM50,159.17a83.94,83.94,0,0,1,66-114.3v76.2ZM128,212a83.88,83.88,0,0,1-65.95-32.07L206,96.83A84,84,0,0,1,128,212Z"/></svg></span><b>Spending by category</b><em class="x">Incomplete data is pointed out</em></li><li class="nd" style="grid-column:3;--i:2"><span class="ic"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M219.71,117.38a12,12,0,0,0-7.25-8.52L161.28,88.39l10.59-70.61a12,12,0,0,0-20.64-10l-112,120a12,12,0,0,0,4.31,19.33l51.18,20.47L84.13,238.22a12,12,0,0,0,20.64,10l112-120A12,12,0,0,0,219.71,117.38ZM113.6,203.55l6.27-41.77a12,12,0,0,0-7.41-12.92L68.74,131.37,142.4,52.45l-6.27,41.77a12,12,0,0,0,7.41,12.92l43.72,17.49Z"/></svg></span><b>Spending triggers</b></li><li class="nd" style="grid-column:4;--i:3"><span class="ic"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M160.49,136.49,145,152l15.52,15.51a12,12,0,0,1-17,17L128,169l-15.51,15.52a12,12,0,0,1-17-17L111,152,95.51,136.49a12,12,0,1,1,17-17L128,135l15.51-15.52a12,12,0,1,1,17,17ZM228,48V208a20,20,0,0,1-20,20H48a20,20,0,0,1-20-20V48A20,20,0,0,1,48,28H68V24a12,12,0,0,1,24,0v4h72V24a12,12,0,0,1,24,0v4h20A20,20,0,0,1,228,48ZM52,52V76H204V52H188a12,12,0,0,1-24,0H92a12,12,0,0,1-24,0ZM204,204V100H52V204Z"/></svg></span><b>Overspending days</b></li><li class="nd" style="grid-column:5;--i:4"><span class="ic"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M248.92,104,215.3,66.62A20,20,0,0,0,200.44,60H140V32a12,12,0,0,0-24,0V60H40A20,20,0,0,0,20,80v64a20,20,0,0,0,20,20h76v60a12,12,0,0,0,24,0V164h60.44a20,20,0,0,0,14.86-6.62L248.92,120A12,12,0,0,0,248.92,104Zm-50.26,36H44V84H198.66l25.2,28Z"/></svg></span><b>Alternative plans</b></li><li class="nd" style="grid-column:6;--i:5"><span class="ic"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M199,125.31l-49.88-18.39L130.69,57a19.92,19.92,0,0,0-37.38,0L74.92,106.92,25,125.31a19.92,19.92,0,0,0,0,37.38l49.88,18.39L93.31,231a19.92,19.92,0,0,0,37.38,0l18.39-49.88L199,162.69a19.92,19.92,0,0,0,0-37.38Zm-63.38,35.16a12,12,0,0,0-7.11,7.11L112,212.28l-16.47-44.7a12,12,0,0,0-7.11-7.11L43.72,144l44.7-16.47a12,12,0,0,0,7.11-7.11L112,75.72l16.47,44.7a12,12,0,0,0,7.11,7.11L180.28,144ZM140,40a12,12,0,0,1,12-12h12V16a12,12,0,0,1,24,0V28h12a12,12,0,0,1,0,24H188V64a12,12,0,0,1-24,0V52H152A12,12,0,0,1,140,40ZM252,88a12,12,0,0,1-12,12h-4v4a12,12,0,0,1-24,0v-4h-4a12,12,0,0,1,0-24h4V72a12,12,0,0,1,24,0v4h4A12,12,0,0,1,252,88Z"/></svg></span><b>AI Budget Planner</b><em class="x">No history: it asks, it doesn’t invent</em></li><li class="nd" style="grid-column:7;--i:6"><span class="ic"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M230.14,70.54,185.46,25.85a20,20,0,0,0-28.29,0L33.86,149.17A19.85,19.85,0,0,0,28,163.31V208a20,20,0,0,0,20,20H92.69a19.86,19.86,0,0,0,14.14-5.86L230.14,98.82a20,20,0,0,0,0-28.28ZM91,204H52V165l84-84,39,39ZM192,103,153,64l18.34-18.34,39,39Z"/></svg></span><b>Review and edit</b><em class="x">Over available funds: suggests what to cut</em></li><li class="nd end" style="grid-column:8;--i:7"><span class="ic"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M176.49,95.51a12,12,0,0,1,0,17l-56,56a12,12,0,0,1-17,0l-24-24a12,12,0,1,1,17-17L112,143l47.51-47.52A12,12,0,0,1,176.49,95.51ZM236,128A108,108,0,1,1,128,20,108.12,108.12,0,0,1,236,128Zm-24,0a84,84,0,1,0-84,84A84.09,84.09,0,0,0,212,128Z"/></svg></span><b>Confirm and save</b></li></ol></div>
       <p class="fkey"><span class="k1">Main path</span><span class="k2">Another way through</span><span class="k3">Needs attention</span><span class="k4">Rule or option</span></p>
     </div>
+    <h3 class="sub">Wireframes</h3>
+    <p class="credit">The first version started in grey boxes, so we could settle the order of things on each screen before choosing colours.</p>
+    <div class="wires" tabindex="0" role="group" aria-label="Five wireframes from the first version">
+      <figure><img src="img/trackit-wireframes/home.webp" width="375" height="812" loading="lazy" alt="Wireframe of the Home screen"><figcaption><b>Home</b>What is due this month comes first</figcaption></figure>
+      <figure><img src="img/trackit-wireframes/schedule.webp" width="375" height="812" loading="lazy" alt="Wireframe of the Schedule screen"><figcaption><b>Schedule</b>Due dates on a calendar</figcaption></figure>
+      <figure><img src="img/trackit-wireframes/add-expense.webp" width="375" height="812" loading="lazy" alt="Wireframe of the Add expense screen"><figcaption><b>Add expense</b>Category first, then the amount</figcaption></figure>
+      <figure><img src="img/trackit-wireframes/bank-account.webp" width="375" height="812" loading="lazy" alt="Wireframe of the Bank account screen"><figcaption><b>Bank account</b>Where bills are paid from</figcaption></figure>
+      <figure><img src="img/trackit-wireframes/transactions.webp" width="375" height="812" loading="lazy" alt="Wireframe of the Transactions screen"><figcaption><b>Transactions</b>Every payment in one list</figcaption></figure>
+    </div>
   </section>
 
   <section class="sec" id="decisions">
-    <div class="sh"><p class="lab">Decisions</p><h2>Key design decisions and their trade-offs.</h2><p>Six decisions shaped how TrackIt handles shared money, AI, payments and data. Each one shows what I decided against and what it costs.</p></div>
+    <div class="sh"><p class="lab">Decisions</p><h2>Key design decisions and their trade-offs.</h2><p>Seven decisions shaped how TrackIt handles shared money, AI, payments and data. Each one shows what I decided against and what it costs.</p></div>
     <div class="dec">
       <div class="dlist" role="tablist" aria-label="Decisions">
         <button role="tab" aria-selected="true" aria-controls="d1" id="dt1"><b>A</b><span>Make the household the unit</span></button>
@@ -163,6 +189,7 @@
         <button role="tab" aria-selected="false" aria-controls="d2" id="dt2" tabindex="-1"><b>D</b><span>Review the month in one basket</span></button>
         <button role="tab" aria-selected="false" aria-controls="d6" id="dt6" tabindex="-1"><b>E</b><span>Approve auto-pay once a month, with a limit</span></button>
         <button role="tab" aria-selected="false" aria-controls="d3" id="dt3" tabindex="-1"><b>F</b><span>Bank data is optional and checked by the user</span></button>
+        <button role="tab" aria-selected="false" aria-controls="d7" id="dt7" tabindex="-1"><b>G</b><span>Pay from the bank account, not a wallet</span></button>
       </div>
       <div>
         <div class="t dview" role="tabpanel" id="d1" aria-labelledby="dt1">
@@ -188,6 +215,10 @@
         <div class="t dview" role="tabpanel" id="d3" aria-labelledby="dt3" hidden>
           <div class="duo ph"><figure><span class="k">Review consent</span><img class="shot phone" src="img/trackit2/consent.png" width="375" height="812" loading="lazy" alt="Review consent"></figure><figure><span class="k">Review categories</span><img class="shot phone" src="img/trackit2/categories-review.png" width="375" height="812" loading="lazy" alt="Review categories"></figure></div>
           <dl><div class="w"><dt>Instead of</dt><dd>Depending on bank import as the only source of data.</dd></div><div class="y"><dt>In TrackIt</dt><dd>Optional bank import with a consent screen and a review of categories, plus typing and statement upload.</dd></div><div><dt>Why</dt><dd>Bank descriptions can be unclear, and not everyone will connect a bank on day one.</dd></div><div><dt>Trade-off</dt><dd>Typing takes more effort. Both ways stay, so there is more to design and maintain.</dd></div></dl>
+        </div>
+        <div class="t dview" role="tabpanel" id="d7" aria-labelledby="dt7" hidden>
+          <div class="duo ph"><figure><span class="k">Pay with</span><img class="shot phone" src="img/trackit2/pay-with.png" width="375" height="812" loading="lazy" alt="Pay with"></figure><figure><span class="k">Waiting for the bank</span><img class="shot phone" src="img/trackit2/waiting.png" width="375" height="812" loading="lazy" alt="Waiting for the bank"></figure></div>
+          <dl><div class="w"><dt>Instead of</dt><dd>A TrackIt wallet that people top up first. One balance would have made paying everything in one tap easy.</dd></div><div class="y"><dt>In TrackIt</dt><dd>No wallet and no stored money. Each bill is paid from the person’s own account, by UPI, bank or card.</dd></div><div><dt>Why</dt><dd>People told me they won’t keep a month of household money in a wallet. UPI has also passed wallets in both number and value of payments. <a href="https://www.pwc.in/industries/financial-services/fintech/dp/changing-preferences-upis-dominance-over-digital-wallets-in-the-payments-market.html" target="_blank" rel="noopener">PwC India</a></dd></div><div><dt>Trade-off</dt><dd>TrackIt depends on the bank’s answer, so a payment can be pending, and the app has to explain that clearly.</dd></div></dl>
         </div>
       </div>
     </div>
@@ -326,6 +357,7 @@
 
 <dialog class="viewer" aria-label="Screen, full size"><button type="button" aria-label="Close">&times;</button><p></p></dialog>
 <div class="cursor" aria-hidden="true"><svg viewBox="0 0 22 24"><path d="M2 1.5l17.5 9.2-7.6 1.9-3.6 7.4z" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg><span class="tag">You</span></div>
+<script>document.querySelector(".z .see").addEventListener("click",function(){var p=document.querySelector(".walk video").play();if(p)p.catch(function(){})})</script>
 <script src="site.js"></script>
 <script src="bento.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
