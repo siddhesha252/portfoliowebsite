@@ -12,7 +12,7 @@
 <style>
   /* Work: every case study on one page, led by who it was designed for */
   .wk{position:relative;isolation:isolate;display:flex;flex-direction:column;width:100%;
-    background:url(img/v2/dots.png) 0 0/22px 22px repeat,var(--bg)}
+    background:url(img/v2/dots.webp) 0 0/22px 22px repeat,var(--bg)}
   .wk-fade{position:absolute;left:0;right:0;top:520px;bottom:0;z-index:-1;background:linear-gradient(color-mix(in srgb,var(--bg) 0%,transparent),var(--bg) 360px)}
   .wk h1,.wk h2,.wk-name,.wk-for{font-family:"Host Grotesk",sans-serif}
   .wk-col{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:64px;padding:36px 80px 140px}
@@ -51,18 +51,44 @@
     .wk-text{display:block;padding-top:16px}
     .wk-body{font-size:15px}
   }
-  /* stacking: words and picture hold their place, the next picture slides over the last */
-  .wk-head{padding:28px 80px 0}
-  @media (min-width:1024px){
-    .wk-col{--t:max(92px,calc((100vh - var(--ch,505px))/2))}
-    .wk-head .wk-sub{margin-top:12px}
-    .wk-left{top:var(--t);height:var(--ch,505px);justify-content:center}
-    .wk-list{gap:38vh}
-    .wk-card{position:sticky;top:var(--t)}
-    .wk-card+.wk-card .wk-cover{box-shadow:0 -14px 44px -26px rgba(21,26,51,.3);transition:box-shadow .3s}
-    .wk-card.set .wk-cover{box-shadow:none}
+  /* one picture at a time, all seven projects in the row below it */
+  .wk-pick{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"head stage" "now stage" "row row";grid-template-rows:auto 1fr auto;column-gap:56px;padding:16px 80px 64px}
+  .wk-head{grid-area:head;padding:0}.wk-head .wk-sub{margin-top:12px}
+  .wk-now{grid-area:now;align-self:start;padding-top:clamp(18px,5.5vh,64px)}
+  .wk-about{min-height:0}
+  .wk-now{display:grid}
+  .wk-say{grid-area:1/1;visibility:hidden}.wk-say.on{visibility:visible}
+  .wk-stage{grid-area:stage;align-self:start;display:block;width:min(56vw,calc((100vh - 322px)*1.6),820px);border-radius:22px;outline-offset:6px}
+  .wk-stage .wk-cover img{opacity:0;transition:opacity .4s,transform .6s cubic-bezier(.16,1,.3,1)}
+  .wk-stage .wk-cover img.on{opacity:1}
+  .wk-stage:hover .wk-cover img{transform:scale(1.025)}
+  .wk-row{grid-area:row;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:18px;margin-top:26px}
+  .wk-row button{all:unset;box-sizing:border-box;cursor:pointer;min-width:0;display:flex;flex-direction:column;text-align:left;font-family:"Host Grotesk",sans-serif}
+  .wk-row span{display:block;width:100%;aspect-ratio:1376/860;border-radius:14px;overflow:hidden;box-shadow:0 0 0 1px var(--line);transition:box-shadow .2s}
+  .wk-row img{display:block;width:100%;height:100%;object-fit:cover;border-radius:0;transition:transform .5s cubic-bezier(.16,1,.3,1)}
+  .wk-row b{display:block;margin-top:10px;font-size:15.5px;line-height:1.25;font-weight:700;letter-spacing:-.01em;color:var(--ink);white-space:nowrap}
+  .wk-row button[aria-selected=true] span{box-shadow:0 0 0 3px var(--bg),0 0 0 6px var(--blue)}
+  .wk-row button[aria-selected=true] b{color:var(--blue)}
+  .wk-row button:focus-visible span{box-shadow:0 0 0 3px var(--bg),0 0 0 6px var(--ink)}
+  @media (hover:hover){.wk-row button:hover b{color:var(--blue)}.wk-row button:hover img{transform:scale(1.05)}}
+  @media (min-width:1024px) and (max-height:880px){.wk-pick{padding-top:6px}.wk h1{font-size:60px;letter-spacing:-2px}.wk-head .wk-sub{margin-top:8px;font-size:18px}.wk-name{font-size:46px;letter-spacing:-1.3px}.wk-about{margin-top:16px;padding-top:16px}}
+  @media (min-width:1024px) and (max-width:1240px){.wk-pick{padding-left:40px;padding-right:40px;column-gap:36px}.wk-row{gap:12px}.wk-row b{font-size:13.5px;letter-spacing:-.02em}.wk-name{font-size:38px}.wk-stage{width:min(54vw,calc((100vh - 322px)*1.6))}}
+  @media (max-width:1023px){
+    .wk-pick{display:flex;flex-direction:column;padding:20px 0 64px}
+    .wk-head,.wk-now{padding:0 var(--gut)}
+    .wk-stage{order:1;align-self:stretch;width:auto;margin:22px var(--gut) 0}
+    .wk-row{order:2;display:flex;gap:12px;margin-top:10px;overflow-x:auto;padding:10px var(--gut) 12px;scroll-padding:0 var(--gut);scrollbar-width:none}
+    .wk-row::-webkit-scrollbar{display:none}
+    .wk-row button{flex:0 0 clamp(138px,38vw,190px)}
+    .wk-now{display:grid;order:3;margin-top:16px}
+    .wk-name{font-size:34px;letter-spacing:-1px}.wk-label{font-size:16px;margin-bottom:2px}.wk-about{margin-top:14px;padding-top:14px}
   }
-  @media (max-width:1023px){ .wk-head{padding:20px var(--gut) 0} .wk-col{padding-top:0} }
+  @media (prefers-reduced-motion:reduce){.wk-stage .wk-cover img,.wk-row img{transition:none}}
+  /* small page title, so the project leads */
+  .wk-pick .wk-head h1{font-size:28px;line-height:1.15;letter-spacing:-.6px}
+  .wk-pick .wk-head .wk-sub{margin-top:2px;font-size:13.5px;line-height:1.4;text-wrap:wrap}
+  @media (min-width:1024px){.wk-now{padding-top:clamp(22px,calc(20vh - 126px),96px)}}
+  @media (max-width:1023px){.wk-pick .wk-head h1{font-size:26px}.wk-pick{padding-top:12px}.wk-stage{margin-top:16px}}
 </style>
 <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@300..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="type.css">
@@ -76,56 +102,27 @@
   <nav><a href="./">Home</a><a class="on" href="work.html">Work</a><a href="./#about">About</a><a href="playground.html">Playground</a><a href="resume_siddhesha.pdf" download>Resume</a></nav>
 </header>
 
-<div class="wk-head"><h1>Work</h1><p class="wk-sub">I look for the human side of every system.</p></div>
-<main class="wk-col">
-  <div>
-    <div class="wk-left">
-      
-      <div class="wk-now">
-        <p class="wk-label">Designed for</p>
-        <p class="wk-name">a trading team</p>
-        <div class="wk-about"><h2>AI Trade Dashboard</h2><p class="wk-body">From the overnight suggestion to a signed-off trade. Each idea moves across one board, with the case, the tests and the sign-off opening beside it.</p><a class="wk-go" href="ai-trade.html">View case study →</a></div>
-      </div>
+<main class="wk-pick">
+  <div class="wk-head"><h1>Work</h1><p class="wk-sub">I look for the human side of every system.</p></div>
+  <div class="wk-now">
+    <div class="wk-say on" role="tabpanel" id="p0" aria-labelledby="t0"><p class="wk-label">Designed for</p><p class="wk-name">a trading team</p><div class="wk-about"><h2>AI Trade Dashboard</h2><p class="wk-body">From the overnight suggestion to a signed-off trade. Each idea moves across one board, with the case, the tests and the sign-off opening beside it.</p><a class="wk-go" href="ai-trade.html">View case study →</a></div></div>
+    <div class="wk-say" role="tabpanel" id="p1" aria-labelledby="t1"><p class="wk-label">Designed for</p><p class="wk-name">a home baker</p><div class="wk-about"><h2>Ally</h2><p class="wk-body">Ally answers routine WhatsApp questions from verified data and stops at anything that would commit Lakshmi to a price, a date or an order.</p><a class="wk-go" href="ally.html">View case study →</a></div></div>
+    <div class="wk-say" role="tabpanel" id="p2" aria-labelledby="t2"><p class="wk-label">Designed for</p><p class="wk-name">craft trainers</p><div class="wk-about"><h2>SIAMA</h2><p class="wk-body">A planning toolkit for craft trainers. I turned an existing prototype into a saved, guided workspace with a dashboard and export.</p><a class="wk-go" href="siama.html">View case study →</a></div></div>
+    <div class="wk-say" role="tabpanel" id="p3" aria-labelledby="t3"><p class="wk-label">Designed for</p><p class="wk-name">people sharing a flat</p><div class="wk-about"><h2>TrackIt</h2><p class="wk-body">An app for people who share a flat. Split rent, groceries and bills, plan the monthly budget and see where the money goes. The AI assistant reads receipts and drafts the budget, and you confirm it.</p><a class="wk-go" href="trackit-household.html">View case study →</a></div></div>
+    <div class="wk-say" role="tabpanel" id="p4" aria-labelledby="t4"><p class="wk-label">Designed for</p><p class="wk-name">friends planning a trip</p><div class="wk-about"><h2>Plan a Trip</h2><p class="wk-body">An AI trip planner for the Cleartrip app. Describe a trip once and get travel, stay and activities as one plan. Friends add private budgets, and every part can be changed before it is approved.</p><a class="wk-go" href="cleartrip.html">View case study →</a></div></div>
+    <div class="wk-say" role="tabpanel" id="p5" aria-labelledby="t5"><p class="wk-label">Designed for</p><p class="wk-name">Deaf people</p><div class="wk-about"><h2>Signease</h2><p class="wk-body">An accessibility-focused ecosystem designed to bring Deaf and hearing people closer through Indian Sign Language.</p><a class="wk-go" href="signease.html">View case study →</a></div></div>
+    <div class="wk-say" role="tabpanel" id="p6" aria-labelledby="t6"><p class="wk-label">Designed for</p><p class="wk-name">independent journalists</p><div class="wk-about"><h2>PressCommons</h2><p class="wk-body">A concept for independent journalists in India: a publisher-owned home for stories, a News Facts label on each one, and a record when a platform restricts them.</p><a class="wk-go" href="presscommons.html">View case study →</a></div></div>
+  </div>
+  <a class="wk-stage" href="ai-trade.html" data-cursor="project" aria-label="Open AI Trade Dashboard"><div class="wk-cover"><img src="img/covers/ai-trade-v3.webp" alt="AI Trade Dashboard on a laptop" class="on"><img src="img/covers/ally.webp" alt=""><img src="img/covers/siama-v2.webp" alt=""><img src="img/covers/trackit-v2.webp" alt=""><img src="img/covers/cleartrip.webp" alt=""><img src="img/covers/signease-v3.webp" alt=""><img src="img/covers/presscommons.webp" alt=""></div></a>
+  <div class="wk-row" role="tablist" aria-label="All projects">
+      <button type="button" role="tab" id="t0" aria-selected="true" aria-controls="p0" data-href="ai-trade.html" data-alt="AI Trade Dashboard on a laptop"><span><img src="img/covers/ai-trade-v3.webp" alt=""></span><b>AI Trade Dashboard</b></button>
+      <button type="button" role="tab" id="t1" aria-selected="false" aria-controls="p1" tabindex="-1" data-href="ally.html" data-alt="Ally dashboard on a laptop and phone"><span><img src="img/covers/ally.webp" alt=""></span><b>Ally</b></button>
+      <button type="button" role="tab" id="t2" aria-selected="false" aria-controls="p2" tabindex="-1" data-href="siama.html" data-alt="SIAMA dashboard on a laptop"><span><img src="img/covers/siama-v2.webp" alt=""></span><b>SIAMA</b></button>
+      <button type="button" role="tab" id="t3" aria-selected="false" aria-controls="p3" tabindex="-1" data-href="trackit-household.html" data-alt="TrackIt app screens"><span><img src="img/covers/trackit-v2.webp" alt=""></span><b>TrackIt</b></button>
+      <button type="button" role="tab" id="t4" aria-selected="false" aria-controls="p4" tabindex="-1" data-href="cleartrip.html" data-alt="Plan a Trip screens"><span><img src="img/covers/cleartrip.webp" alt=""></span><b>Plan a Trip</b></button>
+      <button type="button" role="tab" id="t5" aria-selected="false" aria-controls="p5" tabindex="-1" data-href="signease.html" data-alt="Signease app screens"><span><img src="img/covers/signease-v3.webp" alt=""></span><b>Signease</b></button>
+      <button type="button" role="tab" id="t6" aria-selected="false" aria-controls="p6" tabindex="-1" data-href="presscommons.html" data-alt="PressCommons on a laptop and phone"><span><img src="img/covers/presscommons.webp" alt=""></span><b>PressCommons</b></button>
     </div>
-  </div>
-
-  <div class="wk-list">
-    <a class="wk-card" href="ai-trade.html" data-cursor="project" data-who="a trading team" aria-label="AI Trade Dashboard, designed for a trading team">
-      <p class="wk-for"><span>Designed for</span>a trading team</p>
-      <div class="wk-cover"><img src="img/covers/ai-trade-v3.jpg" alt="AI Trade Dashboard on a laptop"></div>
-      <div class="wk-text"><h2>AI Trade Dashboard</h2><p class="wk-body">From the overnight suggestion to a signed-off trade. Each idea moves across one board, with the case, the tests and the sign-off opening beside it.</p><span class="wk-go">View case study →</span></div>
-    </a>
-    <a class="wk-card" href="ally.html" data-cursor="project" data-who="a home baker" aria-label="Ally, designed for a home baker">
-      <p class="wk-for"><span>Designed for</span>a home baker</p>
-      <div class="wk-cover"><img src="img/covers/ally.jpg" alt="Ally dashboard on a laptop and phone"></div>
-      <div class="wk-text"><h2>Ally</h2><p class="wk-body">Ally answers routine WhatsApp questions from verified data and stops at anything that would commit Lakshmi to a price, a date or an order.</p><span class="wk-go">View case study →</span></div>
-    </a>
-    <a class="wk-card" href="siama.html" data-cursor="project" data-who="craft trainers" aria-label="SIAMA, designed for craft trainers">
-      <p class="wk-for"><span>Designed for</span>craft trainers</p>
-      <div class="wk-cover"><img src="img/covers/siama-v2.jpg" alt="SIAMA dashboard on a laptop" loading="lazy"></div>
-      <div class="wk-text"><h2>SIAMA</h2><p class="wk-body">A planning toolkit for craft trainers. I turned an existing prototype into a saved, guided workspace with a dashboard and export.</p><span class="wk-go">View case study →</span></div>
-    </a>
-    <a class="wk-card" href="trackit-household.html" data-cursor="project" data-who="people sharing a flat" aria-label="TrackIt, designed for people sharing a flat">
-      <p class="wk-for"><span>Designed for</span>people sharing a flat</p>
-      <div class="wk-cover"><img src="img/covers/trackit-v2.jpg" alt="TrackIt app screens" loading="lazy"></div>
-      <div class="wk-text"><h2>TrackIt</h2><p class="wk-body">An app for people who share a flat. Split rent, groceries and bills, plan the monthly budget and see where the money goes. The AI assistant reads receipts and drafts the budget, and you confirm it.</p><span class="wk-go">View case study →</span></div>
-    </a>
-    <a class="wk-card" href="cleartrip.html" data-cursor="project" data-who="friends planning a trip" aria-label="Plan a Trip, designed for friends planning a trip">
-      <p class="wk-for"><span>Designed for</span>friends planning a trip</p>
-      <div class="wk-cover"><img src="img/covers/cleartrip.jpg" alt="Plan a Trip screens" loading="lazy"></div>
-      <div class="wk-text"><h2>Plan a Trip</h2><p class="wk-body">An AI trip planner for the Cleartrip app. Describe a trip once and get travel, stay and activities as one plan. Friends add private budgets, and every part can be changed before it is approved.</p><span class="wk-go">View case study →</span></div>
-    </a>
-    <a class="wk-card" href="signease.html" data-cursor="project" data-who="Deaf people" aria-label="Signease, designed for Deaf people">
-      <p class="wk-for"><span>Designed for</span>Deaf people</p>
-      <div class="wk-cover"><img src="img/covers/signease-v3.jpg" alt="Signease app screens" loading="lazy"></div>
-      <div class="wk-text"><h2>Signease</h2><p class="wk-body">An accessibility-focused ecosystem designed to bring Deaf and hearing people closer through Indian Sign Language.</p><span class="wk-go">View case study →</span></div>
-    </a>
-    <a class="wk-card" href="presscommons.html" data-cursor="project" data-who="independent journalists" aria-label="PressCommons, designed for independent journalists">
-      <p class="wk-for"><span>Designed for</span>independent journalists</p>
-      <div class="wk-cover"><img src="img/covers/presscommons.jpg" alt="PressCommons on a laptop and phone" loading="lazy"></div>
-      <div class="wk-text"><h2>PressCommons</h2><p class="wk-body">A concept for independent journalists in India: a publisher-owned home for stories, a News Facts label on each one, and a record when a platform restricts them.</p><span class="wk-go">View case study →</span></div>
-    </a>
-  </div>
 </main>
 
 <footer class="foot">
@@ -146,22 +143,21 @@
 <div class="cursor" aria-hidden="true"><svg viewBox="0 0 22 24"><path d="M2 1.5l17.5 9.2-7.6 1.9-3.6 7.4z" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg><span class="tag">You</span></div>
 <script src="site.js"></script>
 <script>
-/* the words on the left follow the picture on top of the stack */
+/* choose a project in the row: the picture and the words change, the page stays still */
 (function(){
-  var root=document.documentElement, box=document.querySelector('.wk-now'), cards=[].slice.call(document.querySelectorAll('.wk-card')), now=cards[0], raf=0;
-  var still=matchMedia('(prefers-reduced-motion:reduce)').matches, q=function(c){ return box.querySelector(c); };
-  function fill(){ q('.wk-name').textContent=now.dataset.who; q('h2').textContent=now.querySelector('h2').textContent; q('.wk-body').textContent=now.querySelector('.wk-body').textContent; q('.wk-go').href=now.getAttribute('href'); }
-  function pick(){
-    raf=0; if(innerWidth<1024) return;
-    var h=cards[0].offsetHeight; root.style.setProperty('--ch',h+'px');
-    var top=parseFloat(getComputedStyle(cards[0]).top)||104, c=cards[0];
-    cards.forEach(function(x){ if(x.getBoundingClientRect().top<top+h*.5) c=x; x.classList.toggle('set',x.getBoundingClientRect().top<=top+1); });
-    if(c===now) return;
-    now=c; fill();
-    if(!still&&box.animate) box.animate([{opacity:0,transform:'translateY(14px)'},{opacity:1,transform:'none'}],{duration:420,easing:'cubic-bezier(.16,1,.3,1)'});
+  var q=function(x){return document.querySelector(x)},stage=q('.wk-stage'),pics=stage.querySelectorAll('img'),says=[].slice.call(document.querySelectorAll('.wk-say')),tabs=[].slice.call(document.querySelectorAll('.wk-row button'));
+  var still=matchMedia('(prefers-reduced-motion:reduce)').matches,now=0;
+  function go(i,focus){
+    i=(i+tabs.length)%tabs.length; var t=tabs[i]; if(focus) t.focus(); if(i===now) return; now=i; var r=t.parentNode; if(r.scrollWidth>r.clientWidth) r.scrollTo({left:t.offsetLeft-r.offsetLeft-(r.clientWidth-t.offsetWidth)/2,behavior:still?'auto':'smooth'});
+    tabs.forEach(function(x,j){x.setAttribute('aria-selected',j===i);x.tabIndex=j===i?0:-1;pics[j].classList.toggle('on',j===i);pics[j].alt=j===i?t.dataset.alt:'';});
+    stage.href=t.dataset.href; stage.setAttribute('aria-label','Open '+t.textContent.trim());
+says.forEach(function(x,j){x.classList.toggle('on',j===i)});
+    if(!still&&says[i].animate) says[i].animate([{opacity:0,transform:'translateY(10px)'},{opacity:1,transform:'none'}],{duration:320,easing:'cubic-bezier(.16,1,.3,1)'});
   }
-  function ask(){ if(!raf) raf=requestAnimationFrame(pick); }
-  addEventListener('scroll',ask,{passive:true}); addEventListener('resize',ask); pick();
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){go(i)});
+    t.addEventListener('keydown',function(e){var d={ArrowRight:1,ArrowLeft:-1}[e.key]; if(d){e.preventDefault();go(now+d,true)}});
+  });
 })();
 </script>
 </body>
